@@ -2,7 +2,7 @@
 
 Frozen files, hashed before the timed calls, in `FROZEN.md`.
 
-Window: 2026-12-14T21:03:03Z to 2026-12-14T21:04:34Z (02:33 to 02:34 IST). Place: Hyderabad, Telangana, India. Network: AS24560 Bharti Airtel Ltd. One warmup call was discarded. 236 responses came back, 0 HTTP errors. The sum of `costDollars.total` was 0.944. The run did not pass $3.
+Window: 2026-12-14T21:03:03Z to 2026-12-14T21:04:34Z (02:33 to 02:34 IST). Place: India. Network: AS24560 Bharti Airtel Ltd. One warmup call was discarded. 236 responses came back, 0 HTTP errors. The sum of `costDollars.total` was 0.944. The run did not pass $3.
 
 Lite, 5 results, highlights capped at 1,500 characters. 20 tasks, 5 runs with `objective` and 5 without. A hit is the task needle, case insensitive, in the title, URL, or highlights. Result index is zero-based. Searches used are the run-1 chain: the first search, then the two shared follow-ups, stop on a hit, cap 3.
 

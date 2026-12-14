@@ -1,6 +1,6 @@
 # Exa objective test
 
-On 15 Dec 2026 I ran 20 coding lookups through Exa Lite, five times with the `objective` parameter and five times without, from one laptop in Hyderabad. Under the frozen exact-string rule, the first search contained the answer in 40 of 100 calls without `objective` and 65 of 100 with it. Those 20 tasks took 41 searches without `objective` and 34 with it. Seven tasks were still unresolved after 3 searches in each condition. Scoring the same calls with spaces and punctuation removed, the first search hits are 50 of 100 and 95 of 100. Median server time was 102.6 ms without `objective` and 116 ms with it. Median round trip was 366.3 ms and 381.7 ms.
+On 15 Dec 2026 I ran 20 coding lookups through Exa Lite, five times with the `objective` parameter and five times without, from one laptop in India. Under the frozen exact-string rule, the first search contained the answer in 40 of 100 calls without `objective` and 65 of 100 with it. Those 20 tasks took 41 searches without `objective` and 34 with it. Seven tasks were still unresolved after 3 searches in each condition. Scoring the same calls with spaces and punctuation removed, the first search hits are 50 of 100 and 95 of 100. Median server time was 102.6 ms without `objective` and 116 ms with it. Median round trip was 366.3 ms and 381.7 ms.
 
 ## Results
 
