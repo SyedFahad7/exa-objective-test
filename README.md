@@ -24,9 +24,27 @@ On 15 Dec 2026 I ran 20 coding lookups through Exa Lite, five times with the `ob
 
 Per-task counts are in `data/per_task.csv`. The full write-up of this run is `RESULTS.md`. A second pass over the log is `VERIFY.md`.
 
+## Auto, same tasks
+
+I ran the same frozen tasks with `type` set to `auto` at 04:36 IST, after the format-tolerant score was part of the runner. The log is `data/auto-2026-12-15/`. The write-up is `AUTO.md`.
+
+| First-search hits | Without objective | With objective |
+|---|---|---|
+| Strict | 50 of 100 | 65 of 100 |
+| Spaces and punctuation removed | 70 of 100 | 100 of 100 |
+
+| Median of 100 calls | Without objective | With objective |
+|---|---|---|
+| Server `searchTime` | 126.1 ms | 138.1 ms |
+| Round trip from the laptop | 387.8 ms | 406 ms |
+| Server `searchTime`, p95 | 791.8 ms | 795 ms |
+| Round trip, p95 | 1046.4 ms | 1055.4 ms |
+
+Searches across the 20 run-1 chains were 39 without `objective` and 34 with it. Seven tasks were unresolved in each condition. The sum of `costDollars.total` was $1.638. `resolvedSearchType` was null on every response.
+
 ## How the test worked
 
-The 20 tasks and the runner were frozen before the timed calls. `FROZEN.md` records the time and the SHA256 hashes. `tasks.json` in this repo still matches its hash. `run.mjs` here is the same runner with two public changes: the API key comes from `EXA_API_KEY`, and a new run writes to `out/` so it does not overwrite `data/calls.jsonl`.
+The 20 tasks and the runner were frozen before the timed calls. `FROZEN.md` records the time and the SHA256 hashes. `tasks.json` in this repo still matches its hash. `run.mjs` reads `EXA_API_KEY`, writes a new run to `out/` or `EXA_OUT`, and records both hit scores. It does not overwrite `data/calls.jsonl`.
 
 Each task asks for one fact from a public dev tool: a default, a limit, a flag, or a setting. The query is short. The objective says to prefer the vendor's docs, skip blogs and Q&A sites, and pull that kind of fact. It does not contain the answer, and it does not name the docs host. I checked each answer on the vendor's own page, fetched directly, on 15 Dec 2026. The page dumps are not in this repo. The URL, the fact, and the date are in `data/answers.csv`.
 
