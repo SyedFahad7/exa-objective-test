@@ -1,0 +1,21 @@
+task,tool,query,needle,source_url,verified_on
+postgres,PostgreSQL,postgres connection limit,typically 100 connections,https://www.postgresql.org/docs/current/runtime-config-connection.html,2026-12-15
+github-actions,GitHub Actions,github actions job time limit,Default: 360,https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax,2026-12-15
+kubernetes,Kubernetes,kubernetes pod shutdown wait,which defaults to 30 seconds,https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/,2026-12-15
+terraform,Terraform,terraform apply concurrency,walks the graph . Defaults to 10,https://developer.hashicorp.com/terraform/cli/commands/apply,2026-12-15
+go,Go,go module download proxy,"https://proxy.golang.org,direct",https://go.dev/ref/mod,2026-12-15
+nextjs,Next.js,nextjs optimized image cache time,minimumCacheTTL : 14400,https://nextjs.org/docs/app/api-reference/components/image,2026-12-15
+docker,Docker,dockerfile healthcheck timing,default: 5s,https://docs.docker.com/reference/dockerfile/,2026-12-15
+vite,Vite,vite small asset embedding,4096 (4 KiB),https://vite.dev/config/build-options,2026-12-15
+bun,Bun,bun analytics default,telemetry is enabled,https://bun.sh/docs/runtime/bunfig,2026-12-15
+stripe,Stripe,stripe idempotency key lifetime,at least 24 hours old,https://docs.stripe.com/api/idempotent_requests,2026-12-15
+nginx,nginx,nginx worker connection cap,worker_connections 512,https://nginx.org/en/docs/ngx_core_module.html,2026-12-15
+rabbitmq,RabbitMQ,rabbitmq consumer ack deadline,The default timeout is 30 minutes.,https://www.rabbitmq.com/docs/consumers,2026-12-15
+prometheus,Prometheus,prometheus scrape request deadline,default = 10s,https://prometheus.io/docs/prometheus/latest/configuration/configuration/,2026-12-15
+ansible,Ansible,ansible parallel host tasks,execute tasks on target hosts. Type : integer Default : 5,https://docs.ansible.com/ansible/latest/reference_appendices/config.html,2026-12-15
+helm,Helm,helm install wait time,5m0s,https://helm.sh/docs/helm/helm_install/,2026-12-15
+playwright,Playwright,playwright test time limit,30 seconds by default,https://playwright.dev/docs/test-timeouts,2026-12-15
+jest,Jest,jest single test time limit,Default: 5000,https://jestjs.io/docs/configuration,2026-12-15
+webpack,webpack,webpack asset size warning,maxAssetSize number = 250000,https://webpack.js.org/configuration/performance/,2026-12-15
+sqlite,SQLite,sqlite column count limit,SQLITE_MAX_COLUMN is 2000,https://www.sqlite.org/limits.html,2026-12-15
+npm,npm,npm http request time limit,Default: 300000,https://docs.npmjs.com/cli/v11/using-npm/config,2026-12-15

@@ -1,0 +1,15 @@
+{
+  "name": "exa-objective-test",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A measured check of Exa Lite search with and without the objective parameter.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node run.mjs",
+    "rescore": "node scripts/rescore.mjs"
+  },
+  "license": "MIT"
+}

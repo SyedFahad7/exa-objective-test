@@ -1,0 +1,222 @@
+[
+  {
+    "id": "postgres",
+    "tool": "PostgreSQL",
+    "query": "postgres connection limit",
+    "follow": ["postgres how many clients can connect", "postgres server maximum sessions"],
+    "needle": "typically 100 connections",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default for how many concurrent sessions the server accepts.",
+    "sourceUrl": "https://www.postgresql.org/docs/current/runtime-config-connection.html",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "github-actions",
+    "tool": "GitHub Actions",
+    "query": "github actions job time limit",
+    "follow": ["actions workflow job canceled for running too long", "github actions maximum job minutes"],
+    "needle": "Default: 360",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default job runtime limit.",
+    "sourceUrl": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "kubernetes",
+    "tool": "Kubernetes",
+    "query": "kubernetes pod shutdown wait",
+    "follow": ["how long a pod has to exit", "kubernetes graceful pod stop"],
+    "needle": "which defaults to 30 seconds",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default graceful stop period.",
+    "sourceUrl": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "terraform",
+    "tool": "Terraform",
+    "query": "terraform apply concurrency",
+    "follow": ["terraform how many resources change at once", "terraform graph walk limit"],
+    "needle": "walks the graph . Defaults to 10",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default number of concurrent operations.",
+    "sourceUrl": "https://developer.hashicorp.com/terraform/cli/commands/apply",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "go",
+    "tool": "Go",
+    "query": "go module download proxy",
+    "follow": ["go get where modules are fetched", "golang module proxy setting"],
+    "needle": "https://proxy.golang.org,direct",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default module download setting.",
+    "sourceUrl": "https://go.dev/ref/mod",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "nextjs",
+    "tool": "Next.js",
+    "query": "nextjs optimized image cache time",
+    "follow": ["next image cache lifetime", "nextjs image ttl setting"],
+    "needle": "minimumCacheTTL : 14400",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default image cache lifetime.",
+    "sourceUrl": "https://nextjs.org/docs/app/api-reference/components/image",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "docker",
+    "tool": "Docker",
+    "query": "dockerfile healthcheck timing",
+    "follow": ["docker healthcheck how often it runs", "dockerfile container health defaults"],
+    "needle": "default: 5s",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default gap before the first repeated health probe.",
+    "sourceUrl": "https://docs.docker.com/reference/dockerfile/",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": "Mon, 14 Dec 2026 16:03:54 GMT"
+  },
+  {
+    "id": "vite",
+    "tool": "Vite",
+    "query": "vite small asset embedding",
+    "follow": ["vite when files become base64", "vite inline asset threshold"],
+    "needle": "4096 (4 KiB)",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default size threshold for inlining assets.",
+    "sourceUrl": "https://vite.dev/config/build-options",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "bun",
+    "tool": "Bun",
+    "query": "bun analytics default",
+    "follow": ["bun crash reports setting", "bun usage data collection"],
+    "needle": "telemetry is enabled",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default for anonymous usage reporting.",
+    "sourceUrl": "https://bun.sh/docs/runtime/bunfig",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": "Mon, 14 Dec 2026 20:21:46 GMT"
+  },
+  {
+    "id": "stripe",
+    "tool": "Stripe",
+    "query": "stripe idempotency key lifetime",
+    "follow": ["stripe how long idempotency keys last", "stripe duplicate request key expiry"],
+    "needle": "at least 24 hours old",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact minimum age after which stored idempotency keys are removed.",
+    "sourceUrl": "https://docs.stripe.com/api/idempotent_requests",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "nginx",
+    "tool": "nginx",
+    "query": "nginx worker connection cap",
+    "follow": ["nginx events connection limit", "nginx how many connections per worker"],
+    "needle": "worker_connections 512",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default connection cap for one worker.",
+    "sourceUrl": "https://nginx.org/en/docs/ngx_core_module.html",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": "Thu, 10 Dec 2026 18:03:24 GMT"
+  },
+  {
+    "id": "rabbitmq",
+    "tool": "RabbitMQ",
+    "query": "rabbitmq consumer ack deadline",
+    "follow": ["rabbitmq how long a consumer may take", "rabbitmq unacked message time limit"],
+    "needle": "The default timeout is 30 minutes.",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default acknowledgement deadline.",
+    "sourceUrl": "https://www.rabbitmq.com/docs/consumers",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "prometheus",
+    "tool": "Prometheus",
+    "query": "prometheus scrape request deadline",
+    "follow": ["prometheus how long a scrape may take", "prometheus target scrape time limit"],
+    "needle": "default = 10s",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact scrape request deadline.",
+    "sourceUrl": "https://prometheus.io/docs/prometheus/latest/configuration/configuration/",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "ansible",
+    "tool": "Ansible",
+    "query": "ansible parallel host tasks",
+    "follow": ["ansible how many hosts at once", "ansible concurrency setting"],
+    "needle": "execute tasks on target hosts. Type : integer Default : 5",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default number of parallel target machines.",
+    "sourceUrl": "https://docs.ansible.com/ansible/latest/reference_appendices/config.html",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": "Mon, 14 Dec 2026 06:26:21 GMT"
+  },
+  {
+    "id": "helm",
+    "tool": "Helm",
+    "query": "helm install wait time",
+    "follow": ["helm how long it waits on a release", "helm kubernetes operation deadline"],
+    "needle": "5m0s",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default wait for one cluster operation.",
+    "sourceUrl": "https://helm.sh/docs/helm/helm_install/",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "playwright",
+    "tool": "Playwright",
+    "query": "playwright test time limit",
+    "follow": ["playwright how long one test may run", "playwright per test deadline"],
+    "needle": "30 seconds by default",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact per-test time limit.",
+    "sourceUrl": "https://playwright.dev/docs/test-timeouts",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": "Fri, 11 Dec 2026 10:57:21 GMT"
+  },
+  {
+    "id": "jest",
+    "tool": "Jest",
+    "query": "jest single test time limit",
+    "follow": ["jest how long one test may run", "jest per test deadline"],
+    "needle": "Default: 5000",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact per-test time limit in milliseconds.",
+    "sourceUrl": "https://jestjs.io/docs/configuration",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": null
+  },
+  {
+    "id": "webpack",
+    "tool": "webpack",
+    "query": "webpack asset size warning",
+    "follow": ["webpack when it warns about a big file", "webpack individual output size hint"],
+    "needle": "maxAssetSize number = 250000",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default byte size that triggers an individual file hint.",
+    "sourceUrl": "https://webpack.js.org/configuration/performance/",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": "Sun, 13 Dec 2026 15:50:28 GMT"
+  },
+  {
+    "id": "sqlite",
+    "tool": "SQLite",
+    "query": "sqlite column count limit",
+    "follow": ["sqlite how many columns a table allows", "sqlite wide table maximum"],
+    "needle": "SQLITE_MAX_COLUMN is 2000",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default column limit.",
+    "sourceUrl": "https://www.sqlite.org/limits.html",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": "Mon, 14 Dec 2026 18:32:40 GMT"
+  },
+  {
+    "id": "npm",
+    "tool": "npm",
+    "query": "npm http request time limit",
+    "follow": ["npm how long a download may take", "npm registry request deadline"],
+    "needle": "Default: 300000",
+    "objective": "Prefer the vendor's official docs, exclude blogs and Q&A sites, pull the exact default deadline for one registry request.",
+    "sourceUrl": "https://docs.npmjs.com/cli/v11/using-npm/config",
+    "verifiedOn": "2026-12-15",
+    "pageLastModified": "Sat, 12 Dec 2026 02:30:43 GMT"
+  }
+]
