@@ -30,7 +30,7 @@ The 20 tasks and the runner were frozen before the timed calls. `FROZEN.md` reco
 
 Each task asks for one fact from a public dev tool: a default, a limit, a flag, or a setting. The query is short. The objective says to prefer the vendor's docs, skip blogs and Q&A sites, and pull that kind of fact. It does not contain the answer, and it does not name the docs host. I checked each answer on the vendor's own page, fetched directly, on 15 Dec 2026. The page dumps are not in this repo. The URL, the fact, and the date are in `data/answers.csv`.
 
-A strict hit is the exact fact string, any case, in the title, URL, or highlights of the five results. `npm run rescore` recomputes both scores from `data/calls.jsonl`.
+A strict hit is the exact fact string, any case, in the title, URL, or highlights. Follow-up searches stop on that exact string. Every new run also records a format-tolerant hit on the full response, before the saved highlight is trimmed: the same fact with spaces and punctuation removed. That rule was locked on 15 Dec 2026, before the morning rerun and before the Auto run. The first window's 50 of 100 and 95 of 100 figure was checked afterwards. `VERIFY.md` says so. `npm run rescore` still checks that first log.
 
 ## Rerun
 
@@ -49,7 +49,7 @@ npm start
 
 On PowerShell: `$env:EXA_API_KEY="your key"`.
 
-`npm start` sends about 200 Lite searches, plus follow-ups when the first search misses, roughly $1. A fresh log is written to `out/`. Check the published log with:
+`npm start` sends about 200 Lite searches, plus follow-ups when the first search misses, roughly $1. Set `EXA_SEARCH_TYPE=auto` for the same test on Auto. A fresh log is written to `out/`, or to `EXA_OUT` if you set it. Check the published first log with:
 
 ```bash
 npm run rescore

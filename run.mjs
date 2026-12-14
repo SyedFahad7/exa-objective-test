@@ -1,11 +1,16 @@
 /**
  * Neutral Exa 3.1 objective test.
- * Tasks live in tasks.json. Do not edit tasks or this file after FROZEN.md.
+ * Tasks live in tasks.json and stay frozen.
+ * Scoring in this file can change. Do not edit a task after seeing a result.
  *
  * One warmup call is discarded. No calibration batch.
- * type=lite, numResults=5, highlights maxCharacters 1500.
+ * Search type is lite unless EXA_SEARCH_TYPE=auto.
+ * numResults=5, highlights maxCharacters 1500.
  * Five runs with objective and five without, order swapped per run.
  * Turn 1 is run 1. Two follow-ups, same in both conditions. Cap 3.
+ * Follow-ups stop on the exact needle. Every call also records a format-tolerant
+ * hit: the same needle with spaces and punctuation removed. That second score
+ * is planned, and it is computed on the full response before highlights are trimmed.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,13 +18,16 @@ import { fileURLToPath } from 'node:url';
 import { performance } from 'node:perf_hooks';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const OUT = path.join(ROOT, 'out');
+const searchType = process.env.EXA_SEARCH_TYPE === 'auto' ? 'auto' : 'lite';
+const outRel = process.env.EXA_OUT || 'out';
+if (outRel.includes('..') || path.isAbsolute(outRel)) throw new Error('EXA_OUT must stay inside the repo');
+const OUT = path.join(ROOT, outRel);
 fs.mkdirSync(OUT, { recursive: true });
 const key = process.env.EXA_API_KEY;
 if (!key || String(key).trim().length < 20) throw new Error('Set EXA_API_KEY');
+const SPEND_CAP = Number(process.env.EXA_SPEND_CAP || 3);
 
 const TASKS = JSON.parse(fs.readFileSync(path.join(ROOT, 'tasks.json'), 'utf8'));
-const SPEND_CAP = 3;
 
 function assertFair(tasks) {
   const problems = [];
@@ -67,18 +75,36 @@ function round(n) {
   return n == null ? null : Math.round(n * 10) / 10;
 }
 
+function fold(value) {
+  return String(value).toLowerCase().replace(/[\s\p{P}\p{S}]/gu, '');
+}
+
 function locate(json, needle) {
   const n = String(needle).toLowerCase();
+  const folded = fold(needle);
   const results = json.results || [];
+  let strict = null;
+  let loose = null;
   for (let i = 0; i < results.length; i++) {
     const r = results[i];
     const highlights = Array.isArray(r.highlights) ? r.highlights : [];
     const blob = [r.title || '', r.url || '', ...highlights].join('\n');
-    if (blob.toLowerCase().includes(n)) {
-      return { hit: true, found: needle, needleIndex: i, needleUrl: r.url || '' };
+    if (!strict && n && blob.toLowerCase().includes(n)) {
+      strict = { found: needle, needleIndex: i, needleUrl: r.url || '' };
+    }
+    if (!loose && folded && fold(blob).includes(folded)) {
+      loose = { looseNeedleIndex: i, looseNeedleUrl: r.url || '' };
     }
   }
-  return { hit: false, found: null, needleIndex: null, needleUrl: null };
+  return {
+    hit: Boolean(strict),
+    found: strict ? strict.found : null,
+    needleIndex: strict ? strict.needleIndex : null,
+    needleUrl: strict ? strict.needleUrl : null,
+    looseHit: Boolean(strict || loose),
+    looseNeedleIndex: strict ? strict.needleIndex : (loose ? loose.looseNeedleIndex : null),
+    looseNeedleUrl: strict ? strict.needleUrl : (loose ? loose.looseNeedleUrl : null),
+  };
 }
 
 function tops(json) {
@@ -130,6 +156,9 @@ async function search(body, tag) {
     found: judged.found,
     needleIndex: judged.needleIndex,
     needleUrl: judged.needleUrl,
+    looseHit: judged.looseHit,
+    looseNeedleIndex: judged.looseNeedleIndex,
+    looseNeedleUrl: judged.looseNeedleUrl,
     tops: tops(json),
     excerpt: (json.results || []).slice(0, 5).map((r) => [r.title, r.url, ...(r.highlights || [])].join('\n')).join('\n').slice(0, 500),
     query: body.query,
@@ -167,7 +196,7 @@ log(`start ${new Date().toISOString()} tz=${Intl.DateTimeFormat().resolvedOption
 
 const warmup = await timed({
   query: 'rfc 9110 status codes',
-  type: 'lite',
+  type: searchType,
   numResults: 5,
   contents: highlightMode,
   _needle: '',
@@ -189,7 +218,7 @@ for (let ti = 0; ti < TASKS.length; ti++) {
       if (stopped) break;
       const body = {
         query: task.query,
-        type: 'lite',
+        type: searchType,
         numResults: 5,
         contents: highlightMode,
         _needle: task.needle,
@@ -198,7 +227,7 @@ for (let ti = 0; ti < TASKS.length; ti++) {
       const row = await timed(body, `main:${task.id}:${cond}:${run}`);
       if (row.skipped) continue;
       calls.push({ kind: 'main', id: task.id, cond, run, ...row, retried: row.retried || false });
-      log(`main ${task.id} ${cond} r${run} client=${row.clientMs} search=${row.searchTime} hit=${row.hit} idx=${row.needleIndex} http=${row.status} spent=${round(spent)}`);
+      log(`main ${task.id} ${cond} r${run} client=${row.clientMs} search=${row.searchTime} hit=${row.hit} loose=${row.looseHit} idx=${row.needleIndex} http=${row.status} spent=${round(spent)}`);
     }
   }
   if (stopped) break;
@@ -225,7 +254,7 @@ for (const task of TASKS) {
         if (stopped) break;
         const body = {
           query: task.follow[i],
-          type: 'lite',
+          type: searchType,
           numResults: 5,
           contents: highlightMode,
           _needle: task.needle,
@@ -286,6 +315,7 @@ const perTask = TASKS.map((task) => {
     const run1 = run1rows.find((c) => !String(c.tag).endsWith(':retry')) || run1rows[0];
     row[cond] = {
       turn1Hits: rows.filter((r) => r.hit).length,
+      turn1LooseHits: rows.filter((r) => r.looseHit).length,
       turn1N: rows.length,
       clientP50: pack(rows, 'clientMs').p50,
       searchP50: pack(rows, 'searchTime').p50,
@@ -302,11 +332,11 @@ function sum(nums) {
 }
 
 const summary = {
-  startedNote: 'Protocol and needles were fixed in tasks.json and run.mjs before the first timed call. Warmup is excluded.',
+  startedNote: 'Needles and objectives stay frozen in tasks.json. Follow-ups stop on the exact string. looseHit ignores spaces and punctuation and is scored on the full response.',
   when: new Date().toISOString(),
   timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
   place: placeInfo,
-  type: 'lite',
+  type: searchType,
   numResults: 5,
   highlights: highlightMode,
   stoppedForSpend: stopped,
@@ -317,6 +347,8 @@ const summary = {
     firstSearchNWithout: sum(perTask.map((t) => t.without.turn1N)),
     firstSearchHitsWith: sum(perTask.map((t) => t.with.turn1Hits)),
     firstSearchNWith: sum(perTask.map((t) => t.with.turn1N)),
+    firstSearchLooseHitsWithout: sum(perTask.map((t) => t.without.turn1LooseHits)),
+    firstSearchLooseHitsWith: sum(perTask.map((t) => t.with.turn1LooseHits)),
     totalSearchesWithout: sum(chains.filter((c) => c.cond === 'without').map((c) => c.searches)),
     totalSearchesWith: sum(chains.filter((c) => c.cond === 'with').map((c) => c.searches)),
     unresolvedWithout: chains.filter((c) => c.cond === 'without' && !c.resolved).length,
