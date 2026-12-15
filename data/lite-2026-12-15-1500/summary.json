@@ -1,0 +1,2237 @@
+{
+  "startedNote": "Needles and objectives stay frozen in tasks.json. Follow-ups stop on the exact string. looseHit ignores spaces and punctuation and is scored on the full response.",
+  "when": "2026-12-15T09:30:50.416Z",
+  "timezone": "Asia/Calcutta",
+  "place": {
+    "city": "Hyderabad",
+    "region": "Telangana",
+    "country": "IN",
+    "timezone": "Asia/Kolkata",
+    "org": "AS24560 Bharti Airtel Ltd., Telemedia Services"
+  },
+  "type": "lite",
+  "numResults": 5,
+  "highlights": {
+    "highlights": {
+      "maxCharacters": 1500
+    }
+  },
+  "stoppedForSpend": false,
+  "latencyMethod": "Linear interpolation percentile. Samples are HTTP 200 and not retries. clientMs includes DNS, TLS, and body parse on this machine. searchTime is Exa response field, unconverted.",
+  "main": {
+    "without": {
+      "clientMs": {
+        "n": 100,
+        "p50": 362.6,
+        "p95": 434.3,
+        "min": 326.2,
+        "max": 584.3
+      },
+      "searchTime": {
+        "n": 100,
+        "p50": 98.1,
+        "p95": 128.1,
+        "min": 79.4,
+        "max": 171
+      }
+    },
+    "with": {
+      "clientMs": {
+        "n": 100,
+        "p50": 375.9,
+        "p95": 435.1,
+        "min": 336.6,
+        "max": 781.2
+      },
+      "searchTime": {
+        "n": 100,
+        "p50": 112.8,
+        "p95": 159.9,
+        "min": 91.4,
+        "max": 186.4
+      }
+    }
+  },
+  "turns": {
+    "firstSearchHitsWithout": 46,
+    "firstSearchNWithout": 100,
+    "firstSearchHitsWith": 60,
+    "firstSearchNWith": 100,
+    "firstSearchLooseHitsWithout": 61,
+    "firstSearchLooseHitsWith": 95,
+    "totalSearchesWithout": 38,
+    "totalSearchesWith": 35,
+    "unresolvedWithout": 6,
+    "unresolvedWith": 7,
+    "tasks": 20
+  },
+  "perTask": [
+    {
+      "id": "postgres",
+      "without": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 362.1,
+        "searchP50": 103.8,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 386.9,
+        "searchP50": 126.4,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+      }
+    },
+    {
+      "id": "github-actions",
+      "without": {
+        "turn1Hits": 4,
+        "turn1LooseHits": 4,
+        "turn1N": 5,
+        "clientP50": 353.2,
+        "searchP50": 87,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://docs.github.com/en/actions/reference/limits"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 349.6,
+        "searchP50": 98.9,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://docs.github.com/en/actions/reference/limits"
+      }
+    },
+    {
+      "id": "kubernetes",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 0,
+        "turn1N": 5,
+        "clientP50": 349.9,
+        "searchP50": 93,
+        "searches": 2,
+        "resolved": true,
+        "topUrl": "https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/"
+      },
+      "with": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 0,
+        "turn1N": 5,
+        "clientP50": 392.5,
+        "searchP50": 127,
+        "searches": 2,
+        "resolved": true,
+        "topUrl": "https://kubernetes.io/docs/reference/kubernetes-api/core/pod-v1/"
+      }
+    },
+    {
+      "id": "terraform",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 0,
+        "turn1N": 5,
+        "clientP50": 388,
+        "searchP50": 92.8,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://spacelift.io/blog/terraform-parallelism"
+      },
+      "with": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 378.8,
+        "searchP50": 106.7,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://developer.hashicorp.com/terraform/cli/commands/apply"
+      }
+    },
+    {
+      "id": "go",
+      "without": {
+        "turn1Hits": 2,
+        "turn1LooseHits": 2,
+        "turn1N": 5,
+        "clientP50": 365.7,
+        "searchP50": 103.6,
+        "searches": 2,
+        "resolved": true,
+        "topUrl": "https://go.dev/doc/modules/managing-dependencies"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 365.4,
+        "searchP50": 114.8,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://github.com/golang/go/blob/master/go.env"
+      }
+    },
+    {
+      "id": "nextjs",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 367.4,
+        "searchP50": 105.7,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://nextjs.org/docs/pages/api-reference/components/image"
+      },
+      "with": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 378.5,
+        "searchP50": 109.1,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://github.com/vercel/next.js/commit/0f14e5333f099222f370e6b00e9534ad33f8b022"
+      }
+    },
+    {
+      "id": "docker",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 366.4,
+        "searchP50": 105.2,
+        "searches": 2,
+        "resolved": true,
+        "topUrl": "https://docs.docker.com/reference/dockerfile/"
+      },
+      "with": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 388.2,
+        "searchP50": 119.5,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://docs.docker.com/reference/dockerfile/"
+      }
+    },
+    {
+      "id": "vite",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 0,
+        "turn1N": 5,
+        "clientP50": 360.3,
+        "searchP50": 88.3,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://vite.dev/guide/assets"
+      },
+      "with": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 361.4,
+        "searchP50": 96.2,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://vite.dev/config/build-options"
+      }
+    },
+    {
+      "id": "bun",
+      "without": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 372,
+        "searchP50": 106,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://bun.com/docs/runtime/bunfig"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 368.8,
+        "searchP50": 107.7,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://bun.com/docs/runtime/bunfig"
+      }
+    },
+    {
+      "id": "stripe",
+      "without": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 340.3,
+        "searchP50": 85.5,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://docs.stripe.com/api/idempotent_requests"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 356.3,
+        "searchP50": 97.1,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://docs.stripe.com/api/idempotent_requests"
+      }
+    },
+    {
+      "id": "nginx",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 0,
+        "turn1N": 5,
+        "clientP50": 371,
+        "searchP50": 106.7,
+        "searches": 2,
+        "resolved": true,
+        "topUrl": "https://serverfault.com/q/787919"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 415.2,
+        "searchP50": 148.1,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://nginx.org/en/docs/ngx%5Fcore%5Fmodule.html"
+      }
+    },
+    {
+      "id": "rabbitmq",
+      "without": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 360.9,
+        "searchP50": 95.8,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://www.rabbitmq.com/docs/consumers"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 368.6,
+        "searchP50": 103.6,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://www.rabbitmq.com/docs/consumers"
+      }
+    },
+    {
+      "id": "prometheus",
+      "without": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 374.2,
+        "searchP50": 117,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://prometheus.io/docs/prometheus/latest/configuration/configuration/"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 400.2,
+        "searchP50": 149.4,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://prometheus.io/docs/prometheus/latest/configuration/configuration/"
+      }
+    },
+    {
+      "id": "ansible",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 0,
+        "turn1N": 5,
+        "clientP50": 350.6,
+        "searchP50": 95,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://docs.ansible.com/projects/ansible/latest/playbook%5Fguide/playbooks%5Fstrategies.html"
+      },
+      "with": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 392.1,
+        "searchP50": 131.4,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://docs.ansible.com/projects/ansible/latest/playbook%5Fguide/playbooks%5Fstrategies.html"
+      }
+    },
+    {
+      "id": "helm",
+      "without": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 347.6,
+        "searchP50": 86.7,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://helm.sh/docs/helm/helm_install/"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 375.8,
+        "searchP50": 104.5,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://helm.sh/docs/helm/helm_install/"
+      }
+    },
+    {
+      "id": "playwright",
+      "without": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 357.6,
+        "searchP50": 98.9,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://playwright.dev/docs/test-timeouts"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 358.1,
+        "searchP50": 110.3,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://playwright.dev/docs/test-timeouts"
+      }
+    },
+    {
+      "id": "jest",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 0,
+        "turn1N": 5,
+        "clientP50": 379.5,
+        "searchP50": 138.7,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://jestjs.io/docs/api"
+      },
+      "with": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 387,
+        "searchP50": 127.1,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://jestjs.io/docs/configuration"
+      }
+    },
+    {
+      "id": "webpack",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 346.9,
+        "searchP50": 90.2,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://docs.webpack.js.org/configuration/performance"
+      },
+      "with": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 372.8,
+        "searchP50": 107.6,
+        "searches": 3,
+        "resolved": false,
+        "topUrl": "https://webpack.js.org/configuration/performance/"
+      }
+    },
+    {
+      "id": "sqlite",
+      "without": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 377.4,
+        "searchP50": 114.9,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://www.sqlite.org/limits.html"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 438.2,
+        "searchP50": 169.1,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://www.sqlite.org/limits.html"
+      }
+    },
+    {
+      "id": "npm",
+      "without": {
+        "turn1Hits": 0,
+        "turn1LooseHits": 0,
+        "turn1N": 5,
+        "clientP50": 367.4,
+        "searchP50": 97.8,
+        "searches": 3,
+        "resolved": true,
+        "topUrl": "https://stackoverflow.com/questions/51434006/how-to-fix-timeout-for-packages-on-npm-install"
+      },
+      "with": {
+        "turn1Hits": 5,
+        "turn1LooseHits": 5,
+        "turn1N": 5,
+        "clientP50": 365.9,
+        "searchP50": 108.1,
+        "searches": 1,
+        "resolved": true,
+        "topUrl": "https://docs.npmjs.com/cli/v11/using-npm/config/"
+      }
+    }
+  ],
+  "chains": [
+    {
+      "id": "postgres",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "postgres connection limit",
+          "hit": true,
+          "clientMs": 371.3,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+        }
+      ]
+    },
+    {
+      "id": "postgres",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "postgres connection limit",
+          "hit": true,
+          "clientMs": 378,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+        }
+      ]
+    },
+    {
+      "id": "github-actions",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "github actions job time limit",
+          "hit": true,
+          "clientMs": 353.2,
+          "status": 200,
+          "needleIndex": 4,
+          "needleUrl": "https://codemany.com/articles/github-actions-timeout-minutes"
+        }
+      ]
+    },
+    {
+      "id": "github-actions",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "github actions job time limit",
+          "hit": true,
+          "clientMs": 358.5,
+          "status": 200,
+          "needleIndex": 2,
+          "needleUrl": "https://github.com/github/docs/issues/7984"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "cond": "without",
+      "resolved": true,
+      "searches": 2,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "kubernetes pod shutdown wait",
+          "hit": false,
+          "clientMs": 345.8,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "how long a pod has to exit",
+          "hit": true,
+          "clientMs": 367.3,
+          "status": 200,
+          "needleIndex": 1,
+          "needleUrl": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+          "tops": [
+            {
+              "title": "Termination of Pods | Kubernetes",
+              "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/"
+            },
+            {
+              "title": "Pod Lifecycle | Kubernetes",
+              "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "title": "Pod deletion –",
+              "url": "https://learning.exoscale.com/cka/workload/exercises/pod-deletion/"
+            },
+            {
+              "title": "Gracefully delete pods from the Kubelet",
+              "url": "https://github.com/GoogleCloudPlatform/kubernetes/pull/8641"
+            },
+            {
+              "title": "Prevent pods from defaulting to zero second grace periods",
+              "url": "https://github.com/kubernetes/kubernetes/pull/102025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "cond": "with",
+      "resolved": true,
+      "searches": 2,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "kubernetes pod shutdown wait",
+          "hit": false,
+          "clientMs": 376.8,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "how long a pod has to exit",
+          "hit": true,
+          "clientMs": 404.3,
+          "status": 200,
+          "needleIndex": 1,
+          "needleUrl": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+          "tops": [
+            {
+              "title": "Termination of Pods | Kubernetes",
+              "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/"
+            },
+            {
+              "title": "Pod Lifecycle | Kubernetes",
+              "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "title": "IRevision.TemplateTerminationGracePeriodSecond Property",
+              "url": "https://learn.microsoft.com/en-us/dotnet/api/microsoft.azure.powershell.cmdlets.app.models.irevision.templateterminationgraceperiodsecond?view=az-ps-latest"
+            },
+            {
+              "title": "Gracefully delete pods from the Kubelet",
+              "url": "https://github.com/GoogleCloudPlatform/kubernetes/pull/8641"
+            },
+            {
+              "title": "Pod | Kubernetes",
+              "url": "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/?%3Butm_campaign=airflow-in-action-wix&%3Butm_medium=web&wtime=4s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terraform",
+      "cond": "without",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "terraform apply concurrency",
+          "hit": false,
+          "clientMs": 525.3,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "terraform how many resources change at once",
+          "hit": false,
+          "clientMs": 355.8,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Terraform Parallelism: How It Works, Tuning & Best Practices",
+              "url": "https://spacelift.io/blog/terraform-parallelism"
+            },
+            {
+              "title": "How Apply Executes a Plan · Terraform · RunBook Academy",
+              "url": "https://runbook.academy/courses/terraform/lessons/terraform-arch-apply/"
+            },
+            {
+              "title": "Parallelism and -parallelism · Terraform · RunBook Academy",
+              "url": "https://runbook.academy/courses/terraform/lessons/terraform-deps-parallelism/"
+            },
+            {
+              "title": "Does Terraform batch resource creation automatically?",
+              "url": "https://stackoverflow.com/questions/71334570/does-terraform-batch-resource-creation-automatically"
+            },
+            {
+              "title": "terraform plan command reference | Terraform | HashiCorp Developer",
+              "url": "https://developer.hashicorp.com/terraform/cli/commands/plan"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "terraform graph walk limit",
+          "hit": false,
+          "clientMs": 349.7,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Dependency Graph | Terraform | HashiCorp Developer",
+              "url": "https://developer.hashicorp.com/terraform/internals/graph"
+            },
+            {
+              "title": "Make parallelism a provider-level configuration · Issue #37554 · hashicorp/terraform",
+              "url": "https://github.com/hashicorp/terraform/issues/37554"
+            },
+            {
+              "title": "Dependency Graph and Plan :: Irurueta Docs",
+              "url": "https://www.irurueta.com/backend/terraform/dependency-graph-and-plan.html"
+            },
+            {
+              "title": "internal/dag/walk.go",
+              "url": "https://github.com/hashicorp/terraform/blob/v1.17.2/internal/dag/walk.go"
+            },
+            {
+              "title": "Unusual API Call Patterns When Managing Over 10,000 Resources in a Single Workspace - Terraform - HashiCorp Discuss",
+              "url": "https://discuss.hashicorp.com/t/unusual-api-call-patterns-when-managing-over-10-000-resources-in-a-single-workspace/75852"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terraform",
+      "cond": "with",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "terraform apply concurrency",
+          "hit": false,
+          "clientMs": 396.3,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "terraform how many resources change at once",
+          "hit": false,
+          "clientMs": 339.3,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "internal/command/apply.go",
+              "url": "https://github.com/hashicorp/terraform/blob/8d3a8b76/internal/command/apply.go"
+            },
+            {
+              "title": "content/terraform/v1.12.x/docs/cli/commands/apply.mdx",
+              "url": "https://github.com/hashicorp/web-unified-docs/blob/main/content/terraform/v1.12.x/docs/cli/commands/apply.mdx"
+            },
+            {
+              "title": "terraform apply command reference | Terraform | HashiCorp Developer",
+              "url": "https://developer.hashicorp.com/terraform/cli/commands/apply"
+            },
+            {
+              "title": "Considerations when setting the TFE_PARALLELISM environment variable",
+              "url": "https://www.ibm.com/support/pages/considerations-when-setting-tfeparallelism-environment-variable"
+            },
+            {
+              "title": "Terraform apply usage output, parallelism flag - Concurrency isn't Parallelism",
+              "url": "https://github.com/hashicorp/terraform/issues/11766"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "terraform graph walk limit",
+          "hit": false,
+          "clientMs": 371.9,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Dependency Graph | Terraform | HashiCorp Developer",
+              "url": "https://developer.hashicorp.com/terraform/internals/graph"
+            },
+            {
+              "title": "",
+              "url": "https://raw.githubusercontent.com/hashicorp/web-unified-docs/main/content/terraform/v1.17.x/docs/cli/commands/plan.mdx"
+            },
+            {
+              "title": "content/terraform/v1.14.x/docs/cli/commands/apply.mdx",
+              "url": "https://github.com/hashicorp/web-unified-docs/blob/main/content/terraform/v1.14.x/docs/cli/commands/apply.mdx"
+            },
+            {
+              "title": "Creating a Plan Job",
+              "url": "https://docs.oracle.com/en-us/iaas/Content/ResourceManager/Tasks/create-job-plan.htm"
+            },
+            {
+              "title": "content/terraform/v1.14.x/docs/internals/graph.mdx",
+              "url": "https://github.com/hashicorp/web-unified-docs/blob/main/content/terraform/v1.14.x/docs/internals/graph.mdx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "cond": "without",
+      "resolved": true,
+      "searches": 2,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "go module download proxy",
+          "hit": false,
+          "clientMs": 349.1,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "go get where modules are fetched",
+          "hit": true,
+          "clientMs": 374.9,
+          "status": 200,
+          "needleIndex": 1,
+          "needleUrl": "https://go.dev/doc/modules/managing-dependencies",
+          "tops": [
+            {
+              "title": "Managing module source - The Go Programming Language",
+              "url": "https://go.dev/doc/modules/managing-source"
+            },
+            {
+              "title": "Managing dependencies - The Go Programming Language",
+              "url": "https://go.dev/doc/modules/managing-dependencies"
+            },
+            {
+              "title": "Life of a Go module — jayconrod.com",
+              "url": "https://www.jayconrod.com/posts/118/life-of-a-go-module"
+            },
+            {
+              "title": "What Happens When You Go Get — A Closer Look At The Internals Of Go Modules | Tobi Okewole",
+              "url": "https://www.tobiokewole.com/writing/gomod"
+            },
+            {
+              "title": "Module Mirror and Checksum Database Launched - The Go Programming Language",
+              "url": "https://go.dev/blog/module-mirror-launch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "go module download proxy",
+          "hit": true,
+          "clientMs": 409.4,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://github.com/golang/go/blob/master/go.env"
+        }
+      ]
+    },
+    {
+      "id": "nextjs",
+      "cond": "without",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "nextjs optimized image cache time",
+          "hit": false,
+          "clientMs": 375.8,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "next image cache lifetime",
+          "hit": false,
+          "clientMs": 352,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Image",
+              "url": "https://nextjs.org/docs/pages/api-reference/components/image"
+            },
+            {
+              "title": "0f14e53 BREAKING CHANGE!: bump default `images.minimumCacheTTL` from 1 min to 4 hours (#84105)",
+              "url": "https://github.com/vercel/next.js/commit/0f14e5333f099222f370e6b00e9534ad33f8b022"
+            },
+            {
+              "title": "Image Optimization with Vercel",
+              "url": "https://vercel.com/docs/image-optimization"
+            },
+            {
+              "title": "Image Optimization | Vercel Academy",
+              "url": "https://vercel.com/academy/optimize-your-vercel-account/image-optimization"
+            },
+            {
+              "title": "How to apply max-age in cache control for images in Nextjs?",
+              "url": "https://stackoverflow.com/questions/78706982/how-to-apply-max-age-in-cache-control-for-images-in-nextjs"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "nextjs image ttl setting",
+          "hit": false,
+          "clientMs": 393.4,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Image Component",
+              "url": "https://nextjs.org/docs/app/api-reference/components/image"
+            },
+            {
+              "title": "How to reduce Vercel Image Optimization costs | Vercel Knowledge Base",
+              "url": "https://vercel.com/kb/guide/reduce-image-optimization-costs-on-vercel"
+            },
+            {
+              "title": "BREAKING CHANGE!: bump default `images.minimumCacheTTL` from 1 min to 4 hours",
+              "url": "https://github.com/vercel/next.js/pull/84105"
+            },
+            {
+              "title": "How to apply max-age in cache control for images in Nextjs?",
+              "url": "https://stackoverflow.com/questions/78706982/how-to-apply-max-age-in-cache-control-for-images-in-nextjs"
+            },
+            {
+              "title": "Image Optimization with Vercel",
+              "url": "https://vercel.com/docs/image-optimization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nextjs",
+      "cond": "with",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "nextjs optimized image cache time",
+          "hit": false,
+          "clientMs": 375.9,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "next image cache lifetime",
+          "hit": false,
+          "clientMs": 373.9,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "How to reduce Vercel Image Optimization costs | Vercel Knowledge Base",
+              "url": "https://vercel.com/kb/guide/reduce-image-optimization-costs-on-vercel"
+            },
+            {
+              "title": "Image Optimization with Vercel",
+              "url": "https://vercel.com/docs/image-optimization"
+            },
+            {
+              "title": "Image",
+              "url": "https://nextjs.org/docs/pages/api-reference/components/image"
+            },
+            {
+              "title": "0f14e53 BREAKING CHANGE!: bump default `images.minimumCacheTTL` from 1 min to 4 hours (#84105)",
+              "url": "https://github.com/vercel/next.js/commit/0f14e5333f099222f370e6b00e9534ad33f8b022"
+            },
+            {
+              "title": "Image",
+              "url": "https://nextjs.org/docs/15/pages/api-reference/components/image"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "nextjs image ttl setting",
+          "hit": false,
+          "clientMs": 338.3,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Image Component",
+              "url": "https://nextjs.org/docs/app/api-reference/components/image"
+            },
+            {
+              "title": "packages/next/src/shared/lib/image-config.ts",
+              "url": "https://github.com/vercel/next.js/blob/canary/packages/next/src/shared/lib/image-config.ts"
+            },
+            {
+              "title": "Image Optimization with Vercel",
+              "url": "https://vercel.com/docs/image-optimization"
+            },
+            {
+              "title": "packages/next/src/server/image-optimizer.ts",
+              "url": "https://github.com/vercel/next.js/blob/canary/packages/next/src/server/image-optimizer.ts"
+            },
+            {
+              "title": "0f14e53 BREAKING CHANGE!: bump default `images.minimumCacheTTL` from 1 min to 4 hours (#84105)",
+              "url": "https://github.com/vercel/next.js/commit/0f14e5333f099222f370e6b00e9534ad33f8b022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docker",
+      "cond": "without",
+      "resolved": true,
+      "searches": 2,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "dockerfile healthcheck timing",
+          "hit": false,
+          "clientMs": 342.5,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "docker healthcheck how often it runs",
+          "hit": true,
+          "clientMs": 360.5,
+          "status": 200,
+          "needleIndex": 1,
+          "needleUrl": "https://gdevops.frama.io/containerization/dockerfile/instructions/HEALTHCHECK/HEALTHCHECK.html",
+          "tops": [
+            {
+              "title": "HealthConfig | Docker Docs",
+              "url": "https://docs.docker.com/reference/api/engine/version/v1.57/schemas/HealthConfig/"
+            },
+            {
+              "title": "HEALTHCHECK tells Docker how to test a container to check that it’s still working — Dockerfile",
+              "url": "https://gdevops.frama.io/containerization/dockerfile/instructions/HEALTHCHECK/HEALTHCHECK.html"
+            },
+            {
+              "title": "Documentation for the --interval flag of the HEALTHCHECK instruction is incorrect",
+              "url": "https://github.com/docker/docs/issues/24096"
+            },
+            {
+              "title": "Docker HEALTHCHECK: Probe Timing, Start Period, and Failure Counting - Servers Academy",
+              "url": "https://servers.academy/docker-healthcheck-probe-timing-start-period/"
+            },
+            {
+              "title": "daemon/health.go",
+              "url": "https://github.com/moby/moby/blob/master/daemon/health.go"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docker",
+      "cond": "with",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "dockerfile healthcheck timing",
+          "hit": false,
+          "clientMs": 388.2,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "docker healthcheck how often it runs",
+          "hit": false,
+          "clientMs": 372.6,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "daemon/health.go",
+              "url": "https://github.com/moby/moby/blob/master/daemon/health.go"
+            },
+            {
+              "title": "HealthConfig | Docker Docs",
+              "url": "https://docs.docker.com/reference/api/engine/version/v1.57/schemas/HealthConfig/"
+            },
+            {
+              "title": "Workload specification | Docker Docs",
+              "url": "https://docs.docker.com/reference/compose-file/workload-spec/"
+            },
+            {
+              "title": "Changed default value of the startInterval to 5s",
+              "url": "https://github.com/moby/moby/pull/47799"
+            },
+            {
+              "title": "",
+              "url": "https://raw.githubusercontent.com/docker/cli/v29.9.2/docs/reference/commandline/container_run.md"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "dockerfile container health defaults",
+          "hit": false,
+          "clientMs": 379.8,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Dockerfile reference | Docker Docs",
+              "url": "https://docs.docker.com/reference/dockerfile/"
+            },
+            {
+              "title": "daemon/health.go",
+              "url": "https://github.com/moby/moby/blob/master/daemon/health.go"
+            },
+            {
+              "title": "daemon/health.go",
+              "url": "https://github.com/docker/docker/blob/v20.10.27/daemon/health.go"
+            },
+            {
+              "title": "HealthConfig | Docker Docs",
+              "url": "https://docs.docker.com/reference/api/engine/version/v1.57/schemas/HealthConfig/"
+            },
+            {
+              "title": "podman-healthcheck — Podman  documentation",
+              "url": "https://docs.podman.io/en/latest/markdown/podman-healthcheck.1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vite",
+      "cond": "without",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "vite small asset embedding",
+          "hit": false,
+          "clientMs": 360.3,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "vite when files become base64",
+          "hit": false,
+          "clientMs": 348.8,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Static Asset Handling | Vite",
+              "url": "https://vite.dev/guide/assets"
+            },
+            {
+              "title": "Build Options | Vite",
+              "url": "https://vite.dev/config/build-options"
+            },
+            {
+              "title": "Fontfiles get base64 encoded into css · vitejs/vite · Discussion #19322 · GitHub",
+              "url": "https://github.com/vitejs/vite/discussions/19322"
+            },
+            {
+              "title": "Vite cannot force images smaller than assetsInlineLimit option bytes to not inline",
+              "url": "https://github.com/vitejs/vite/issues/14064"
+            },
+            {
+              "title": "When images disappear from the network tab - Dimitrios Filippou",
+              "url": "https://www.jimfilippou.com/articles/2025/when-images-dissapear-from-network-tab"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "vite inline asset threshold",
+          "hit": false,
+          "clientMs": 372.7,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Build Options | Vite",
+              "url": "https://vite.dev/config/build-options"
+            },
+            {
+              "title": "Static Asset Handling | Vite",
+              "url": "https://vite.dev/guide/assets"
+            },
+            {
+              "title": "Asset Handling and Optimization | vitejs/vite | DeepWiki",
+              "url": "https://deepwiki.com/vitejs/vite/8.2-asset-handling-and-optimization"
+            },
+            {
+              "title": "When images disappear from the network tab - Dimitrios Filippou",
+              "url": "https://www.jimfilippou.com/articles/2025/when-images-dissapear-from-network-tab"
+            },
+            {
+              "title": "Asset Pipeline · vite-mastery",
+              "url": "https://vite-mastery.cyrusdoyle.me/en/docs/07-build-pipeline/02-asset-pipeline"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vite",
+      "cond": "with",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "vite small asset embedding",
+          "hit": false,
+          "clientMs": 357.1,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "vite when files become base64",
+          "hit": false,
+          "clientMs": 351.6,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Build Options | Vite",
+              "url": "https://vite.dev/config/build-options"
+            },
+            {
+              "title": "Static Asset Handling | Vite",
+              "url": "https://vite.dev/guide/assets"
+            },
+            {
+              "title": "Build Options",
+              "url": "https://v8.vite.dev/config/build-options.md"
+            },
+            {
+              "title": "docs/config/build-options.md",
+              "url": "https://github.com/vitejs/vite/blob/v8.0.8/docs/config/build-options.md"
+            },
+            {
+              "title": "Build Options | Vite",
+              "url": "https://v4.vitejs.dev/config/build-options"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "vite inline asset threshold",
+          "hit": false,
+          "clientMs": 354.7,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Build Options | Vite",
+              "url": "https://vite.dev/config/build-options"
+            },
+            {
+              "title": "",
+              "url": "https://raw.githubusercontent.com/vitejs/vite/v5.2.11/packages/vite/src/node/build.ts"
+            },
+            {
+              "title": "Static Asset Handling | Vite",
+              "url": "https://vite.dev/guide/assets"
+            },
+            {
+              "title": "packages/vite/src/node/plugins/asset.ts",
+              "url": "https://github.com/vitejs/vite/blob/037f801075ec35bb6e52145d659f71a23813c48f/packages/vite/src/node/plugins/asset.ts"
+            },
+            {
+              "title": "docs/config/build-options.md",
+              "url": "https://github.com/vitejs/vite/blob/main/docs/config/build-options.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bun",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "bun analytics default",
+          "hit": true,
+          "clientMs": 382.7,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://bun.com/docs/runtime/bunfig"
+        }
+      ]
+    },
+    {
+      "id": "bun",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "bun analytics default",
+          "hit": true,
+          "clientMs": 781.2,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://bun.com/docs/runtime/bunfig"
+        }
+      ]
+    },
+    {
+      "id": "stripe",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "stripe idempotency key lifetime",
+          "hit": true,
+          "clientMs": 341.8,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://docs.stripe.com/api/idempotent_requests"
+        }
+      ]
+    },
+    {
+      "id": "stripe",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "stripe idempotency key lifetime",
+          "hit": true,
+          "clientMs": 356.3,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://docs.stripe.com/api/idempotent_requests"
+        }
+      ]
+    },
+    {
+      "id": "nginx",
+      "cond": "without",
+      "resolved": true,
+      "searches": 2,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "nginx worker connection cap",
+          "hit": false,
+          "clientMs": 363.1,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "nginx events connection limit",
+          "hit": true,
+          "clientMs": 396.4,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://nginx.org/en/docs/ngx%5Fcore%5Fmodule.html",
+          "tops": [
+            {
+              "title": "Core functionality",
+              "url": "https://nginx.org/en/docs/ngx%5Fcore%5Fmodule.html"
+            },
+            {
+              "title": "How to tune worker_connections in Nginx",
+              "url": "https://www.simplified.guide/nginx/tune-worker-connections"
+            },
+            {
+              "title": "worker_connections — Directive Reference | NGINX101",
+              "url": "https://nginx101.com/directives/worker_connections/"
+            },
+            {
+              "title": "Optimal value for Nginx worker_connections",
+              "url": "https://serverfault.com/q/787919"
+            },
+            {
+              "title": "NGINX worker_connections & worker_processes: Sizing For Real Traffic",
+              "url": "https://www.netdata.cloud/guides/nginx/nginx-worker-connections-tuning/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nginx",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "nginx worker connection cap",
+          "hit": true,
+          "clientMs": 375.8,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://nginx.org/en/docs/ngx%5Fcore%5Fmodule.html"
+        }
+      ]
+    },
+    {
+      "id": "rabbitmq",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "rabbitmq consumer ack deadline",
+          "hit": true,
+          "clientMs": 371.7,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://www.rabbitmq.com/docs/consumers"
+        }
+      ]
+    },
+    {
+      "id": "rabbitmq",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "rabbitmq consumer ack deadline",
+          "hit": true,
+          "clientMs": 346.3,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://www.rabbitmq.com/docs/consumers"
+        }
+      ]
+    },
+    {
+      "id": "prometheus",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "prometheus scrape request deadline",
+          "hit": true,
+          "clientMs": 374.2,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://prometheus.io/docs/prometheus/latest/configuration/configuration/"
+        }
+      ]
+    },
+    {
+      "id": "prometheus",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "prometheus scrape request deadline",
+          "hit": true,
+          "clientMs": 401,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://prometheus.io/docs/prometheus/latest/configuration/configuration/"
+        }
+      ]
+    },
+    {
+      "id": "ansible",
+      "cond": "without",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "ansible parallel host tasks",
+          "hit": false,
+          "clientMs": 507,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "ansible how many hosts at once",
+          "hit": false,
+          "clientMs": 329.3,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Controlling playbook execution: strategies and more ",
+              "url": "https://docs.ansible.com/projects/ansible/latest/playbook%5Fguide/playbooks%5Fstrategies.html"
+            },
+            {
+              "title": "Does Ansible manages all hosts in parallel or just five? (-f and :serial)",
+              "url": "https://stackoverflow.com/questions/54077230/does-ansible-manages-all-hosts-in-parallel-or-just-five-f-and-serial"
+            },
+            {
+              "title": "Ansible Forks — Parallel Execution and Performance",
+              "url": "https://www.ansiblebyexample.com/articles/ansible-forks-parallel-execution-and-performance"
+            },
+            {
+              "title": "How to implement parallelism and rolling updates in Ansible",
+              "url": "https://www.redhat.com/en/blog/ansible-parallel-serial-keyword"
+            },
+            {
+              "title": "How to patch multiple hosts / servers concurrently using Ansible ? - Red Hat Customer Portal",
+              "url": "https://access.redhat.com/solutions/7036325"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "ansible concurrency setting",
+          "hit": false,
+          "clientMs": 361.9,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Controlling playbook execution: strategies and more ",
+              "url": "https://docs.ansible.com/projects/ansible/latest/playbook%5Fguide/playbooks%5Fstrategies.html"
+            },
+            {
+              "title": "ansible-playbook ",
+              "url": "https://docs.ansible.com/projects/ansible-core/2.21/cli/ansible-playbook.html"
+            },
+            {
+              "title": "How to implement parallelism and rolling updates in Ansible",
+              "url": "https://www.redhat.com/en/blog/ansible-parallel-serial-keyword"
+            },
+            {
+              "title": "Ansible: How to override default forks value with value larger than 5 from code or inventory?",
+              "url": "https://stackoverflow.com/questions/75654992/ansible-how-to-override-default-forks-value-with-value-larger-than-5-from-code"
+            },
+            {
+              "title": "20. Job Templates — Ansible AWX community documentation",
+              "url": "https://docs.ansible.com/projects/awx/en/24.6.1/userguide/job_templates.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ansible",
+      "cond": "with",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "ansible parallel host tasks",
+          "hit": false,
+          "clientMs": 397.5,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "ansible how many hosts at once",
+          "hit": false,
+          "clientMs": 351,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Controlling playbook execution: strategies and more ",
+              "url": "https://docs.ansible.com/projects/ansible/latest/playbook%5Fguide/playbooks%5Fstrategies.html"
+            },
+            {
+              "title": "ansible-playbook ",
+              "url": "https://docs.ansible.com/projects/ansible-core/2.21/cli/ansible-playbook.html"
+            },
+            {
+              "title": "Playbook Keywords — Ansible Community Documentation",
+              "url": "https://docs.ansible.com/projects/ansible/latest/reference_appendices/playbooks_keywords.html"
+            },
+            {
+              "title": "The Ansible Configuration File — Ansible Documentation",
+              "url": "https://web.archive.org/web/20141020113343/docs.ansible.com/intro_configuration.html"
+            },
+            {
+              "title": "ansible.builtin.linear strategy – Executes tasks in a linear fashion ",
+              "url": "https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/linear%5Fstrategy.html"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "ansible concurrency setting",
+          "hit": false,
+          "clientMs": 369.1,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Controlling playbook execution: strategies and more ",
+              "url": "https://docs.ansible.com/projects/ansible/8/playbook%5Fguide/playbooks_strategies.html"
+            },
+            {
+              "title": "Glossary ",
+              "url": "https://docs.ansible.com/projects/ansible/latest/reference%5Fappendices/glossary.html"
+            },
+            {
+              "title": "ansible ",
+              "url": "https://docs.ansible.com/projects/ansible-core/2.20/cli/ansible.html"
+            },
+            {
+              "title": "ansible-playbook ",
+              "url": "https://docs.ansible.com/projects/ansible-core/2.21/cli/ansible-playbook.html"
+            },
+            {
+              "title": "Controlling playbook execution: strategies and more — Ansible Core Documentation",
+              "url": "https://docs.ansible.com/projects/ansible-core/2.20/playbook_guide/playbooks_strategies.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helm",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "helm install wait time",
+          "hit": true,
+          "clientMs": 347.6,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://helm.sh/docs/helm/helm_install/"
+        }
+      ]
+    },
+    {
+      "id": "helm",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "helm install wait time",
+          "hit": true,
+          "clientMs": 383,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://helm.sh/docs/helm/helm_install/"
+        }
+      ]
+    },
+    {
+      "id": "playwright",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "playwright test time limit",
+          "hit": true,
+          "clientMs": 347.5,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://playwright.dev/docs/test-timeouts"
+        }
+      ]
+    },
+    {
+      "id": "playwright",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "playwright test time limit",
+          "hit": true,
+          "clientMs": 372.1,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://playwright.dev/docs/test-timeouts"
+        }
+      ]
+    },
+    {
+      "id": "jest",
+      "cond": "without",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "jest single test time limit",
+          "hit": false,
+          "clientMs": 394.1,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "jest how long one test may run",
+          "hit": false,
+          "clientMs": 344.7,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "How can I increase the test time out value in jest?",
+              "url": "https://stackoverflow.com/questions/68811529/how-can-i-increase-the-test-time-out-value-in-jest"
+            },
+            {
+              "title": "Jest: Exceeded timeout of 5000 ms for a test. Add a timeout value to this test | bobbyhadz",
+              "url": "https://bobbyhadz.com/blog/jest-exceeded-timeout-of-5000-ms-for-test"
+            },
+            {
+              "title": "Why isn't Jest applying my timeout when I use jest.setTimeout()? [duplicate]",
+              "url": "https://stackoverflow.com/questions/72116017/why-isnt-jest-applying-my-timeout-when-i-use-jest-settimeout"
+            },
+            {
+              "title": "Put time limit on Jest test?",
+              "url": "https://stackoverflow.com/questions/56344481/put-time-limit-on-jest-test"
+            },
+            {
+              "title": "setTimeout per test?",
+              "url": "https://github.com/jestjs/jest/issues/5055"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "jest per test deadline",
+          "hit": false,
+          "clientMs": 378.2,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "setTimeout per test?",
+              "url": "https://github.com/jestjs/jest/issues/5055"
+            },
+            {
+              "title": "fix: make timeouts on a test refer to timeout parameter, rather than jest.setTimeout()",
+              "url": "https://github.com/jestjs/jest/pull/13830"
+            },
+            {
+              "title": "Globals · Jest",
+              "url": "https://jestjs.io/docs/api"
+            },
+            {
+              "title": "FauxFaux/jest-fixup-timeouts",
+              "url": "https://github.com/FauxFaux/jest-fixup-timeouts"
+            },
+            {
+              "title": "How to configure jest to fail when it takes more than x seconds",
+              "url": "https://stackoverflow.com/questions/68355366/how-to-configure-jest-to-fail-when-it-takes-more-than-x-seconds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jest",
+      "cond": "with",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "jest single test time limit",
+          "hit": false,
+          "clientMs": 387,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "jest how long one test may run",
+          "hit": false,
+          "clientMs": 364.8,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Configuring Jest · Jest",
+              "url": "https://jestjs.io/docs/30.0/configuration"
+            },
+            {
+              "title": "Configuring Jest · Jest",
+              "url": "https://jestjs.io/docs/29.7/configuration"
+            },
+            {
+              "title": "Globals · Jest",
+              "url": "https://jestjs.io/docs/api"
+            },
+            {
+              "title": "Configuring Jest · Jest",
+              "url": "https://jestjs.io/docs/configuration"
+            },
+            {
+              "title": "Configuring Jest · Jest",
+              "url": "https://jestjs.io/docs/next/configuration"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "jest per test deadline",
+          "hit": false,
+          "clientMs": 380,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Configuring Jest · Jest",
+              "url": "https://jestjs.io/docs/configuration"
+            },
+            {
+              "title": "Jest CLI Options · Jest",
+              "url": "https://jestjs.io/docs/cli"
+            },
+            {
+              "title": "Configuring Jest · Jest",
+              "url": "https://jestjs.io/docs/30.0/configuration"
+            },
+            {
+              "title": "packages/jest-types/src/Config.ts",
+              "url": "https://github.com/jestjs/jest/blob/main/packages/jest-types/src/Config.ts"
+            },
+            {
+              "title": "Configuring Jest · Jest",
+              "url": "https://jestjs.io/docs/29.7/configuration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "webpack",
+      "cond": "without",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "webpack asset size warning",
+          "hit": false,
+          "clientMs": 346.9,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "webpack when it warns about a big file",
+          "hit": false,
+          "clientMs": 359.3,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Performance | webpack",
+              "url": "https://webpack.js.org/configuration/performance/"
+            },
+            {
+              "title": "Setting performance budgets with webpack  |  Articles  |  web.dev",
+              "url": "https://web.dev/articles/codelab-setting-performance-budgets-with-webpack"
+            },
+            {
+              "title": "Enforcing performance budgets with webpack | CSS-Tricks",
+              "url": "https://css-tricks.com/enforcing-performance-budgets-with-webpack/"
+            },
+            {
+              "title": "",
+              "url": "https://docs.webpack.js.org/configuration/performance"
+            },
+            {
+              "title": "Webpack 4 \"size exceeds the recommended limit (244 KiB)\"",
+              "url": "https://stackoverflow.com/questions/49348365/webpack-4-size-exceeds-the-recommended-limit-244-kib"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "webpack individual output size hint",
+          "hit": false,
+          "clientMs": 357.2,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Performance | webpack",
+              "url": "https://webpack.js.org/configuration/performance/"
+            },
+            {
+              "title": "",
+              "url": "https://docs.webpack.js.org/configuration/performance"
+            },
+            {
+              "title": "CLI Flags",
+              "url": "https://docs.webpack.js.org/api/cli/flags"
+            },
+            {
+              "title": "Medium",
+              "url": "https://medium.com/webpack/webpack-performance-budgets-13d4880fbf6d"
+            },
+            {
+              "title": "Setting performance budgets with webpack  |  Articles  |  web.dev",
+              "url": "https://web.dev/articles/codelab-setting-performance-budgets-with-webpack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "webpack",
+      "cond": "with",
+      "resolved": false,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "webpack asset size warning",
+          "hit": false,
+          "clientMs": 372.9,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "webpack when it warns about a big file",
+          "hit": false,
+          "clientMs": 358.2,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "",
+              "url": "https://docs.webpack.js.org/configuration/performance"
+            },
+            {
+              "title": "Performance | webpack",
+              "url": "https://webpack.js.org/configuration/performance/"
+            },
+            {
+              "title": "CLI Flags",
+              "url": "https://docs.webpack.js.org/api/cli/flags"
+            },
+            {
+              "title": "types/webpack/v4/index.d.ts",
+              "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/webpack/v4/index.d.ts"
+            },
+            {
+              "title": "feat(performance): webpack performance budgets",
+              "url": "https://github.com/webpack/webpack/pull/3350"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "webpack individual output size hint",
+          "hit": false,
+          "clientMs": 359.8,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Performance | webpack",
+              "url": "https://webpack.js.org/configuration/performance/"
+            },
+            {
+              "title": "",
+              "url": "https://docs.webpack.js.org/configuration/performance"
+            },
+            {
+              "title": "CLI Flags",
+              "url": "https://docs.webpack.js.org/api/cli/flags"
+            },
+            {
+              "title": "types/webpack/v4/index.d.ts",
+              "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/webpack/v4/index.d.ts"
+            },
+            {
+              "title": "",
+              "url": "https://docs.webpack.js.org/guides/production"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sqlite",
+      "cond": "without",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "sqlite column count limit",
+          "hit": true,
+          "clientMs": 388.7,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://www.sqlite.org/limits.html"
+        }
+      ]
+    },
+    {
+      "id": "sqlite",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "sqlite column count limit",
+          "hit": true,
+          "clientMs": 438.2,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://www.sqlite.org/limits.html"
+        }
+      ]
+    },
+    {
+      "id": "npm",
+      "cond": "without",
+      "resolved": true,
+      "searches": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "npm http request time limit",
+          "hit": false,
+          "clientMs": 389,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null
+        },
+        {
+          "turn": 2,
+          "query": "npm how long a download may take",
+          "hit": false,
+          "clientMs": 338.5,
+          "status": 200,
+          "needleIndex": null,
+          "needleUrl": null,
+          "tops": [
+            {
+              "title": "Demystifying npm package installation: Insights, analysis and optimization tips - DEV Community",
+              "url": "https://dev.to/pavel-zeman/demystifying-npm-package-installation-insights-analysis-and-optimization-tips-4nmj"
+            },
+            {
+              "title": "Profiling `npm install` times – Jesús Leganés-Combarro 'piranna' – To do what anyone can do, leave it to anyone else",
+              "url": "https://piranna.github.io/2023/02/05/Profiling-npm-install-times/"
+            },
+            {
+              "title": "Why is \"npm install\" really slow?",
+              "url": "https://stackoverflow.com/questions/41524903/why-is-npm-install-really-slow/51771745"
+            },
+            {
+              "title": "[BUG] npm fetch time massively inflated",
+              "url": "https://github.com/npm/cli/issues/8590"
+            },
+            {
+              "title": "[BUG] npm install hangs for several minutes while downloading tarballs from registry that redirects package downloads to s3 links",
+              "url": "https://github.com/npm/cli/issues/6517"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "query": "npm registry request deadline",
+          "hit": true,
+          "clientMs": 328.2,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://github.com/npm/npm-registry-fetch/blob/main/README.md",
+          "tops": [
+            {
+              "title": "README.md",
+              "url": "https://github.com/npm/npm-registry-fetch/blob/main/README.md"
+            },
+            {
+              "title": "config | npm Docs",
+              "url": "https://docs.npmjs.com/cli/v7/using-npm/config/"
+            },
+            {
+              "title": "Increase default timeout value from 30s to 5m",
+              "url": "https://github.com/npm/npm-registry-fetch/pull/28"
+            },
+            {
+              "title": "GitHub - npm/npm-registry-client · GitHub",
+              "url": "https://github.com/npm/npm-registry-client/tree/latest"
+            },
+            {
+              "title": "HTTP endpoints | pnpm",
+              "url": "https://pnpm.io/pnpr/endpoints"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "npm",
+      "cond": "with",
+      "resolved": true,
+      "searches": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "query": "npm http request time limit",
+          "hit": true,
+          "clientMs": 365.9,
+          "status": 200,
+          "needleIndex": 0,
+          "needleUrl": "https://docs.npmjs.com/cli/v11/using-npm/config/"
+        }
+      ]
+    }
+  ],
+  "spentDollars": 0.9,
+  "httpErrors": 0
+}

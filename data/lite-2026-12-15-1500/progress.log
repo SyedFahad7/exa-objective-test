@@ -1,0 +1,239 @@
+start 2026-12-15T09:29:19.347Z tz=Asia/Calcutta place={"city":"Hyderabad","region":"Telangana","country":"IN","timezone":"Asia/Kolkata","org":"AS24560 Bharti Airtel Ltd., Telemedia Services"}
+warmup status=200 clientMs=519.6 searchTime=128.9 err= spent=0
+main: highlights, with and without objective
+main postgres with r1 client=378 search=126.4 hit=true loose=true idx=0 http=200 spent=0
+main postgres without r1 client=371.3 search=107.7 hit=true loose=true idx=0 http=200 spent=0
+main postgres without r2 client=362.1 search=110.9 hit=true loose=true idx=0 http=200 spent=0
+main postgres with r2 client=403.4 search=159.3 hit=true loose=true idx=0 http=200 spent=0
+main postgres with r3 client=418.1 search=143 hit=true loose=true idx=0 http=200 spent=0
+main postgres without r3 client=346.1 search=88.8 hit=true loose=true idx=0 http=200 spent=0
+main postgres without r4 client=365 search=79.4 hit=true loose=true idx=0 http=200 spent=0
+main postgres with r4 client=386.9 search=123.6 hit=true loose=true idx=0 http=200 spent=0
+main postgres with r5 client=346.8 search=112.8 hit=true loose=true idx=0 http=200 spent=0
+main postgres without r5 client=350.4 search=103.8 hit=true loose=true idx=0 http=200 spent=0
+main github-actions without r1 client=353.2 search=102.9 hit=true loose=true idx=4 http=200 spent=0
+main github-actions with r1 client=358.5 search=99.8 hit=true loose=true idx=2 http=200 spent=0.1
+main github-actions with r2 client=341.9 search=94.1 hit=true loose=true idx=2 http=200 spent=0.1
+main github-actions without r2 client=345.6 search=87 hit=true loose=true idx=4 http=200 spent=0.1
+main github-actions without r3 client=361.5 search=104.4 hit=true loose=true idx=4 http=200 spent=0.1
+main github-actions with r3 client=343.7 search=93.9 hit=true loose=true idx=2 http=200 spent=0.1
+main github-actions with r4 client=362.5 search=106 hit=true loose=true idx=2 http=200 spent=0.1
+main github-actions without r4 client=399 search=85.9 hit=true loose=true idx=4 http=200 spent=0.1
+main github-actions without r5 client=341.9 search=86.3 hit=false loose=false idx=null http=200 spent=0.1
+main github-actions with r5 client=349.6 search=98.9 hit=true loose=true idx=2 http=200 spent=0.1
+main kubernetes with r1 client=376.8 search=129.4 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes without r1 client=345.8 search=101.5 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes without r2 client=366.2 search=103.6 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes with r2 client=383.9 search=139.1 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes with r3 client=392.5 search=125.3 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes without r3 client=349.9 search=89.9 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes without r4 client=383.3 search=89.6 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes with r4 client=419.1 search=109.6 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes with r5 client=394.9 search=127 hit=false loose=false idx=null http=200 spent=0.1
+main kubernetes without r5 client=332.6 search=93 hit=false loose=false idx=null http=200 spent=0.1
+main terraform without r1 client=525.3 search=92.8 hit=false loose=false idx=null http=200 spent=0.1
+main terraform with r1 client=396.3 search=128.3 hit=false loose=true idx=null http=200 spent=0.1
+main terraform with r2 client=375.7 search=106.7 hit=false loose=true idx=null http=200 spent=0.1
+main terraform without r2 client=433.5 search=98.9 hit=false loose=false idx=null http=200 spent=0.1
+main terraform without r3 client=388 search=89.5 hit=false loose=false idx=null http=200 spent=0.1
+main terraform with r3 client=382.6 search=94 hit=false loose=true idx=null http=200 spent=0.1
+main terraform with r4 client=351.7 search=100.1 hit=false loose=true idx=null http=200 spent=0.2
+main terraform without r4 client=360.4 search=98.2 hit=false loose=false idx=null http=200 spent=0.2
+main terraform without r5 client=334.6 search=87.1 hit=false loose=false idx=null http=200 spent=0.2
+main terraform with r5 client=378.8 search=128.6 hit=false loose=true idx=null http=200 spent=0.2
+main go with r1 client=409.4 search=140.6 hit=true loose=true idx=0 http=200 spent=0.2
+main go without r1 client=349.1 search=103.6 hit=false loose=false idx=null http=200 spent=0.2
+main go without r2 client=368.2 search=110.1 hit=false loose=false idx=null http=200 spent=0.2
+main go with r2 client=365.4 search=112.7 hit=true loose=true idx=0 http=200 spent=0.2
+main go with r3 client=361.1 search=114.8 hit=true loose=true idx=0 http=200 spent=0.2
+main go without r3 client=349.6 search=103.5 hit=true loose=true idx=0 http=200 spent=0.2
+main go without r4 client=405.2 search=107.7 hit=true loose=true idx=0 http=200 spent=0.2
+main go with r4 client=374.1 search=116.7 hit=true loose=true idx=0 http=200 spent=0.2
+main go with r5 client=358 search=108.8 hit=true loose=true idx=0 http=200 spent=0.2
+main go without r5 client=365.7 search=102.8 hit=false loose=false idx=null http=200 spent=0.2
+main nextjs without r1 client=375.8 search=108.3 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs with r1 client=375.9 search=110.8 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs with r2 client=378.5 search=102.2 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs without r2 client=383.7 search=128 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs without r3 client=361.2 search=96.8 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs with r3 client=404.8 search=114.1 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs with r4 client=355.3 search=98.8 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs without r4 client=367.4 search=105.7 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs without r5 client=361.7 search=98 hit=false loose=true idx=null http=200 spent=0.2
+main nextjs with r5 client=382.7 search=109.1 hit=false loose=true idx=null http=200 spent=0.2
+main docker with r1 client=388.2 search=129.5 hit=false loose=true idx=null http=200 spent=0.2
+main docker without r1 client=342.5 search=96 hit=false loose=true idx=null http=200 spent=0.3
+main docker without r2 client=365.8 search=98.6 hit=false loose=true idx=null http=200 spent=0.3
+main docker with r2 client=366 search=112.6 hit=false loose=true idx=null http=200 spent=0.3
+main docker with r3 client=414.3 search=104.7 hit=false loose=true idx=null http=200 spent=0.3
+main docker without r3 client=376 search=108.2 hit=false loose=true idx=null http=200 spent=0.3
+main docker without r4 client=370.4 search=105.2 hit=false loose=true idx=null http=200 spent=0.3
+main docker with r4 client=390.3 search=124.5 hit=false loose=true idx=null http=200 spent=0.3
+main docker with r5 client=384.8 search=119.5 hit=false loose=true idx=null http=200 spent=0.3
+main docker without r5 client=366.4 search=125 hit=false loose=true idx=null http=200 spent=0.3
+main vite without r1 client=360.3 search=101.9 hit=false loose=false idx=null http=200 spent=0.3
+main vite with r1 client=357.1 search=107 hit=false loose=true idx=null http=200 spent=0.3
+main vite with r2 client=372.5 search=95.9 hit=false loose=true idx=null http=200 spent=0.3
+main vite without r2 client=370 search=88.3 hit=false loose=false idx=null http=200 spent=0.3
+main vite without r3 client=360.9 search=90.6 hit=false loose=false idx=null http=200 spent=0.3
+main vite with r3 client=339.9 search=96.2 hit=false loose=true idx=null http=200 spent=0.3
+main vite with r4 client=364.2 search=104 hit=false loose=true idx=null http=200 spent=0.3
+main vite without r4 client=358.6 search=86.9 hit=false loose=false idx=null http=200 spent=0.3
+main vite without r5 client=326.5 search=84.5 hit=false loose=false idx=null http=200 spent=0.3
+main vite with r5 client=361.4 search=94 hit=false loose=true idx=null http=200 spent=0.3
+main bun with r1 client=781.2 search=120.4 hit=true loose=true idx=0 http=200 spent=0.3
+main bun without r1 client=382.7 search=126.7 hit=true loose=true idx=0 http=200 spent=0.3
+main bun without r2 client=359 search=106 hit=true loose=true idx=0 http=200 spent=0.3
+main bun with r2 client=376.9 search=107.7 hit=true loose=true idx=0 http=200 spent=0.3
+main bun with r3 client=368.8 search=101 hit=true loose=true idx=0 http=200 spent=0.3
+main bun without r3 client=372 search=100.5 hit=true loose=true idx=0 http=200 spent=0.3
+main bun without r4 client=375.1 search=124.6 hit=true loose=true idx=0 http=200 spent=0.4
+main bun with r4 client=349.6 search=108.6 hit=true loose=true idx=0 http=200 spent=0.4
+main bun with r5 client=348.4 search=91.4 hit=true loose=true idx=0 http=200 spent=0.4
+main bun without r5 client=367.6 search=98.8 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe without r1 client=341.8 search=89 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe with r1 client=356.3 search=101.8 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe with r2 client=336.6 search=95.5 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe without r2 client=335.9 search=85.5 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe without r3 client=337.5 search=82.1 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe with r3 client=372 search=119.9 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe with r4 client=360.9 search=97.1 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe without r4 client=347 search=91 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe without r5 client=340.3 search=85.1 hit=true loose=true idx=0 http=200 spent=0.4
+main stripe with r5 client=342.9 search=93 hit=true loose=true idx=0 http=200 spent=0.4
+main nginx with r1 client=375.8 search=129.7 hit=true loose=true idx=0 http=200 spent=0.4
+main nginx without r1 client=363.1 search=94.8 hit=false loose=false idx=null http=200 spent=0.4
+main nginx without r2 client=371 search=106.7 hit=false loose=false idx=null http=200 spent=0.4
+main nginx with r2 client=424.9 search=171.6 hit=true loose=true idx=0 http=200 spent=0.4
+main nginx with r3 client=405.6 search=144 hit=true loose=true idx=0 http=200 spent=0.4
+main nginx without r3 client=402.3 search=113.2 hit=false loose=false idx=null http=200 spent=0.4
+main nginx without r4 client=380 search=129 hit=false loose=false idx=null http=200 spent=0.4
+main nginx with r4 client=415.2 search=148.1 hit=true loose=true idx=0 http=200 spent=0.4
+main nginx with r5 client=434.9 search=159.7 hit=true loose=true idx=0 http=200 spent=0.4
+main nginx without r5 client=348.8 search=86.9 hit=false loose=false idx=null http=200 spent=0.4
+main rabbitmq without r1 client=371.7 search=117.6 hit=true loose=true idx=0 http=200 spent=0.4
+main rabbitmq with r1 client=346.3 search=103.6 hit=true loose=true idx=0 http=200 spent=0.5
+main rabbitmq with r2 client=338 search=96.5 hit=true loose=true idx=0 http=200 spent=0.5
+main rabbitmq without r2 client=370.2 search=91.6 hit=true loose=true idx=0 http=200 spent=0.5
+main rabbitmq without r3 client=340.6 search=83.6 hit=true loose=true idx=0 http=200 spent=0.5
+main rabbitmq with r3 client=420.7 search=103.6 hit=true loose=true idx=0 http=200 spent=0.5
+main rabbitmq with r4 client=378.2 search=106.7 hit=true loose=true idx=0 http=200 spent=0.5
+main rabbitmq without r4 client=360.9 search=97.1 hit=true loose=true idx=0 http=200 spent=0.5
+main rabbitmq without r5 client=351.3 search=95.8 hit=true loose=true idx=0 http=200 spent=0.5
+main rabbitmq with r5 client=368.6 search=96.2 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus with r1 client=401 search=153.8 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus without r1 client=374.2 search=117 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus without r2 client=387.3 search=116.3 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus with r2 client=397.9 search=144.9 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus with r3 client=400.2 search=149.4 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus without r3 client=363.8 search=116.5 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus without r4 client=464.9 search=124.6 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus with r4 client=400.1 search=146.5 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus with r5 client=413.3 search=158.6 hit=true loose=true idx=0 http=200 spent=0.5
+main prometheus without r5 client=357.8 search=119.4 hit=true loose=true idx=0 http=200 spent=0.5
+main ansible without r1 client=507 search=96.2 hit=false loose=false idx=null http=200 spent=0.5
+main ansible with r1 client=397.5 search=136.3 hit=false loose=true idx=null http=200 spent=0.5
+main ansible with r2 client=396.8 search=131.4 hit=false loose=true idx=null http=200 spent=0.5
+main ansible without r2 client=373.5 search=116.9 hit=false loose=false idx=null http=200 spent=0.5
+main ansible without r3 client=349.7 search=91.5 hit=false loose=false idx=null http=200 spent=0.5
+main ansible with r3 client=392.1 search=147.8 hit=false loose=true idx=null http=200 spent=0.5
+main ansible with r4 client=388.3 search=131.3 hit=false loose=true idx=null http=200 spent=0.6
+main ansible without r4 client=350.6 search=85.7 hit=false loose=false idx=null http=200 spent=0.6
+main ansible without r5 client=349.3 search=95 hit=false loose=false idx=null http=200 spent=0.6
+main ansible with r5 client=360.6 search=123 hit=false loose=true idx=null http=200 spent=0.6
+main helm with r1 client=383 search=104.5 hit=true loose=true idx=0 http=200 spent=0.6
+main helm without r1 client=347.6 search=94.6 hit=true loose=true idx=0 http=200 spent=0.6
+main helm without r2 client=370.6 search=99.4 hit=true loose=true idx=0 http=200 spent=0.6
+main helm with r2 client=379.3 search=102.4 hit=true loose=true idx=0 http=200 spent=0.6
+main helm with r3 client=361.5 search=108.8 hit=true loose=true idx=0 http=200 spent=0.6
+main helm without r3 client=333.8 search=83.5 hit=true loose=true idx=0 http=200 spent=0.6
+main helm without r4 client=389.5 search=86.7 hit=true loose=true idx=0 http=200 spent=0.6
+main helm with r4 client=375.8 search=123 hit=true loose=true idx=0 http=200 spent=0.6
+main helm with r5 client=355.2 search=97 hit=true loose=true idx=0 http=200 spent=0.6
+main helm without r5 client=344.8 search=85.1 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright without r1 client=347.5 search=98.9 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright with r1 client=372.1 search=110.3 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright with r2 client=365.6 search=110.5 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright without r2 client=357.6 search=92.8 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright without r3 client=370.2 search=92.8 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright with r3 client=348.9 search=94.8 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright with r4 client=352.5 search=110.9 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright without r4 client=356.6 search=113.5 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright without r5 client=363 search=111.6 hit=true loose=true idx=0 http=200 spent=0.6
+main playwright with r5 client=358.1 search=100.4 hit=true loose=true idx=0 http=200 spent=0.6
+main jest with r1 client=387 search=126.9 hit=false loose=true idx=null http=200 spent=0.6
+main jest without r1 client=394.1 search=138.7 hit=false loose=false idx=null http=200 spent=0.7
+main jest without r2 client=352.6 search=89.1 hit=false loose=false idx=null http=200 spent=0.7
+main jest with r2 client=374.5 search=118.5 hit=false loose=true idx=null http=200 spent=0.7
+main jest with r3 client=368.8 search=127.1 hit=false loose=true idx=null http=200 spent=0.7
+main jest without r3 client=379.5 search=140.4 hit=false loose=false idx=null http=200 spent=0.7
+main jest without r4 client=424.1 search=171 hit=false loose=false idx=null http=200 spent=0.7
+main jest with r4 client=404.1 search=145.3 hit=false loose=true idx=null http=200 spent=0.7
+main jest with r5 client=406.3 search=141.2 hit=false loose=true idx=null http=200 spent=0.7
+main jest without r5 client=327.4 search=84.5 hit=false loose=false idx=null http=200 spent=0.7
+main webpack without r1 client=346.9 search=90.2 hit=false loose=true idx=null http=200 spent=0.7
+main webpack with r1 client=372.9 search=107.6 hit=false loose=true idx=null http=200 spent=0.7
+main webpack with r2 client=359.8 search=104.9 hit=false loose=true idx=null http=200 spent=0.7
+main webpack without r2 client=334.9 search=92.1 hit=false loose=true idx=null http=200 spent=0.7
+main webpack without r3 client=355.9 search=106.6 hit=false loose=true idx=null http=200 spent=0.7
+main webpack with r3 client=385.7 search=117.5 hit=false loose=true idx=null http=200 spent=0.7
+main webpack with r4 client=358.8 search=102.9 hit=false loose=true idx=null http=200 spent=0.7
+main webpack without r4 client=363 search=87.8 hit=false loose=true idx=null http=200 spent=0.7
+main webpack without r5 client=336 search=86.5 hit=false loose=true idx=null http=200 spent=0.7
+main webpack with r5 client=372.8 search=121.3 hit=false loose=true idx=null http=200 spent=0.7
+main sqlite with r1 client=438.2 search=186.4 hit=true loose=true idx=0 http=200 spent=0.7
+main sqlite without r1 client=388.7 search=134.7 hit=true loose=true idx=0 http=200 spent=0.7
+main sqlite without r2 client=584.3 search=114.9 hit=true loose=true idx=0 http=200 spent=0.7
+main sqlite with r2 client=393.7 search=157.7 hit=true loose=true idx=0 http=200 spent=0.7
+main sqlite with r3 client=448.1 search=180.9 hit=true loose=true idx=0 http=200 spent=0.7
+main sqlite without r3 client=345.1 search=96.2 hit=true loose=true idx=0 http=200 spent=0.7
+main sqlite without r4 client=377.4 search=116.8 hit=true loose=true idx=0 http=200 spent=0.8
+main sqlite with r4 client=438.3 search=163.3 hit=true loose=true idx=0 http=200 spent=0.8
+main sqlite with r5 client=415.9 search=169.1 hit=true loose=true idx=0 http=200 spent=0.8
+main sqlite without r5 client=367.7 search=96.5 hit=true loose=true idx=0 http=200 spent=0.8
+main npm without r1 client=389 search=104.4 hit=false loose=false idx=null http=200 spent=0.8
+main npm with r1 client=365.9 search=118.7 hit=true loose=true idx=0 http=200 spent=0.8
+main npm with r2 client=364.6 search=101.2 hit=true loose=true idx=0 http=200 spent=0.8
+main npm without r2 client=326.2 search=90 hit=false loose=false idx=null http=200 spent=0.8
+main npm without r3 client=367.4 search=107.5 hit=false loose=false idx=null http=200 spent=0.8
+main npm with r3 client=534 search=108.1 hit=true loose=true idx=0 http=200 spent=0.8
+main npm with r4 client=359.4 search=115 hit=true loose=true idx=0 http=200 spent=0.8
+main npm without r4 client=448.9 search=97.8 hit=false loose=false idx=null http=200 spent=0.8
+main npm without r5 client=351.1 search=87.9 hit=false loose=false idx=null http=200 spent=0.8
+main npm with r5 client=366.8 search=102.5 hit=true loose=true idx=0 http=200 spent=0.8
+follow-ups from first timed call
+follow kubernetes without t2 hit=true http=200 spent=0.8
+follow kubernetes with t2 hit=true http=200 spent=0.8
+follow terraform without t2 hit=false http=200 spent=0.8
+follow terraform without t3 hit=false http=200 spent=0.8
+follow terraform with t2 hit=false http=200 spent=0.8
+follow terraform with t3 hit=false http=200 spent=0.8
+follow go without t2 hit=true http=200 spent=0.8
+follow nextjs without t2 hit=false http=200 spent=0.8
+follow nextjs without t3 hit=false http=200 spent=0.8
+follow nextjs with t2 hit=false http=200 spent=0.8
+follow nextjs with t3 hit=false http=200 spent=0.8
+follow docker without t2 hit=true http=200 spent=0.9
+follow docker with t2 hit=false http=200 spent=0.9
+follow docker with t3 hit=false http=200 spent=0.9
+follow vite without t2 hit=false http=200 spent=0.9
+follow vite without t3 hit=false http=200 spent=0.9
+follow vite with t2 hit=false http=200 spent=0.9
+follow vite with t3 hit=false http=200 spent=0.9
+follow nginx without t2 hit=true http=200 spent=0.9
+follow ansible without t2 hit=false http=200 spent=0.9
+follow ansible without t3 hit=false http=200 spent=0.9
+follow ansible with t2 hit=false http=200 spent=0.9
+follow ansible with t3 hit=false http=200 spent=0.9
+follow jest without t2 hit=false http=200 spent=0.9
+follow jest without t3 hit=false http=200 spent=0.9
+follow jest with t2 hit=false http=200 spent=0.9
+follow jest with t3 hit=false http=200 spent=0.9
+follow webpack without t2 hit=false http=200 spent=0.9
+follow webpack without t3 hit=false http=200 spent=0.9
+follow webpack with t2 hit=false http=200 spent=0.9
+follow webpack with t3 hit=false http=200 spent=0.9
+follow npm without t2 hit=false http=200 spent=0.9
+follow npm without t3 hit=true http=200 spent=0.9
+done spent=$0.9 errors=0 stopped=false
+{"main":{"without":{"clientMs":{"n":100,"p50":362.6,"p95":434.3,"min":326.2,"max":584.3},"searchTime":{"n":100,"p50":98.1,"p95":128.1,"min":79.4,"max":171}},"with":{"clientMs":{"n":100,"p50":375.9,"p95":435.1,"min":336.6,"max":781.2},"searchTime":{"n":100,"p50":112.8,"p95":159.9,"min":91.4,"max":186.4}}},"turns":{"firstSearchHitsWithout":46,"firstSearchNWithout":100,"firstSearchHitsWith":60,"firstSearchNWith":100,"firstSearchLooseHitsWithout":61,"firstSearchLooseHitsWith":95,"totalSearchesWithout":38,"totalSearchesWith":35,"unresolvedWithout":6,"unresolvedWith":7,"tasks":20},"place":{"city":"Hyderabad","region":"Telangana","country":"IN","timezone":"Asia/Kolkata","org":"AS24560 Bharti Airtel Ltd., Telemedia Services"}}
