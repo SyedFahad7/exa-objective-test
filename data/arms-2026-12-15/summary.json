@@ -1,0 +1,3080 @@
+{
+  "startedAt": "2026-12-15T12:54:17.992Z",
+  "endedAt": "2026-12-15T12:58:55.718Z",
+  "timezone": "Asia/Kolkata",
+  "place": {
+    "city": "Hyderabad",
+    "region": "Telangana",
+    "country": "IN",
+    "timezone": "Asia/Kolkata",
+    "org": "AS24560 Bharti Airtel Ltd., Telemedia Services"
+  },
+  "seed": 20261215,
+  "type": "lite",
+  "numResults": 5,
+  "stoppedForSpend": false,
+  "spendCap": 6,
+  "spentDollars": 2.776,
+  "httpErrors": 0,
+  "arms": {
+    "none": {
+      "firstN": 100,
+      "strictHits": 45,
+      "strictWilson": {
+        "low": 0.3561453797951198,
+        "high": 0.5475539700255787
+      },
+      "looseHits": 60,
+      "looseWilson": {
+        "low": 0.5020025867910618,
+        "high": 0.6905987135675411
+      },
+      "officialHits": 75,
+      "officialWilson": {
+        "low": 0.656955364519384,
+        "high": 0.8245478863771232
+      },
+      "searches": 38,
+      "unresolved": 6,
+      "searchTime": {
+        "n": 100,
+        "p50": 97.9,
+        "p95": 124.2
+      },
+      "clientMs": {
+        "n": 100,
+        "p50": 373.1,
+        "p95": 405.8
+      }
+    },
+    "prefix": {
+      "firstN": 100,
+      "strictHits": 50,
+      "strictWilson": {
+        "low": 0.4038315303659956,
+        "high": 0.5961684696340044
+      },
+      "looseHits": 70,
+      "looseWilson": {
+        "low": 0.6041514536665332,
+        "high": 0.7810511470506724
+      },
+      "officialHits": 90,
+      "officialWilson": {
+        "low": 0.8256343384950865,
+        "high": 0.9447708629393249
+      },
+      "searches": 37,
+      "unresolved": 7,
+      "searchTime": {
+        "n": 100,
+        "p50": 112,
+        "p95": 147.5
+      },
+      "clientMs": {
+        "n": 100,
+        "p50": 387.6,
+        "p95": 448.2
+      }
+    },
+    "objective": {
+      "firstN": 100,
+      "strictHits": 60,
+      "strictWilson": {
+        "low": 0.5020025867910618,
+        "high": 0.6905987135675411
+      },
+      "looseHits": 95,
+      "looseWilson": {
+        "low": 0.8882495307680808,
+        "high": 0.9784563208456319
+      },
+      "officialHits": 81,
+      "officialWilson": {
+        "low": 0.7222115462093562,
+        "high": 0.8748524849023126
+      },
+      "searches": 35,
+      "unresolved": 7,
+      "searchTime": {
+        "n": 100,
+        "p50": 115.3,
+        "p95": 169.5
+      },
+      "clientMs": {
+        "n": 100,
+        "p50": 391.6,
+        "p95": 455.9
+      }
+    },
+    "positive": {
+      "firstN": 100,
+      "strictHits": 60,
+      "strictWilson": {
+        "low": 0.5020025867910618,
+        "high": 0.6905987135675411
+      },
+      "looseHits": 95,
+      "looseWilson": {
+        "low": 0.8882495307680808,
+        "high": 0.9784563208456319
+      },
+      "officialHits": 85,
+      "officialWilson": {
+        "low": 0.7671644040916763,
+        "high": 0.9069401471634337
+      },
+      "searches": 35,
+      "unresolved": 7,
+      "searchTime": {
+        "n": 100,
+        "p50": 110.1,
+        "p95": 148.8
+      },
+      "clientMs": {
+        "n": 100,
+        "p50": 385.7,
+        "p95": 432.9
+      }
+    },
+    "leak_host": {
+      "firstN": 100,
+      "strictHits": 66,
+      "strictWilson": {
+        "low": 0.5627772885472462,
+        "high": 0.7453847920265184
+      },
+      "looseHits": 100,
+      "looseWilson": {
+        "low": 0.9630065017930143,
+        "high": 1
+      },
+      "officialHits": 90,
+      "officialWilson": {
+        "low": 0.8256343384950865,
+        "high": 0.9447708629393249
+      },
+      "searches": 34,
+      "unresolved": 7,
+      "searchTime": {
+        "n": 100,
+        "p50": 113.5,
+        "p95": 156.1
+      },
+      "clientMs": {
+        "n": 100,
+        "p50": 392.9,
+        "p95": 447.8
+      }
+    },
+    "leak_answer": {
+      "firstN": 100,
+      "strictHits": 65,
+      "strictWilson": {
+        "low": 0.5525444329688796,
+        "high": 0.7363575175690247
+      },
+      "looseHits": 100,
+      "looseWilson": {
+        "low": 0.9630065017930143,
+        "high": 1
+      },
+      "officialHits": 85,
+      "officialWilson": {
+        "low": 0.7671644040916763,
+        "high": 0.9069401471634337
+      },
+      "searches": 34,
+      "unresolved": 6,
+      "searchTime": {
+        "n": 100,
+        "p50": 117.3,
+        "p95": 178.3
+      },
+      "clientMs": {
+        "n": 100,
+        "p50": 391.8,
+        "p95": 461.3
+      }
+    }
+  },
+  "versus": {
+    "none_vs_objective": {
+      "better": 0,
+      "worse": 3,
+      "tied": 17,
+      "sign": {
+        "n": 3,
+        "better": 0,
+        "worse": 3,
+        "p": 0.25
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 0,
+          "baselineHits": 5,
+          "relation": "worse"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 0,
+          "baselineHits": 5,
+          "relation": "worse"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 0,
+          "baselineHits": 5,
+          "relation": "worse"
+        }
+      ]
+    },
+    "prefix_vs_none": {
+      "better": 2,
+      "worse": 1,
+      "tied": 17,
+      "sign": {
+        "n": 3,
+        "better": 2,
+        "worse": 1,
+        "p": 1
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 0,
+          "baselineHits": 5,
+          "relation": "worse"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        }
+      ]
+    },
+    "prefix_vs_objective": {
+      "better": 0,
+      "worse": 2,
+      "tied": 18,
+      "sign": {
+        "n": 2,
+        "better": 0,
+        "worse": 2,
+        "p": 0.5
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 0,
+          "baselineHits": 5,
+          "relation": "worse"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 0,
+          "baselineHits": 5,
+          "relation": "worse"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        }
+      ]
+    },
+    "objective_vs_none": {
+      "better": 3,
+      "worse": 0,
+      "tied": 17,
+      "sign": {
+        "n": 3,
+        "better": 3,
+        "worse": 0,
+        "p": 0.25
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        }
+      ]
+    },
+    "positive_vs_none": {
+      "better": 3,
+      "worse": 0,
+      "tied": 17,
+      "sign": {
+        "n": 3,
+        "better": 3,
+        "worse": 0,
+        "p": 0.25
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        }
+      ]
+    },
+    "positive_vs_objective": {
+      "better": 0,
+      "worse": 0,
+      "tied": 20,
+      "sign": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "p": 1
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        }
+      ]
+    },
+    "leak_host_vs_none": {
+      "better": 5,
+      "worse": 0,
+      "tied": 15,
+      "sign": {
+        "n": 5,
+        "better": 5,
+        "worse": 0,
+        "p": 0.0625
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 1,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        }
+      ]
+    },
+    "leak_host_vs_objective": {
+      "better": 2,
+      "worse": 0,
+      "tied": 18,
+      "sign": {
+        "n": 2,
+        "better": 2,
+        "worse": 0,
+        "p": 0.5
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 1,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        }
+      ]
+    },
+    "leak_answer_vs_none": {
+      "better": 4,
+      "worse": 0,
+      "tied": 16,
+      "sign": {
+        "n": 4,
+        "better": 4,
+        "worse": 0,
+        "p": 0.125
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        }
+      ]
+    },
+    "leak_answer_vs_objective": {
+      "better": 1,
+      "worse": 0,
+      "tied": 19,
+      "sign": {
+        "n": 1,
+        "better": 1,
+        "worse": 0,
+        "p": 1
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 5,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 5,
+          "baselineHits": 5,
+          "relation": "tied"
+        }
+      ]
+    }
+  },
+  "identicalTop5": 0,
+  "top5Pairs": 100,
+  "notices": [],
+  "chains": [
+    {
+      "id": "postgres",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "postgres",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "postgres",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "postgres",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "postgres",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "postgres",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "github-actions",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "github-actions",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "github-actions",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "github-actions",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "github-actions",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "github-actions",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "kubernetes",
+      "arm": "none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "kubernetes",
+      "arm": "objective",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "kubernetes",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "kubernetes",
+      "arm": "prefix",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "kubernetes",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "kubernetes",
+      "arm": "positive",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "terraform",
+      "arm": "none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "terraform",
+      "arm": "leak_answer",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "terraform",
+      "arm": "leak_host",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "terraform",
+      "arm": "prefix",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "terraform",
+      "arm": "positive",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "terraform",
+      "arm": "objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "go",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "go",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "go",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "go",
+      "arm": "prefix",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "go",
+      "arm": "none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "go",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "nextjs",
+      "arm": "leak_host",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "nextjs",
+      "arm": "positive",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "nextjs",
+      "arm": "prefix",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "nextjs",
+      "arm": "none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "nextjs",
+      "arm": "leak_answer",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "nextjs",
+      "arm": "objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "docker",
+      "arm": "prefix",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "docker",
+      "arm": "leak_host",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "docker",
+      "arm": "leak_answer",
+      "searches": 3,
+      "resolved": true
+    },
+    {
+      "id": "docker",
+      "arm": "objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "docker",
+      "arm": "none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "docker",
+      "arm": "positive",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "vite",
+      "arm": "leak_answer",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "vite",
+      "arm": "objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "vite",
+      "arm": "none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "vite",
+      "arm": "positive",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "vite",
+      "arm": "prefix",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "vite",
+      "arm": "leak_host",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "bun",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "bun",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "bun",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "bun",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "bun",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "bun",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "stripe",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "stripe",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "stripe",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "stripe",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "stripe",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "stripe",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "nginx",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "nginx",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "nginx",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "nginx",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "nginx",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "nginx",
+      "arm": "none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "rabbitmq",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "rabbitmq",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "rabbitmq",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "rabbitmq",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "rabbitmq",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "rabbitmq",
+      "arm": "prefix",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "id": "prometheus",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "prometheus",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "prometheus",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "prometheus",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "prometheus",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "prometheus",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "ansible",
+      "arm": "none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "ansible",
+      "arm": "leak_host",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "ansible",
+      "arm": "prefix",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "ansible",
+      "arm": "positive",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "ansible",
+      "arm": "leak_answer",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "ansible",
+      "arm": "objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "helm",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "helm",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "helm",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "helm",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "helm",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "helm",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "playwright",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "playwright",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "playwright",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "playwright",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "playwright",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "playwright",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "jest",
+      "arm": "prefix",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "jest",
+      "arm": "none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "jest",
+      "arm": "leak_answer",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "jest",
+      "arm": "objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "jest",
+      "arm": "positive",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "jest",
+      "arm": "leak_host",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "webpack",
+      "arm": "objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "webpack",
+      "arm": "none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "webpack",
+      "arm": "leak_host",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "webpack",
+      "arm": "positive",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "webpack",
+      "arm": "prefix",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "webpack",
+      "arm": "leak_answer",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "id": "sqlite",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "sqlite",
+      "arm": "none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "sqlite",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "sqlite",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "sqlite",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "sqlite",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "npm",
+      "arm": "leak_answer",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "npm",
+      "arm": "objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "npm",
+      "arm": "none",
+      "searches": 3,
+      "resolved": true
+    },
+    {
+      "id": "npm",
+      "arm": "positive",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "npm",
+      "arm": "leak_host",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "id": "npm",
+      "arm": "prefix",
+      "searches": 1,
+      "resolved": true
+    }
+  ],
+  "perTask": [
+    {
+      "id": "postgres",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "github-actions",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "kubernetes",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "terraform",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "go",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "nextjs",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 0,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "positive": {
+          "strict": 0,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 0,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 0,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "docker",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 0,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "vite",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "bun",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "stripe",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "nginx",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "rabbitmq",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "prometheus",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "ansible",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "helm",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "playwright",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "jest",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 0,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 1,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "webpack",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 0,
+          "loose": 5,
+          "official": 1,
+          "n": 5
+        },
+        "positive": {
+          "strict": 0,
+          "loose": 5,
+          "official": 0,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 0,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "sqlite",
+      "arms": {
+        "none": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    },
+    {
+      "id": "npm",
+      "arms": {
+        "none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 5
+        },
+        "prefix": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "objective": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "positive": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_host": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        },
+        "leak_answer": {
+          "strict": 5,
+          "loose": 5,
+          "official": 5,
+          "n": 5
+        }
+      }
+    }
+  ]
+}

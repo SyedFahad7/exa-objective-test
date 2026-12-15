@@ -1,0 +1,696 @@
+start 2026-12-15T12:54:17.992Z tz=Asia/Calcutta place={"city":"Hyderabad","region":"Telangana","country":"IN","timezone":"Asia/Kolkata","org":"AS24560 Bharti Airtel Ltd., Telemedia Services"} seed=20261215
+warmup status=200 clientMs=512.7 searchTime=129.1 err= spent=0
+main postgres leak_answer r1 client=431.3 search=158.1 hit=true loose=true http=200 spent=0
+main postgres prefix r1 client=400.8 search=128 hit=true loose=true http=200 spent=0
+main postgres positive r1 client=409.6 search=135.7 hit=true loose=true http=200 spent=0
+main postgres none r1 client=368.2 search=91.8 hit=true loose=true http=200 spent=0
+main postgres leak_host r1 client=420.7 search=151.9 hit=true loose=true http=200 spent=0
+main postgres objective r1 client=392.2 search=121.5 hit=true loose=true http=200 spent=0
+main postgres none r2 client=384.3 search=107.1 hit=true loose=true http=200 spent=0
+main postgres positive r2 client=398.3 search=120.4 hit=true loose=true http=200 spent=0
+main postgres prefix r2 client=365.9 search=96.2 hit=true loose=true http=200 spent=0
+main postgres leak_host r2 client=396.8 search=124.8 hit=true loose=true http=200 spent=0
+main postgres objective r2 client=392.8 search=119.7 hit=true loose=true http=200 spent=0
+main postgres leak_answer r2 client=409.1 search=136.7 hit=true loose=true http=200 spent=0.1
+main postgres objective r3 client=386.4 search=108.5 hit=true loose=true http=200 spent=0.1
+main postgres none r3 client=353.9 search=81.9 hit=true loose=true http=200 spent=0.1
+main postgres positive r3 client=404.2 search=130.2 hit=true loose=true http=200 spent=0.1
+main postgres prefix r3 client=361.2 search=93.1 hit=true loose=true http=200 spent=0.1
+main postgres leak_host r3 client=382.7 search=112.7 hit=true loose=true http=200 spent=0.1
+main postgres leak_answer r3 client=382.9 search=114.2 hit=true loose=true http=200 spent=0.1
+main postgres leak_host r4 client=381.3 search=114.1 hit=true loose=true http=200 spent=0.1
+main postgres leak_answer r4 client=398.6 search=125.8 hit=true loose=true http=200 spent=0.1
+main postgres none r4 client=360.6 search=83.2 hit=true loose=true http=200 spent=0.1
+main postgres objective r4 client=370.3 search=100.3 hit=true loose=true http=200 spent=0.1
+main postgres prefix r4 client=377.1 search=103.8 hit=true loose=true http=200 spent=0.1
+main postgres positive r4 client=376.4 search=105.9 hit=true loose=true http=200 spent=0.1
+main postgres leak_host r5 client=397.2 search=127.5 hit=true loose=true http=200 spent=0.1
+main postgres positive r5 client=395.7 search=124.4 hit=true loose=true http=200 spent=0.1
+main postgres prefix r5 client=364.6 search=94.4 hit=true loose=true http=200 spent=0.1
+main postgres none r5 client=356.3 search=83.3 hit=true loose=true http=200 spent=0.1
+main postgres objective r5 client=373.5 search=101.7 hit=true loose=true http=200 spent=0.1
+main postgres leak_answer r5 client=426.5 search=146 hit=true loose=true http=200 spent=0.1
+main github-actions objective r1 client=383.7 search=99.3 hit=true loose=true http=200 spent=0.1
+main github-actions prefix r1 client=364.8 search=91 hit=true loose=true http=200 spent=0.1
+main github-actions leak_answer r1 client=422.8 search=152.8 hit=true loose=true http=200 spent=0.1
+main github-actions none r1 client=371.2 search=100.3 hit=true loose=true http=200 spent=0.1
+main github-actions leak_host r1 client=368.5 search=95.8 hit=true loose=true http=200 spent=0.1
+main github-actions positive r1 client=381.4 search=112.7 hit=true loose=true http=200 spent=0.1
+main github-actions positive r2 client=361.8 search=89.8 hit=true loose=true http=200 spent=0.2
+main github-actions none r2 client=368 search=98.9 hit=true loose=true http=200 spent=0.2
+main github-actions leak_host r2 client=425 search=90.4 hit=true loose=true http=200 spent=0.2
+main github-actions prefix r2 client=364.7 search=86.4 hit=true loose=true http=200 spent=0.2
+main github-actions leak_answer r2 client=385.9 search=117.2 hit=true loose=true http=200 spent=0.2
+main github-actions objective r2 client=371.9 search=100.7 hit=true loose=true http=200 spent=0.2
+main github-actions none r3 client=361.9 search=92.5 hit=true loose=true http=200 spent=0.2
+main github-actions positive r3 client=356.9 search=87.2 hit=true loose=true http=200 spent=0.2
+main github-actions leak_answer r3 client=391.7 search=118.9 hit=true loose=true http=200 spent=0.2
+main github-actions leak_host r3 client=366.8 search=99.4 hit=true loose=true http=200 spent=0.2
+main github-actions objective r3 client=392.1 search=118.9 hit=true loose=true http=200 spent=0.2
+main github-actions prefix r3 client=370 search=100.8 hit=true loose=true http=200 spent=0.2
+main github-actions positive r4 client=376.5 search=102.2 hit=true loose=true http=200 spent=0.2
+main github-actions leak_answer r4 client=385.3 search=115.4 hit=true loose=true http=200 spent=0.2
+main github-actions prefix r4 client=391.1 search=114.8 hit=true loose=true http=200 spent=0.2
+main github-actions leak_host r4 client=396.7 search=127.9 hit=true loose=true http=200 spent=0.2
+main github-actions objective r4 client=361.9 search=89.5 hit=true loose=true http=200 spent=0.2
+main github-actions none r4 client=471 search=94.2 hit=true loose=true http=200 spent=0.2
+main github-actions none r5 client=367.1 search=93.1 hit=true loose=true http=200 spent=0.2
+main github-actions prefix r5 client=367.1 search=99.2 hit=true loose=true http=200 spent=0.2
+main github-actions leak_host r5 client=434 search=164.7 hit=true loose=true http=200 spent=0.2
+main github-actions objective r5 client=361.9 search=85.5 hit=true loose=true http=200 spent=0.2
+main github-actions positive r5 client=369.8 search=95.9 hit=true loose=true http=200 spent=0.2
+main github-actions leak_answer r5 client=379.6 search=110.2 hit=true loose=true http=200 spent=0.2
+main kubernetes none r1 client=385.7 search=118 hit=false loose=false http=200 spent=0.2
+follow kubernetes none t2 hit=true http=200 spent=0.3
+main kubernetes objective r1 client=399.7 search=131 hit=false loose=false http=200 spent=0.3
+follow kubernetes objective t2 hit=true http=200 spent=0.3
+main kubernetes leak_host r1 client=400.1 search=124.8 hit=true loose=true http=200 spent=0.3
+main kubernetes prefix r1 client=390.9 search=122.6 hit=false loose=false http=200 spent=0.3
+follow kubernetes prefix t2 hit=true http=200 spent=0.3
+main kubernetes leak_answer r1 client=421 search=137.9 hit=true loose=true http=200 spent=0.3
+main kubernetes positive r1 client=377.5 search=107.7 hit=false loose=false http=200 spent=0.3
+follow kubernetes positive t2 hit=true http=200 spent=0.3
+main kubernetes objective r2 client=398.3 search=129.3 hit=false loose=false http=200 spent=0.3
+main kubernetes positive r2 client=420.4 search=146.7 hit=false loose=false http=200 spent=0.3
+main kubernetes prefix r2 client=376.9 search=99.8 hit=false loose=false http=200 spent=0.3
+main kubernetes none r2 client=371.2 search=86.3 hit=false loose=false http=200 spent=0.3
+main kubernetes leak_host r2 client=399.3 search=123.3 hit=true loose=true http=200 spent=0.3
+main kubernetes leak_answer r2 client=391.9 search=118.9 hit=true loose=true http=200 spent=0.3
+main kubernetes prefix r3 client=389.5 search=119.4 hit=false loose=false http=200 spent=0.3
+main kubernetes leak_answer r3 client=391.2 search=114.5 hit=true loose=true http=200 spent=0.3
+main kubernetes positive r3 client=381.7 search=112.1 hit=false loose=false http=200 spent=0.3
+main kubernetes objective r3 client=413.9 search=143 hit=false loose=false http=200 spent=0.3
+main kubernetes leak_host r3 client=418.2 search=146.7 hit=true loose=true http=200 spent=0.3
+main kubernetes none r3 client=386.1 search=97.7 hit=false loose=false http=200 spent=0.3
+main kubernetes objective r4 client=387.8 search=118.5 hit=false loose=false http=200 spent=0.3
+main kubernetes leak_host r4 client=405 search=132.1 hit=true loose=true http=200 spent=0.3
+main kubernetes prefix r4 client=370.3 search=100 hit=false loose=false http=200 spent=0.3
+main kubernetes leak_answer r4 client=384.9 search=116.2 hit=true loose=true http=200 spent=0.3
+main kubernetes positive r4 client=404.5 search=133.1 hit=false loose=false http=200 spent=0.4
+main kubernetes none r4 client=364.3 search=92.3 hit=false loose=false http=200 spent=0.4
+main kubernetes none r5 client=366.3 search=93.7 hit=false loose=false http=200 spent=0.4
+main kubernetes leak_answer r5 client=390.2 search=120.1 hit=true loose=true http=200 spent=0.4
+main kubernetes leak_host r5 client=394.5 search=124.7 hit=true loose=true http=200 spent=0.4
+main kubernetes objective r5 client=412.7 search=127.3 hit=false loose=false http=200 spent=0.4
+main kubernetes prefix r5 client=371.5 search=102.6 hit=false loose=false http=200 spent=0.4
+main kubernetes positive r5 client=384.7 search=112.3 hit=false loose=false http=200 spent=0.4
+main terraform none r1 client=383.8 search=101 hit=false loose=false http=200 spent=0.4
+follow terraform none t2 hit=false http=200 spent=0.4
+follow terraform none t3 hit=false http=200 spent=0.4
+main terraform leak_answer r1 client=402.7 search=127.8 hit=false loose=true http=200 spent=0.4
+follow terraform leak_answer t2 hit=false http=200 spent=0.4
+follow terraform leak_answer t3 hit=false http=200 spent=0.4
+main terraform leak_host r1 client=387.8 search=119.1 hit=false loose=true http=200 spent=0.4
+follow terraform leak_host t2 hit=false http=200 spent=0.4
+follow terraform leak_host t3 hit=false http=200 spent=0.4
+main terraform prefix r1 client=390.4 search=119.6 hit=false loose=true http=200 spent=0.4
+follow terraform prefix t2 hit=false http=200 spent=0.4
+follow terraform prefix t3 hit=false http=200 spent=0.4
+main terraform positive r1 client=379.9 search=104.9 hit=false loose=true http=200 spent=0.4
+follow terraform positive t2 hit=false http=200 spent=0.4
+follow terraform positive t3 hit=false http=200 spent=0.4
+main terraform objective r1 client=369.6 search=97.8 hit=false loose=true http=200 spent=0.4
+follow terraform objective t2 hit=false http=200 spent=0.4
+follow terraform objective t3 hit=false http=200 spent=0.5
+main terraform prefix r2 client=383.8 search=114.2 hit=false loose=true http=200 spent=0.5
+main terraform leak_answer r2 client=381.7 search=113.7 hit=false loose=true http=200 spent=0.5
+main terraform objective r2 client=385.6 search=116.5 hit=false loose=true http=200 spent=0.5
+main terraform leak_host r2 client=366 search=95.4 hit=false loose=true http=200 spent=0.5
+main terraform none r2 client=380.9 search=107.5 hit=false loose=false http=200 spent=0.5
+main terraform positive r2 client=375.8 search=90 hit=false loose=true http=200 spent=0.5
+main terraform objective r3 client=366.5 search=95 hit=false loose=true http=200 spent=0.5
+main terraform leak_answer r3 client=394.9 search=116.4 hit=false loose=true http=200 spent=0.5
+main terraform positive r3 client=357.6 search=87.4 hit=false loose=true http=200 spent=0.5
+main terraform prefix r3 client=368.6 search=93.2 hit=false loose=true http=200 spent=0.5
+main terraform leak_host r3 client=363.5 search=95.5 hit=false loose=true http=200 spent=0.5
+main terraform none r3 client=355.7 search=86.6 hit=false loose=false http=200 spent=0.5
+main terraform positive r4 client=363.4 search=92.3 hit=false loose=true http=200 spent=0.5
+main terraform prefix r4 client=376.6 search=106 hit=false loose=true http=200 spent=0.5
+main terraform none r4 client=440.1 search=95 hit=false loose=false http=200 spent=0.5
+main terraform leak_host r4 client=373 search=104.8 hit=false loose=true http=200 spent=0.5
+main terraform objective r4 client=393.5 search=118.9 hit=false loose=true http=200 spent=0.5
+main terraform leak_answer r4 client=381.5 search=108 hit=false loose=true http=200 spent=0.5
+main terraform positive r5 client=358.5 search=84.9 hit=false loose=true http=200 spent=0.5
+main terraform none r5 client=383 search=95.4 hit=false loose=false http=200 spent=0.5
+main terraform leak_host r5 client=367.2 search=90.7 hit=false loose=true http=200 spent=0.5
+main terraform leak_answer r5 client=359.4 search=89.9 hit=false loose=true http=200 spent=0.5
+main terraform objective r5 client=365.6 search=96.2 hit=false loose=true http=200 spent=0.5
+main terraform prefix r5 client=368.8 search=99.1 hit=false loose=true http=200 spent=0.5
+main go leak_host r1 client=421.1 search=152.6 hit=true loose=true http=200 spent=0.6
+main go positive r1 client=398.8 search=120.6 hit=true loose=true http=200 spent=0.6
+main go leak_answer r1 client=372.9 search=101.5 hit=true loose=true http=200 spent=0.6
+main go prefix r1 client=411.7 search=140.4 hit=false loose=false http=200 spent=0.6
+follow go prefix t2 hit=true http=200 spent=0.6
+main go none r1 client=390.2 search=119.9 hit=false loose=false http=200 spent=0.6
+follow go none t2 hit=true http=200 spent=0.6
+main go objective r1 client=407.4 search=139.4 hit=true loose=true http=200 spent=0.6
+main go leak_host r2 client=414.2 search=138.7 hit=true loose=true http=200 spent=0.6
+main go objective r2 client=392.4 search=123.1 hit=true loose=true http=200 spent=0.6
+main go positive r2 client=370.3 search=100.9 hit=true loose=true http=200 spent=0.6
+main go none r2 client=371.4 search=98.9 hit=false loose=false http=200 spent=0.6
+main go prefix r2 client=395.1 search=125.3 hit=false loose=false http=200 spent=0.6
+main go leak_answer r2 client=365.3 search=97.8 hit=true loose=true http=200 spent=0.6
+main go objective r3 client=389.8 search=112.3 hit=true loose=true http=200 spent=0.6
+main go none r3 client=360.9 search=90.9 hit=false loose=false http=200 spent=0.6
+main go leak_answer r3 client=388.4 search=108.3 hit=true loose=true http=200 spent=0.6
+main go leak_host r3 client=427.6 search=156 hit=true loose=true http=200 spent=0.6
+main go prefix r3 client=388.7 search=112.8 hit=false loose=false http=200 spent=0.6
+main go positive r3 client=404.6 search=132.4 hit=true loose=true http=200 spent=0.6
+main go objective r4 client=408.6 search=134.7 hit=true loose=true http=200 spent=0.6
+main go leak_host r4 client=423.5 search=155 hit=true loose=true http=200 spent=0.6
+main go positive r4 client=380.1 search=109.1 hit=true loose=true http=200 spent=0.6
+main go none r4 client=368.3 search=99.4 hit=false loose=false http=200 spent=0.6
+main go leak_answer r4 client=361.8 search=88.3 hit=true loose=true http=200 spent=0.6
+main go prefix r4 client=394.7 search=125.5 hit=false loose=false http=200 spent=0.7
+main go prefix r5 client=383.1 search=112.7 hit=false loose=false http=200 spent=0.7
+main go leak_host r5 client=416.4 search=142.1 hit=true loose=true http=200 spent=0.7
+main go leak_answer r5 client=378.8 search=111 hit=true loose=true http=200 spent=0.7
+main go positive r5 client=369.7 search=101.2 hit=true loose=true http=200 spent=0.7
+main go none r5 client=390.9 search=108.6 hit=false loose=false http=200 spent=0.7
+main go objective r5 client=422.8 search=147.3 hit=true loose=true http=200 spent=0.7
+main nextjs leak_host r1 client=380.2 search=107.5 hit=false loose=true http=200 spent=0.7
+follow nextjs leak_host t2 hit=false http=200 spent=0.7
+follow nextjs leak_host t3 hit=false http=200 spent=0.7
+main nextjs positive r1 client=382.1 search=109.4 hit=false loose=true http=200 spent=0.7
+follow nextjs positive t2 hit=false http=200 spent=0.7
+follow nextjs positive t3 hit=false http=200 spent=0.7
+main nextjs prefix r1 client=404.7 search=134.9 hit=false loose=true http=200 spent=0.7
+follow nextjs prefix t2 hit=false http=200 spent=0.7
+follow nextjs prefix t3 hit=false http=200 spent=0.7
+main nextjs none r1 client=373.2 search=100.2 hit=false loose=true http=200 spent=0.7
+follow nextjs none t2 hit=false http=200 spent=0.7
+follow nextjs none t3 hit=false http=200 spent=0.7
+main nextjs leak_answer r1 client=382 search=108.5 hit=false loose=true http=200 spent=0.7
+follow nextjs leak_answer t2 hit=false http=200 spent=0.7
+follow nextjs leak_answer t3 hit=false http=200 spent=0.7
+main nextjs objective r1 client=371.4 search=102.1 hit=false loose=true http=200 spent=0.7
+follow nextjs objective t2 hit=false http=200 spent=0.7
+follow nextjs objective t3 hit=false http=200 spent=0.7
+main nextjs leak_host r2 client=500.9 search=117.9 hit=false loose=true http=200 spent=0.8
+main nextjs none r2 client=365.8 search=96.4 hit=false loose=true http=200 spent=0.8
+main nextjs leak_answer r2 client=383.4 search=104.9 hit=false loose=true http=200 spent=0.8
+main nextjs positive r2 client=409.2 search=137.7 hit=false loose=true http=200 spent=0.8
+main nextjs prefix r2 client=379 search=108.8 hit=false loose=true http=200 spent=0.8
+main nextjs objective r2 client=383.6 search=106.9 hit=false loose=true http=200 spent=0.8
+main nextjs prefix r3 client=430.7 search=149.4 hit=false loose=true http=200 spent=0.8
+main nextjs positive r3 client=369.4 search=99.2 hit=false loose=true http=200 spent=0.8
+main nextjs none r3 client=366.5 search=92.7 hit=false loose=true http=200 spent=0.8
+main nextjs objective r3 client=391.5 search=117.2 hit=false loose=true http=200 spent=0.8
+main nextjs leak_host r3 client=373.2 search=102.7 hit=false loose=true http=200 spent=0.8
+main nextjs leak_answer r3 client=388.1 search=110 hit=false loose=true http=200 spent=0.8
+main nextjs positive r4 client=375.7 search=101.9 hit=false loose=true http=200 spent=0.8
+main nextjs objective r4 client=374.9 search=101.2 hit=false loose=true http=200 spent=0.8
+main nextjs prefix r4 client=374.6 search=99.4 hit=false loose=true http=200 spent=0.8
+main nextjs none r4 client=368.3 search=97.4 hit=false loose=true http=200 spent=0.8
+main nextjs leak_answer r4 client=380.8 search=111.8 hit=false loose=true http=200 spent=0.8
+main nextjs leak_host r4 client=371.7 search=95.4 hit=false loose=true http=200 spent=0.8
+main nextjs positive r5 client=378 search=108.4 hit=false loose=true http=200 spent=0.8
+main nextjs objective r5 client=389.7 search=114.6 hit=false loose=true http=200 spent=0.8
+main nextjs leak_host r5 client=378.3 search=103.1 hit=false loose=true http=200 spent=0.8
+main nextjs prefix r5 client=387.5 search=117 hit=false loose=true http=200 spent=0.8
+main nextjs leak_answer r5 client=377.5 search=108.2 hit=false loose=true http=200 spent=0.8
+main nextjs none r5 client=382.5 search=106 hit=false loose=true http=200 spent=0.8
+main docker prefix r1 client=396.1 search=126.9 hit=false loose=true http=200 spent=0.8
+follow docker prefix t2 hit=false http=200 spent=0.9
+follow docker prefix t3 hit=false http=200 spent=0.9
+main docker leak_host r1 client=429.7 search=157.4 hit=false loose=true http=200 spent=0.9
+follow docker leak_host t2 hit=false http=200 spent=0.9
+follow docker leak_host t3 hit=false http=200 spent=0.9
+main docker leak_answer r1 client=377.2 search=109.1 hit=false loose=true http=200 spent=0.9
+follow docker leak_answer t2 hit=false http=200 spent=0.9
+follow docker leak_answer t3 hit=true http=200 spent=0.9
+main docker objective r1 client=391.1 search=122 hit=false loose=true http=200 spent=0.9
+follow docker objective t2 hit=false http=200 spent=0.9
+follow docker objective t3 hit=false http=200 spent=0.9
+main docker none r1 client=393.7 search=120.4 hit=false loose=true http=200 spent=0.9
+follow docker none t2 hit=true http=200 spent=0.9
+main docker positive r1 client=405.7 search=135 hit=false loose=true http=200 spent=0.9
+follow docker positive t2 hit=false http=200 spent=0.9
+follow docker positive t3 hit=false http=200 spent=0.9
+main docker positive r2 client=390.4 search=107.4 hit=false loose=true http=200 spent=0.9
+main docker objective r2 client=379.2 search=107.9 hit=false loose=true http=200 spent=0.9
+main docker leak_host r2 client=384.1 search=111.1 hit=false loose=true http=200 spent=0.9
+main docker none r2 client=507.8 search=107.4 hit=false loose=true http=200 spent=0.9
+main docker prefix r2 client=396.2 search=125.5 hit=false loose=true http=200 spent=0.9
+main docker leak_answer r2 client=465.1 search=112.3 hit=false loose=true http=200 spent=0.9
+main docker leak_answer r3 client=385.9 search=113 hit=false loose=true http=200 spent=0.9
+main docker leak_host r3 client=383.3 search=111.4 hit=false loose=true http=200 spent=0.9
+main docker positive r3 client=435.8 search=163.2 hit=false loose=true http=200 spent=0.9
+main docker objective r3 client=379.8 search=101.3 hit=false loose=true http=200 spent=1
+main docker prefix r3 client=400.9 search=126 hit=false loose=true http=200 spent=1
+main docker none r3 client=380.7 search=101 hit=false loose=true http=200 spent=1
+main docker leak_host r4 client=393.4 search=123.8 hit=false loose=true http=200 spent=1
+main docker none r4 client=387.1 search=107.1 hit=false loose=true http=200 spent=1
+main docker objective r4 client=389.9 search=112.5 hit=false loose=true http=200 spent=1
+main docker prefix r4 client=494 search=221.4 hit=false loose=true http=200 spent=1
+main docker positive r4 client=372.5 search=104.3 hit=false loose=true http=200 spent=1
+main docker leak_answer r4 client=387 search=114.7 hit=false loose=true http=200 spent=1
+main docker objective r5 client=378.7 search=110.3 hit=false loose=true http=200 spent=1
+main docker none r5 client=373.6 search=99.8 hit=false loose=true http=200 spent=1
+main docker prefix r5 client=391.6 search=114.6 hit=false loose=true http=200 spent=1
+main docker leak_host r5 client=376.8 search=99.4 hit=false loose=true http=200 spent=1
+main docker leak_answer r5 client=384.1 search=114.7 hit=false loose=true http=200 spent=1
+main docker positive r5 client=384.8 search=116 hit=false loose=true http=200 spent=1
+main vite leak_answer r1 client=389.6 search=120.7 hit=false loose=true http=200 spent=1
+follow vite leak_answer t2 hit=false http=200 spent=1
+follow vite leak_answer t3 hit=false http=200 spent=1
+main vite objective r1 client=419 search=105 hit=false loose=true http=200 spent=1
+follow vite objective t2 hit=false http=200 spent=1
+follow vite objective t3 hit=false http=200 spent=1
+main vite none r1 client=381.7 search=111.4 hit=false loose=false http=200 spent=1
+follow vite none t2 hit=false http=200 spent=1
+follow vite none t3 hit=false http=200 spent=1
+main vite positive r1 client=375.2 search=105.4 hit=false loose=true http=200 spent=1
+follow vite positive t2 hit=false http=200 spent=1.1
+follow vite positive t3 hit=false http=200 spent=1.1
+main vite prefix r1 client=415.6 search=144.2 hit=false loose=false http=200 spent=1.1
+follow vite prefix t2 hit=false http=200 spent=1.1
+follow vite prefix t3 hit=false http=200 spent=1.1
+main vite leak_host r1 client=373.6 search=98.9 hit=false loose=true http=200 spent=1.1
+follow vite leak_host t2 hit=false http=200 spent=1.1
+follow vite leak_host t3 hit=false http=200 spent=1.1
+main vite leak_host r2 client=370.5 search=98.7 hit=false loose=true http=200 spent=1.1
+main vite leak_answer r2 client=398 search=128.6 hit=false loose=true http=200 spent=1.1
+main vite prefix r2 client=380.9 search=111.3 hit=false loose=false http=200 spent=1.1
+main vite positive r2 client=388.6 search=104.9 hit=false loose=true http=200 spent=1.1
+main vite none r2 client=378.1 search=104.3 hit=false loose=false http=200 spent=1.1
+main vite objective r2 client=411.8 search=104.4 hit=false loose=true http=200 spent=1.1
+main vite prefix r3 client=402.3 search=94 hit=false loose=false http=200 spent=1.1
+main vite positive r3 client=378.5 search=102.4 hit=false loose=true http=200 spent=1.1
+main vite leak_host r3 client=462.4 search=113.9 hit=false loose=true http=200 spent=1.1
+main vite leak_answer r3 client=372.9 search=92.7 hit=false loose=true http=200 spent=1.1
+main vite none r3 client=377.8 search=92.2 hit=false loose=false http=200 spent=1.1
+main vite objective r3 client=392.4 search=121.2 hit=false loose=true http=200 spent=1.1
+main vite leak_host r4 client=375.3 search=102.3 hit=false loose=true http=200 spent=1.1
+main vite none r4 client=363.9 search=82.3 hit=false loose=false http=200 spent=1.1
+main vite positive r4 client=374.7 search=97.6 hit=false loose=true http=200 spent=1.1
+main vite leak_answer r4 client=1705.8 search=98.5 hit=false loose=true http=200 spent=1.1
+main vite objective r4 client=373.7 search=97.2 hit=false loose=true http=200 spent=1.1
+main vite prefix r4 client=373.5 search=93.5 hit=false loose=false http=200 spent=1.2
+main vite prefix r5 client=369.1 search=95.1 hit=false loose=false http=200 spent=1.2
+main vite none r5 client=361.8 search=78.7 hit=false loose=false http=200 spent=1.2
+main vite objective r5 client=531.6 search=92 hit=false loose=true http=200 spent=1.2
+main vite leak_host r5 client=458.4 search=106.4 hit=false loose=true http=200 spent=1.2
+main vite positive r5 client=392.4 search=121.3 hit=false loose=true http=200 spent=1.2
+main vite leak_answer r5 client=380.2 search=108.4 hit=false loose=true http=200 spent=1.2
+main bun leak_answer r1 client=377.5 search=110.5 hit=true loose=true http=200 spent=1.2
+main bun none r1 client=403.1 search=133.5 hit=true loose=true http=200 spent=1.2
+main bun objective r1 client=402.4 search=128.8 hit=true loose=true http=200 spent=1.2
+main bun leak_host r1 client=385 search=117.1 hit=true loose=true http=200 spent=1.2
+main bun positive r1 client=403.4 search=135.9 hit=true loose=true http=200 spent=1.2
+main bun prefix r1 client=410.6 search=140.2 hit=true loose=true http=200 spent=1.2
+main bun objective r2 client=395.7 search=124.3 hit=true loose=true http=200 spent=1.2
+main bun positive r2 client=373.9 search=103.3 hit=true loose=true http=200 spent=1.2
+main bun leak_host r2 client=369.2 search=98.5 hit=true loose=true http=200 spent=1.2
+main bun none r2 client=383.3 search=110.8 hit=true loose=true http=200 spent=1.2
+main bun leak_answer r2 client=379.7 search=111.9 hit=true loose=true http=200 spent=1.2
+main bun prefix r2 client=383.3 search=111.5 hit=true loose=true http=200 spent=1.2
+main bun leak_host r3 client=367.5 search=96.8 hit=true loose=true http=200 spent=1.2
+main bun none r3 client=379.1 search=110 hit=true loose=true http=200 spent=1.2
+main bun leak_answer r3 client=382.4 search=107.3 hit=true loose=true http=200 spent=1.2
+main bun objective r3 client=391.9 search=122.3 hit=true loose=true http=200 spent=1.2
+main bun prefix r3 client=385 search=114.6 hit=true loose=true http=200 spent=1.2
+main bun positive r3 client=379.6 search=105.5 hit=true loose=true http=200 spent=1.2
+main bun positive r4 client=376.3 search=100.1 hit=true loose=true http=200 spent=1.3
+main bun objective r4 client=398.1 search=115 hit=true loose=true http=200 spent=1.3
+main bun prefix r4 client=409.4 search=135.3 hit=true loose=true http=200 spent=1.3
+main bun leak_host r4 client=374.7 search=105.2 hit=true loose=true http=200 spent=1.3
+main bun none r4 client=389.7 search=114.5 hit=true loose=true http=200 spent=1.3
+main bun leak_answer r4 client=367.7 search=99.3 hit=true loose=true http=200 spent=1.3
+main bun prefix r5 client=395.2 search=119.7 hit=true loose=true http=200 spent=1.3
+main bun objective r5 client=378.5 search=109.4 hit=true loose=true http=200 spent=1.3
+main bun none r5 client=372.7 search=103.2 hit=true loose=true http=200 spent=1.3
+main bun leak_answer r5 client=386.7 search=111.7 hit=true loose=true http=200 spent=1.3
+main bun leak_host r5 client=373 search=105.1 hit=true loose=true http=200 spent=1.3
+main bun positive r5 client=381.6 search=111.7 hit=true loose=true http=200 spent=1.3
+main stripe leak_host r1 client=382.3 search=106.8 hit=true loose=true http=200 spent=1.3
+main stripe positive r1 client=395.2 search=123.5 hit=true loose=true http=200 spent=1.3
+main stripe prefix r1 client=366.2 search=95.5 hit=true loose=true http=200 spent=1.3
+main stripe leak_answer r1 client=399.9 search=119.7 hit=true loose=true http=200 spent=1.3
+main stripe none r1 client=361.6 search=94.2 hit=true loose=true http=200 spent=1.3
+main stripe objective r1 client=428.2 search=139.5 hit=true loose=true http=200 spent=1.3
+main stripe positive r2 client=369.4 search=95.2 hit=true loose=true http=200 spent=1.3
+main stripe none r2 client=360.7 search=89.5 hit=true loose=true http=200 spent=1.3
+main stripe objective r2 client=386.1 search=112 hit=true loose=true http=200 spent=1.3
+main stripe leak_answer r2 client=427 search=112 hit=true loose=true http=200 spent=1.3
+main stripe leak_host r2 client=370.8 search=98.5 hit=true loose=true http=200 spent=1.3
+main stripe prefix r2 client=386.3 search=115.9 hit=true loose=true http=200 spent=1.3
+main stripe prefix r3 client=391.3 search=115.9 hit=true loose=true http=200 spent=1.3
+main stripe positive r3 client=376.6 search=104.2 hit=true loose=true http=200 spent=1.4
+main stripe leak_host r3 client=398.9 search=106.3 hit=true loose=true http=200 spent=1.4
+main stripe leak_answer r3 client=386.5 search=111.6 hit=true loose=true http=200 spent=1.4
+main stripe none r3 client=370 search=98.4 hit=true loose=true http=200 spent=1.4
+main stripe objective r3 client=377.7 search=103.6 hit=true loose=true http=200 spent=1.4
+main stripe objective r4 client=394.3 search=113.4 hit=true loose=true http=200 spent=1.4
+main stripe none r4 client=367.3 search=97 hit=true loose=true http=200 spent=1.4
+main stripe leak_answer r4 client=375.4 search=105.5 hit=true loose=true http=200 spent=1.4
+main stripe positive r4 client=378 search=91.9 hit=true loose=true http=200 spent=1.4
+main stripe leak_host r4 client=386.6 search=113 hit=true loose=true http=200 spent=1.4
+main stripe prefix r4 client=383.5 search=113.4 hit=true loose=true http=200 spent=1.4
+main stripe positive r5 client=370.5 search=95.6 hit=true loose=true http=200 spent=1.4
+main stripe prefix r5 client=383.2 search=112.4 hit=true loose=true http=200 spent=1.4
+main stripe leak_host r5 client=392.9 search=112.5 hit=true loose=true http=200 spent=1.4
+main stripe objective r5 client=375 search=87.6 hit=true loose=true http=200 spent=1.4
+main stripe leak_answer r5 client=392.2 search=121.6 hit=true loose=true http=200 spent=1.4
+main stripe none r5 client=365.6 search=96.6 hit=true loose=true http=200 spent=1.4
+main nginx positive r1 client=405.8 search=127.4 hit=true loose=true http=200 spent=1.4
+main nginx leak_answer r1 client=436.6 search=158.6 hit=true loose=true http=200 spent=1.4
+main nginx leak_host r1 client=440 search=146.9 hit=true loose=true http=200 spent=1.4
+main nginx objective r1 client=406.1 search=117 hit=true loose=true http=200 spent=1.4
+main nginx prefix r1 client=390.6 search=108.9 hit=true loose=true http=200 spent=1.4
+main nginx none r1 client=361.7 search=89.8 hit=false loose=false http=200 spent=1.4
+follow nginx none t2 hit=true http=200 spent=1.4
+main nginx none r2 client=361.5 search=91.1 hit=false loose=false http=200 spent=1.4
+main nginx positive r2 client=407.2 search=136.7 hit=true loose=true http=200 spent=1.5
+main nginx objective r2 client=420 search=140.7 hit=true loose=true http=200 spent=1.5
+main nginx leak_host r2 client=410 search=139.2 hit=true loose=true http=200 spent=1.5
+main nginx prefix r2 client=375.5 search=101.7 hit=true loose=true http=200 spent=1.5
+main nginx leak_answer r2 client=416.7 search=142.6 hit=true loose=true http=200 spent=1.5
+main nginx prefix r3 client=398.9 search=126.7 hit=true loose=true http=200 spent=1.5
+main nginx leak_host r3 client=575.7 search=143.4 hit=true loose=true http=200 spent=1.5
+main nginx none r3 client=373 search=94.8 hit=false loose=false http=200 spent=1.5
+main nginx objective r3 client=388.8 search=119.6 hit=true loose=true http=200 spent=1.5
+main nginx leak_answer r3 client=399.7 search=131 hit=true loose=true http=200 spent=1.5
+main nginx positive r3 client=411 search=136.5 hit=true loose=true http=200 spent=1.5
+main nginx leak_answer r4 client=418.8 search=148.6 hit=true loose=true http=200 spent=1.5
+main nginx none r4 client=353.6 search=83.3 hit=false loose=false http=200 spent=1.5
+main nginx prefix r4 client=397.7 search=115.8 hit=true loose=true http=200 spent=1.5
+main nginx objective r4 client=391 search=120.6 hit=true loose=true http=200 spent=1.5
+main nginx leak_host r4 client=409.7 search=137.2 hit=true loose=true http=200 spent=1.5
+main nginx positive r4 client=398 search=121.8 hit=true loose=true http=200 spent=1.5
+main nginx leak_answer r5 client=421.4 search=146.6 hit=true loose=true http=200 spent=1.5
+main nginx leak_host r5 client=423.3 search=148.3 hit=true loose=true http=200 spent=1.5
+main nginx prefix r5 client=375.2 search=95.8 hit=true loose=true http=200 spent=1.5
+main nginx none r5 client=351.4 search=80.3 hit=false loose=false http=200 spent=1.5
+main nginx objective r5 client=399.1 search=130.7 hit=true loose=true http=200 spent=1.5
+main nginx positive r5 client=402.3 search=127.7 hit=true loose=true http=200 spent=1.5
+main rabbitmq positive r1 client=380.3 search=110.7 hit=true loose=true http=200 spent=1.5
+main rabbitmq leak_answer r1 client=389 search=116.8 hit=true loose=true http=200 spent=1.5
+main rabbitmq none r1 client=392.3 search=117.3 hit=true loose=true http=200 spent=1.6
+main rabbitmq objective r1 client=405.5 search=136.2 hit=true loose=true http=200 spent=1.6
+main rabbitmq leak_host r1 client=392.8 search=119.5 hit=true loose=true http=200 spent=1.6
+main rabbitmq prefix r1 client=395.2 search=120.7 hit=false loose=false http=200 spent=1.6
+follow rabbitmq prefix t2 hit=true http=200 spent=1.6
+main rabbitmq positive r2 client=370.7 search=98 hit=true loose=true http=200 spent=1.6
+main rabbitmq leak_host r2 client=419.1 search=98.3 hit=true loose=true http=200 spent=1.6
+main rabbitmq objective r2 client=363 search=92.5 hit=true loose=true http=200 spent=1.6
+main rabbitmq none r2 client=378.1 search=99.3 hit=true loose=true http=200 spent=1.6
+main rabbitmq prefix r2 client=423.7 search=109.4 hit=false loose=false http=200 spent=1.6
+main rabbitmq leak_answer r2 client=377.5 search=106.8 hit=true loose=true http=200 spent=1.6
+main rabbitmq none r3 client=367.9 search=94.9 hit=true loose=true http=200 spent=1.6
+main rabbitmq leak_host r3 client=367.6 search=94.2 hit=true loose=true http=200 spent=1.6
+main rabbitmq objective r3 client=385.8 search=104.3 hit=true loose=true http=200 spent=1.6
+main rabbitmq positive r3 client=378.5 search=101.5 hit=true loose=true http=200 spent=1.6
+main rabbitmq prefix r3 client=372 search=94.1 hit=false loose=false http=200 spent=1.6
+main rabbitmq leak_answer r3 client=465.1 search=189.2 hit=true loose=true http=200 spent=1.6
+main rabbitmq prefix r4 client=405.2 search=133.2 hit=false loose=false http=200 spent=1.6
+main rabbitmq leak_answer r4 client=402.7 search=124.5 hit=true loose=true http=200 spent=1.6
+main rabbitmq leak_host r4 client=397.6 search=123.7 hit=true loose=true http=200 spent=1.6
+main rabbitmq positive r4 client=367 search=98.1 hit=true loose=true http=200 spent=1.6
+main rabbitmq none r4 client=365.6 search=84.4 hit=true loose=true http=200 spent=1.6
+main rabbitmq objective r4 client=366 search=98.3 hit=true loose=true http=200 spent=1.6
+main rabbitmq leak_host r5 client=362.2 search=92.7 hit=true loose=true http=200 spent=1.6
+main rabbitmq positive r5 client=369.6 search=93.9 hit=true loose=true http=200 spent=1.6
+main rabbitmq leak_answer r5 client=378.5 search=105.4 hit=true loose=true http=200 spent=1.7
+main rabbitmq objective r5 client=376.9 search=104.4 hit=true loose=true http=200 spent=1.7
+main rabbitmq prefix r5 client=377.1 search=98.1 hit=false loose=false http=200 spent=1.7
+main rabbitmq none r5 client=360.1 search=82.5 hit=true loose=true http=200 spent=1.7
+main prometheus leak_answer r1 client=427.5 search=160.1 hit=true loose=true http=200 spent=1.7
+main prometheus objective r1 client=430.4 search=156.1 hit=true loose=true http=200 spent=1.7
+main prometheus none r1 client=385.2 search=112.6 hit=true loose=true http=200 spent=1.7
+main prometheus leak_host r1 client=447.2 search=176.3 hit=true loose=true http=200 spent=1.7
+main prometheus positive r1 client=424.8 search=149.1 hit=true loose=true http=200 spent=1.7
+main prometheus prefix r1 client=396.7 search=124 hit=true loose=true http=200 spent=1.7
+main prometheus leak_host r2 client=425.8 search=157.2 hit=true loose=true http=200 spent=1.7
+main prometheus none r2 client=401.1 search=126.2 hit=true loose=true http=200 spent=1.7
+main prometheus leak_answer r2 client=429.9 search=160.7 hit=true loose=true http=200 spent=1.7
+main prometheus prefix r2 client=412.9 search=144.7 hit=true loose=true http=200 spent=1.7
+main prometheus positive r2 client=423.9 search=148.8 hit=true loose=true http=200 spent=1.7
+main prometheus objective r2 client=429.5 search=159.9 hit=true loose=true http=200 spent=1.7
+main prometheus prefix r3 client=411.6 search=135.9 hit=true loose=true http=200 spent=1.7
+main prometheus leak_host r3 client=415.5 search=137.7 hit=true loose=true http=200 spent=1.7
+main prometheus positive r3 client=424.6 search=149.2 hit=true loose=true http=200 spent=1.7
+main prometheus none r3 client=371 search=99.2 hit=true loose=true http=200 spent=1.7
+main prometheus leak_answer r3 client=461.1 search=180.5 hit=true loose=true http=200 spent=1.7
+main prometheus objective r3 client=421.1 search=150.2 hit=true loose=true http=200 spent=1.7
+main prometheus leak_host r4 client=413.7 search=144.5 hit=true loose=true http=200 spent=1.7
+main prometheus leak_answer r4 client=467.7 search=189.8 hit=true loose=true http=200 spent=1.7
+main prometheus objective r4 client=454.6 search=184.4 hit=true loose=true http=200 spent=1.7
+main prometheus positive r4 client=415.9 search=145.2 hit=true loose=true http=200 spent=1.8
+main prometheus none r4 client=383.9 search=106.9 hit=true loose=true http=200 spent=1.8
+main prometheus prefix r4 client=687.5 search=127.6 hit=true loose=true http=200 spent=1.8
+main prometheus positive r5 client=421.9 search=150.6 hit=true loose=true http=200 spent=1.8
+main prometheus prefix r5 client=470.3 search=175.4 hit=true loose=true http=200 spent=1.8
+main prometheus objective r5 client=414.4 search=142 hit=true loose=true http=200 spent=1.8
+main prometheus none r5 client=382.1 search=111.1 hit=true loose=true http=200 spent=1.8
+main prometheus leak_answer r5 client=460.8 search=186.7 hit=true loose=true http=200 spent=1.8
+main prometheus leak_host r5 client=416 search=147.2 hit=true loose=true http=200 spent=1.8
+main ansible none r1 client=365.8 search=98 hit=false loose=false http=200 spent=1.8
+follow ansible none t2 hit=false http=200 spent=1.8
+follow ansible none t3 hit=false http=200 spent=1.8
+main ansible leak_host r1 client=391.6 search=119.4 hit=false loose=true http=200 spent=1.8
+follow ansible leak_host t2 hit=false http=200 spent=1.8
+follow ansible leak_host t3 hit=false http=200 spent=1.8
+main ansible prefix r1 client=701.4 search=141.5 hit=false loose=false http=200 spent=1.8
+follow ansible prefix t2 hit=false http=200 spent=1.8
+follow ansible prefix t3 hit=false http=200 spent=1.8
+main ansible positive r1 client=447.1 search=138.9 hit=false loose=true http=200 spent=1.8
+follow ansible positive t2 hit=false http=200 spent=1.8
+follow ansible positive t3 hit=false http=200 spent=1.8
+main ansible leak_answer r1 client=407.6 search=132.9 hit=false loose=true http=200 spent=1.8
+follow ansible leak_answer t2 hit=false http=200 spent=1.8
+follow ansible leak_answer t3 hit=false http=200 spent=1.8
+main ansible objective r1 client=411.1 search=133.4 hit=false loose=true http=200 spent=1.8
+follow ansible objective t2 hit=false http=200 spent=1.9
+follow ansible objective t3 hit=false http=200 spent=1.9
+main ansible none r2 client=360.6 search=89.8 hit=false loose=false http=200 spent=1.9
+main ansible prefix r2 client=400.2 search=97.3 hit=false loose=false http=200 spent=1.9
+main ansible leak_host r2 client=446.8 search=119.2 hit=false loose=true http=200 spent=1.9
+main ansible leak_answer r2 client=412 search=137.1 hit=false loose=true http=200 spent=1.9
+main ansible objective r2 client=405 search=128 hit=false loose=true http=200 spent=1.9
+main ansible positive r2 client=429.5 search=142.1 hit=false loose=true http=200 spent=1.9
+main ansible objective r3 client=410.5 search=135.2 hit=false loose=true http=200 spent=1.9
+main ansible leak_answer r3 client=401 search=126.8 hit=false loose=true http=200 spent=1.9
+main ansible positive r3 client=403.8 search=132.8 hit=false loose=true http=200 spent=1.9
+main ansible prefix r3 client=413.4 search=109.1 hit=false loose=false http=200 spent=1.9
+main ansible none r3 client=397.3 search=104.4 hit=false loose=false http=200 spent=1.9
+main ansible leak_host r3 client=383.1 search=111.8 hit=false loose=true http=200 spent=1.9
+main ansible leak_host r4 client=390.8 search=121.1 hit=false loose=true http=200 spent=1.9
+main ansible none r4 client=388.2 search=108.5 hit=false loose=false http=200 spent=1.9
+main ansible leak_answer r4 client=416.5 search=148.4 hit=false loose=true http=200 spent=1.9
+main ansible objective r4 client=398.4 search=125.5 hit=false loose=true http=200 spent=1.9
+main ansible prefix r4 client=375.9 search=88.4 hit=false loose=false http=200 spent=1.9
+main ansible positive r4 client=497.2 search=111.6 hit=false loose=true http=200 spent=1.9
+main ansible leak_host r5 client=446.2 search=111.1 hit=false loose=true http=200 spent=1.9
+main ansible positive r5 client=391.5 search=116.3 hit=false loose=true http=200 spent=1.9
+main ansible none r5 client=367.5 search=97.4 hit=false loose=false http=200 spent=1.9
+main ansible prefix r5 client=371 search=95 hit=false loose=false http=200 spent=1.9
+main ansible objective r5 client=396.9 search=121.3 hit=false loose=true http=200 spent=1.9
+main ansible leak_answer r5 client=401.6 search=127.2 hit=false loose=true http=200 spent=2
+main helm positive r1 client=378.7 search=107.7 hit=true loose=true http=200 spent=2
+main helm objective r1 client=376.2 search=101.4 hit=true loose=true http=200 spent=2
+main helm leak_answer r1 client=386.3 search=114.3 hit=true loose=true http=200 spent=2
+main helm leak_host r1 client=365.7 search=95 hit=true loose=true http=200 spent=2
+main helm none r1 client=378.4 search=99 hit=true loose=true http=200 spent=2
+main helm prefix r1 client=373.3 search=99.8 hit=true loose=true http=200 spent=2
+main helm none r2 client=364.1 search=84.7 hit=true loose=true http=200 spent=2
+main helm leak_answer r2 client=384.2 search=110.2 hit=true loose=true http=200 spent=2
+main helm objective r2 client=393.1 search=120.7 hit=true loose=true http=200 spent=2
+main helm leak_host r2 client=373.8 search=102.9 hit=true loose=true http=200 spent=2
+main helm prefix r2 client=369.4 search=93.4 hit=true loose=true http=200 spent=2
+main helm positive r2 client=366.6 search=97.8 hit=true loose=true http=200 spent=2
+main helm positive r3 client=368.3 search=95.9 hit=true loose=true http=200 spent=2
+main helm leak_host r3 client=616.5 search=248.1 hit=true loose=true http=200 spent=2
+main helm objective r3 client=412.6 search=141.2 hit=true loose=true http=200 spent=2
+main helm leak_answer r3 client=368.4 search=100.6 hit=true loose=true http=200 spent=2
+main helm none r3 client=374.3 search=96.9 hit=true loose=true http=200 spent=2
+main helm prefix r3 client=393.9 search=120 hit=true loose=true http=200 spent=2
+main helm prefix r4 client=380.5 search=104.4 hit=true loose=true http=200 spent=2
+main helm positive r4 client=373.5 search=94.7 hit=true loose=true http=200 spent=2
+main helm none r4 client=374 search=99.6 hit=true loose=true http=200 spent=2
+main helm leak_host r4 client=365.8 search=94.3 hit=true loose=true http=200 spent=2
+main helm leak_answer r4 client=399.6 search=123.8 hit=true loose=true http=200 spent=2
+main helm objective r4 client=384.6 search=103.1 hit=true loose=true http=200 spent=2
+main helm leak_answer r5 client=399.3 search=112.3 hit=true loose=true http=200 spent=2.1
+main helm leak_host r5 client=377.6 search=102 hit=true loose=true http=200 spent=2.1
+main helm positive r5 client=438 search=104.4 hit=true loose=true http=200 spent=2.1
+main helm objective r5 client=369.4 search=95.3 hit=true loose=true http=200 spent=2.1
+main helm prefix r5 client=376.2 search=97.3 hit=true loose=true http=200 spent=2.1
+main helm none r5 client=366.5 search=95.4 hit=true loose=true http=200 spent=2.1
+main playwright none r1 client=391 search=118.8 hit=true loose=true http=200 spent=2.1
+main playwright objective r1 client=372.1 search=96.7 hit=true loose=true http=200 spent=2.1
+main playwright leak_host r1 client=380.5 search=110 hit=true loose=true http=200 spent=2.1
+main playwright leak_answer r1 client=389.7 search=117.4 hit=true loose=true http=200 spent=2.1
+main playwright positive r1 client=420.2 search=106.7 hit=true loose=true http=200 spent=2.1
+main playwright prefix r1 client=375.8 search=106.5 hit=true loose=true http=200 spent=2.1
+main playwright leak_answer r2 client=390.2 search=111.5 hit=true loose=true http=200 spent=2.1
+main playwright prefix r2 client=395.2 search=120.5 hit=true loose=true http=200 spent=2.1
+main playwright none r2 client=396.2 search=127.3 hit=true loose=true http=200 spent=2.1
+main playwright objective r2 client=374.3 search=106.2 hit=true loose=true http=200 spent=2.1
+main playwright leak_host r2 client=407.2 search=124.1 hit=true loose=true http=200 spent=2.1
+main playwright positive r2 client=387.3 search=113.6 hit=true loose=true http=200 spent=2.1
+main playwright prefix r3 client=364.3 search=93.9 hit=true loose=true http=200 spent=2.1
+main playwright none r3 client=379.3 search=104.7 hit=true loose=true http=200 spent=2.1
+main playwright leak_host r3 client=389.8 search=111.7 hit=true loose=true http=200 spent=2.1
+main playwright positive r3 client=397 search=112.5 hit=true loose=true http=200 spent=2.1
+main playwright leak_answer r3 client=403.2 search=124.3 hit=true loose=true http=200 spent=2.1
+main playwright objective r3 client=381.5 search=104.1 hit=true loose=true http=200 spent=2.1
+main playwright none r4 client=392 search=120.6 hit=true loose=true http=200 spent=2.1
+main playwright positive r4 client=362.4 search=93.6 hit=true loose=true http=200 spent=2.2
+main playwright objective r4 client=373.9 search=95.2 hit=true loose=true http=200 spent=2.2
+main playwright leak_host r4 client=366.8 search=97.4 hit=true loose=true http=200 spent=2.2
+main playwright leak_answer r4 client=377.5 search=106.2 hit=true loose=true http=200 spent=2.2
+main playwright prefix r4 client=420.8 search=93.7 hit=true loose=true http=200 spent=2.2
+main playwright none r5 client=400.8 search=124.1 hit=true loose=true http=200 spent=2.2
+main playwright prefix r5 client=371.8 search=95.2 hit=true loose=true http=200 spent=2.2
+main playwright objective r5 client=581.6 search=100.2 hit=true loose=true http=200 spent=2.2
+main playwright leak_host r5 client=370.7 search=95.4 hit=true loose=true http=200 spent=2.2
+main playwright positive r5 client=377.6 search=108.3 hit=true loose=true http=200 spent=2.2
+main playwright leak_answer r5 client=389.9 search=115.4 hit=true loose=true http=200 spent=2.2
+main jest prefix r1 client=385.6 search=109.9 hit=false loose=false http=200 spent=2.2
+follow jest prefix t2 hit=false http=200 spent=2.2
+follow jest prefix t3 hit=false http=200 spent=2.2
+main jest none r1 client=374.8 search=103.3 hit=false loose=false http=200 spent=2.2
+follow jest none t2 hit=false http=200 spent=2.2
+follow jest none t3 hit=false http=200 spent=2.2
+main jest leak_answer r1 client=412.7 search=142.8 hit=false loose=true http=200 spent=2.2
+follow jest leak_answer t2 hit=false http=200 spent=2.2
+follow jest leak_answer t3 hit=false http=200 spent=2.2
+main jest objective r1 client=392.7 search=117.5 hit=false loose=true http=200 spent=2.2
+follow jest objective t2 hit=false http=200 spent=2.2
+follow jest objective t3 hit=false http=200 spent=2.2
+main jest positive r1 client=390.5 search=116.1 hit=false loose=true http=200 spent=2.2
+follow jest positive t2 hit=false http=200 spent=2.2
+follow jest positive t3 hit=false http=200 spent=2.3
+main jest leak_host r1 client=390.4 search=114.8 hit=false loose=true http=200 spent=2.3
+follow jest leak_host t2 hit=false http=200 spent=2.3
+follow jest leak_host t3 hit=false http=200 spent=2.3
+main jest leak_host r2 client=401.7 search=123.9 hit=false loose=true http=200 spent=2.3
+main jest none r2 client=362.7 search=91.7 hit=false loose=false http=200 spent=2.3
+main jest objective r2 client=390.6 search=121.7 hit=false loose=true http=200 spent=2.3
+main jest leak_answer r2 client=411 search=131.5 hit=false loose=true http=200 spent=2.3
+main jest positive r2 client=386.6 search=116.4 hit=false loose=true http=200 spent=2.3
+main jest prefix r2 client=387.7 search=115.4 hit=false loose=false http=200 spent=2.3
+main jest positive r3 client=394.7 search=115.3 hit=false loose=true http=200 spent=2.3
+main jest leak_answer r3 client=399.7 search=127.8 hit=false loose=true http=200 spent=2.3
+main jest prefix r3 client=372.3 search=100.6 hit=false loose=false http=200 spent=2.3
+main jest none r3 client=359.4 search=81.7 hit=false loose=false http=200 spent=2.3
+main jest objective r3 client=402.6 search=132.1 hit=false loose=true http=200 spent=2.3
+main jest leak_host r3 client=396.3 search=123.5 hit=false loose=true http=200 spent=2.3
+main jest leak_answer r4 client=399.8 search=121.2 hit=false loose=true http=200 spent=2.3
+main jest prefix r4 client=388.1 search=97.1 hit=false loose=false http=200 spent=2.3
+main jest objective r4 client=382.7 search=113.4 hit=false loose=true http=200 spent=2.3
+main jest leak_host r4 client=393.1 search=112.4 hit=false loose=true http=200 spent=2.3
+main jest positive r4 client=389.6 search=116.7 hit=false loose=true http=200 spent=2.3
+main jest none r4 client=364.1 search=90.8 hit=false loose=false http=200 spent=2.3
+main jest positive r5 client=416 search=136.3 hit=false loose=true http=200 spent=2.3
+main jest prefix r5 client=380.2 search=99.4 hit=false loose=false http=200 spent=2.3
+main jest objective r5 client=401.9 search=125.3 hit=false loose=true http=200 spent=2.3
+main jest none r5 client=384.9 search=106.1 hit=false loose=false http=200 spent=2.4
+main jest leak_answer r5 client=398.4 search=125.2 hit=false loose=true http=200 spent=2.4
+main jest leak_host r5 client=402.8 search=110.9 hit=true loose=true http=200 spent=2.4
+main webpack objective r1 client=391.6 search=110.7 hit=false loose=true http=200 spent=2.4
+follow webpack objective t2 hit=false http=200 spent=2.4
+follow webpack objective t3 hit=false http=200 spent=2.4
+main webpack none r1 client=405.5 search=104.8 hit=false loose=true http=200 spent=2.4
+follow webpack none t2 hit=false http=200 spent=2.4
+follow webpack none t3 hit=false http=200 spent=2.4
+main webpack leak_host r1 client=388.1 search=114.7 hit=false loose=true http=200 spent=2.4
+follow webpack leak_host t2 hit=false http=200 spent=2.4
+follow webpack leak_host t3 hit=false http=200 spent=2.4
+main webpack positive r1 client=382.2 search=106.1 hit=false loose=true http=200 spent=2.4
+follow webpack positive t2 hit=false http=200 spent=2.4
+follow webpack positive t3 hit=false http=200 spent=2.4
+main webpack prefix r1 client=373.7 search=94.4 hit=false loose=true http=200 spent=2.4
+follow webpack prefix t2 hit=false http=200 spent=2.4
+follow webpack prefix t3 hit=false http=200 spent=2.4
+main webpack leak_answer r1 client=388.1 search=113.3 hit=false loose=true http=200 spent=2.4
+follow webpack leak_answer t2 hit=false http=200 spent=2.4
+follow webpack leak_answer t3 hit=false http=200 spent=2.4
+main webpack leak_answer r2 client=410.4 search=132.6 hit=false loose=true http=200 spent=2.4
+main webpack none r2 client=379.8 search=107.3 hit=false loose=true http=200 spent=2.4
+main webpack prefix r2 client=390 search=108.2 hit=false loose=true http=200 spent=2.4
+main webpack positive r2 client=380.6 search=104.8 hit=false loose=true http=200 spent=2.4
+main webpack objective r2 client=378.9 search=109.5 hit=false loose=true http=200 spent=2.5
+main webpack leak_host r2 client=401.3 search=124.9 hit=false loose=true http=200 spent=2.5
+main webpack none r3 client=377 search=99.6 hit=false loose=true http=200 spent=2.5
+main webpack leak_host r3 client=380.7 search=106.8 hit=false loose=true http=200 spent=2.5
+main webpack positive r3 client=397 search=125.6 hit=false loose=true http=200 spent=2.5
+main webpack objective r3 client=381.8 search=102.6 hit=false loose=true http=200 spent=2.5
+main webpack prefix r3 client=385.2 search=114.8 hit=false loose=true http=200 spent=2.5
+main webpack leak_answer r3 client=393.3 search=120.2 hit=false loose=true http=200 spent=2.5
+main webpack positive r4 client=384.6 search=106.1 hit=false loose=true http=200 spent=2.5
+main webpack prefix r4 client=381.2 search=105.7 hit=false loose=true http=200 spent=2.5
+main webpack objective r4 client=387.1 search=114.1 hit=false loose=true http=200 spent=2.5
+main webpack leak_host r4 client=397.6 search=121.5 hit=false loose=true http=200 spent=2.5
+main webpack none r4 client=368 search=97.1 hit=false loose=true http=200 spent=2.5
+main webpack leak_answer r4 client=389.9 search=116.6 hit=false loose=true http=200 spent=2.5
+main webpack prefix r5 client=387.2 search=95.2 hit=false loose=true http=200 spent=2.5
+main webpack positive r5 client=410.1 search=133.3 hit=false loose=true http=200 spent=2.5
+main webpack objective r5 client=370 search=100.3 hit=false loose=true http=200 spent=2.5
+main webpack leak_answer r5 client=391.3 search=114.2 hit=false loose=true http=200 spent=2.5
+main webpack leak_host r5 client=397.3 search=125.9 hit=false loose=true http=200 spent=2.5
+main webpack none r5 client=352.1 search=80.6 hit=false loose=true http=200 spent=2.5
+main sqlite leak_host r1 client=388.1 search=109.2 hit=true loose=true http=200 spent=2.5
+main sqlite none r1 client=411.4 search=138.5 hit=true loose=true http=200 spent=2.5
+main sqlite leak_answer r1 client=393 search=123 hit=true loose=true http=200 spent=2.5
+main sqlite positive r1 client=466.9 search=163.3 hit=true loose=true http=200 spent=2.5
+main sqlite prefix r1 client=447 search=116.3 hit=true loose=true http=200 spent=2.5
+main sqlite objective r1 client=481 search=209.2 hit=true loose=true http=200 spent=2.6
+main sqlite leak_answer r2 client=405.1 search=130.4 hit=true loose=true http=200 spent=2.6
+main sqlite positive r2 client=407.7 search=137.8 hit=true loose=true http=200 spent=2.6
+main sqlite objective r2 client=519 search=211.1 hit=true loose=true http=200 spent=2.6
+main sqlite leak_host r2 client=399 search=115.3 hit=true loose=true http=200 spent=2.6
+main sqlite prefix r2 client=406.3 search=119.5 hit=true loose=true http=200 spent=2.6
+main sqlite none r2 client=381.2 search=112 hit=true loose=true http=200 spent=2.6
+main sqlite objective r3 client=445.1 search=169.3 hit=true loose=true http=200 spent=2.6
+main sqlite leak_answer r3 client=384.9 search=114.6 hit=true loose=true http=200 spent=2.6
+main sqlite none r3 client=368.8 search=97.8 hit=true loose=true http=200 spent=2.6
+main sqlite leak_host r3 client=374 search=98.1 hit=true loose=true http=200 spent=2.6
+main sqlite positive r3 client=394.8 search=125.3 hit=true loose=true http=200 spent=2.6
+main sqlite prefix r3 client=383.7 search=113.6 hit=true loose=true http=200 spent=2.6
+main sqlite leak_host r4 client=394.2 search=105.1 hit=true loose=true http=200 spent=2.6
+main sqlite none r4 client=367.3 search=95.5 hit=true loose=true http=200 spent=2.6
+main sqlite leak_answer r4 client=390.1 search=122.6 hit=true loose=true http=200 spent=2.6
+main sqlite prefix r4 client=385 search=108.3 hit=true loose=true http=200 spent=2.6
+main sqlite objective r4 client=486.5 search=177.8 hit=true loose=true http=200 spent=2.6
+main sqlite positive r4 client=396.7 search=123.8 hit=true loose=true http=200 spent=2.6
+main sqlite prefix r5 client=388.3 search=110.2 hit=true loose=true http=200 spent=2.6
+main sqlite positive r5 client=411.7 search=138.6 hit=true loose=true http=200 spent=2.6
+main sqlite objective r5 client=442.4 search=172.7 hit=true loose=true http=200 spent=2.6
+main sqlite none r5 client=412.6 search=136.5 hit=true loose=true http=200 spent=2.6
+main sqlite leak_host r5 client=381.1 search=110.6 hit=true loose=true http=200 spent=2.6
+main sqlite leak_answer r5 client=410.2 search=137.3 hit=true loose=true http=200 spent=2.6
+main npm leak_answer r1 client=484.8 search=188.1 hit=true loose=true http=200 spent=2.7
+main npm objective r1 client=413.1 search=137.1 hit=true loose=true http=200 spent=2.7
+main npm none r1 client=359.5 search=87.1 hit=false loose=false http=200 spent=2.7
+follow npm none t2 hit=false http=200 spent=2.7
+follow npm none t3 hit=true http=200 spent=2.7
+main npm positive r1 client=378.2 search=103.6 hit=true loose=true http=200 spent=2.7
+main npm leak_host r1 client=410.8 search=130.6 hit=true loose=true http=200 spent=2.7
+main npm prefix r1 client=423.7 search=152.4 hit=true loose=true http=200 spent=2.7
+main npm prefix r2 client=421.9 search=147.4 hit=true loose=true http=200 spent=2.7
+main npm positive r2 client=388.1 search=95 hit=true loose=true http=200 spent=2.7
+main npm none r2 client=357 search=81.6 hit=false loose=false http=200 spent=2.7
+main npm objective r2 client=376.2 search=103.8 hit=true loose=true http=200 spent=2.7
+main npm leak_answer r2 client=418.2 search=139.9 hit=true loose=true http=200 spent=2.7
+main npm leak_host r2 client=394.7 search=120.3 hit=true loose=true http=200 spent=2.7
+main npm positive r3 client=432.7 search=105.6 hit=true loose=true http=200 spent=2.7
+main npm objective r3 client=418 search=115.6 hit=true loose=true http=200 spent=2.7
+main npm leak_answer r3 client=438 search=159.3 hit=true loose=true http=200 spent=2.7
+main npm leak_host r3 client=392.5 search=118.2 hit=true loose=true http=200 spent=2.7
+main npm none r3 client=369.6 search=87.1 hit=false loose=false http=200 spent=2.7
+main npm prefix r3 client=407.4 search=133.6 hit=true loose=true http=200 spent=2.7
+main npm positive r4 client=406 search=121.5 hit=true loose=true http=200 spent=2.7
+main npm leak_answer r4 client=432.9 search=149.9 hit=true loose=true http=200 spent=2.7
+main npm prefix r4 client=470.9 search=136.9 hit=true loose=true http=200 spent=2.7
+main npm none r4 client=374.6 search=91.3 hit=false loose=false http=200 spent=2.7
+main npm objective r4 client=386.6 search=101.4 hit=true loose=true http=200 spent=2.7
+main npm leak_host r4 client=386.5 search=103.7 hit=true loose=true http=200 spent=2.8
+main npm leak_answer r5 client=460.2 search=178.2 hit=true loose=true http=200 spent=2.8
+main npm none r5 client=378.6 search=86.3 hit=false loose=false http=200 spent=2.8
+main npm positive r5 client=383.4 search=102.2 hit=true loose=true http=200 spent=2.8
+main npm prefix r5 client=430.4 search=150.6 hit=true loose=true http=200 spent=2.8
+main npm objective r5 client=388.2 search=104.4 hit=true loose=true http=200 spent=2.8
+main npm leak_host r5 client=381.3 search=112 hit=true loose=true http=200 spent=2.8
+done spent=$2.776 errors=0 stopped=false
