@@ -1,0 +1,724 @@
+[
+  {
+    "id": "vite",
+    "package": "vite",
+    "registry": "npm",
+    "version": "8.4.4",
+    "releasedOn": "2026-12-15T11:32:38.322Z",
+    "daysOld": 0,
+    "query": "vite dev server sourcemap ignore list",
+    "follow": [
+      "vite ignore list for generated sourcemaps",
+      "vite server option for sourcemap paths"
+    ],
+    "needle": "also apply `server.sourcemapIgnoreList` to `ignoreList`",
+    "sourceUrl": "https://raw.githubusercontent.com/vitejs/vite/v8.4.4/packages/vite/CHANGELOG.md",
+    "sourceExcerpt": "* **server:** also apply `server.sourcemapIgnoreList` to `ignoreList` ([#24444](https://github.com/vitejs/vite/issues/24444)) ([bd5e13e](https://github.com/vitejs/vite/commit/bd5e13e2ef244921c6c5b4677dd6dc9e68be9d01))",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact what the dev server does with its sourcemap ignore list.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "vite.dev",
+      "vitejs.dev"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "prettier",
+    "package": "prettier",
+    "registry": "npm",
+    "version": "3.10.3",
+    "releasedOn": "2026-12-14T03:00:08.820Z",
+    "daysOld": 2,
+    "query": "prettier ignored exported declaration semicolon",
+    "follow": [
+      "prettier extra semicolon after ignore comment",
+      "prettier export function semicolon"
+    ],
+    "needle": "Fix extra semicolon after an ignored exported declaration",
+    "sourceUrl": "https://raw.githubusercontent.com/prettier/prettier/3.10.3/CHANGELOG.md",
+    "sourceExcerpt": "#### JavaScript: Fix extra semicolon after an ignored exported declaration ([#20716](https://github.com/prettier/prettier/pull/20716) by [@MIbtehajNasar](https://github.com/MIbtehajNasar), [#20719](https://github.com/prettier/prettier/pull/20719) by [@ritvij-saxena](https://github.com/ritvij-saxena))",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact how an ignored exported declaration is printed.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "prettier.io"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "eslint",
+    "package": "eslint",
+    "registry": "npm",
+    "version": "10.17.0",
+    "releasedOn": "2026-12-11T19:40:36.107Z",
+    "daysOld": 4,
+    "query": "eslint suppressions file autofix",
+    "follow": [
+      "eslint skip fix for a suppressed rule",
+      "eslint suppressions file behavior"
+    ],
+    "needle": "skip autofixes for rules suppressed in the suppressions file",
+    "sourceUrl": "https://raw.githubusercontent.com/eslint/eslint/v10.17.0/CHANGELOG.md",
+    "sourceExcerpt": "* [`290ed4d`](https://github.com/eslint/eslint/commit/290ed4d276af2c263fb5dc3402bc7b6ec2749497) feat: skip autofixes for rules suppressed in the suppressions file (#21358) (sethamus)",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact whether a suppressed rule still receives an autofix.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "eslint.org"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "astro",
+    "package": "astro",
+    "registry": "npm",
+    "version": "7.5.2",
+    "releasedOn": "2026-12-15T18:52:28.692Z",
+    "daysOld": 0,
+    "query": "astro memory cache stale refresh",
+    "follow": [
+      "astro swr cache single refresh",
+      "astro memoryCache duplicate refresh"
+    ],
+    "needle": "Only one revalidation per entry now runs at a time during the `swr` window.",
+    "sourceUrl": "https://raw.githubusercontent.com/withastro/astro/astro@7.5.2/packages/astro/CHANGELOG.md",
+    "sourceExcerpt": "- [#19071](https://github.com/withastro/astro/pull/19071) [`dc810b3`](https://github.com/withastro/astro/commit/dc810b30833e801b45aae0229fe108df21b3c501) Thanks [@astro-factory-author](https://github.com/apps/astro-factory-author)! - Fixes `memoryCache()` starting a separate background revalidation for every request to a stale entry. Only one revalidation per entry now runs at a time during the `swr` window.",
+    "kind": "default",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact how many cache refreshes run for one stale entry.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.astro.build",
+      "astro.build"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "svelte",
+    "package": "svelte",
+    "registry": "npm",
+    "version": "5.61.1",
+    "releasedOn": "2026-12-15T08:09:34.633Z",
+    "daysOld": 1,
+    "query": "svelte each block awaited item props",
+    "follow": [
+      "svelte render inserted each item",
+      "svelte awaited props in each"
+    ],
+    "needle": "render newly inserted each items with awaited component props or snippet arguments",
+    "sourceUrl": "https://raw.githubusercontent.com/sveltejs/svelte/svelte%405.61.1/packages/svelte/CHANGELOG.md",
+    "sourceExcerpt": "- fix: render newly inserted each items with awaited component props or snippet arguments ([#19667](https://github.com/sveltejs/svelte/pull/19667))",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact how a newly inserted each item renders awaited props.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "svelte.dev"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "helmet",
+    "package": "helmet",
+    "registry": "npm",
+    "version": "9.0.0",
+    "releasedOn": "2026-12-09T02:10:11.370Z",
+    "daysOld": 7,
+    "query": "helmet minimum node version",
+    "follow": [
+      "helmet which node versions still work",
+      "helmet dropped node releases"
+    ],
+    "needle": "Node 22+ is now required",
+    "sourceUrl": "https://raw.githubusercontent.com/helmetjs/helmet/v9.0.0/CHANGELOG.md",
+    "sourceExcerpt": "- **Breaking:** Node 22+ is now required",
+    "kind": "breaking",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact the minimum Node version.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "helmetjs.github.io"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "yargs",
+    "package": "yargs",
+    "registry": "npm",
+    "version": "18.2.1",
+    "releasedOn": "2026-12-08T03:10:54.398Z",
+    "daysOld": 8,
+    "query": "yargs completion for negated flags",
+    "follow": [
+      "yargs complete a negated boolean",
+      "yargs shell completion boolean no prefix"
+    ],
+    "needle": "complete negated boolean options",
+    "sourceUrl": "https://raw.githubusercontent.com/yargs/yargs/v18.2.1/CHANGELOG.md",
+    "sourceExcerpt": "* complete negated boolean options ([#2572](https://github.com/yargs/yargs/issues/2572)) ([fe733ba](https://github.com/yargs/yargs/commit/fe733ba76094c0e9317913c2387fe193d1e23d01))",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact what shell completion does with negated booleans.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "yargs.js.org"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "postcss",
+    "package": "postcss",
+    "registry": "npm",
+    "version": "8.5.35",
+    "releasedOn": "2026-12-11T16:43:24.584Z",
+    "daysOld": 4,
+    "query": "postcss important flag with spaces",
+    "follow": [
+      "postcss parse important with a comment",
+      "postcss bang important spacing"
+    ],
+    "needle": "Fixed `! important` parsing with spaces and comments",
+    "sourceUrl": "https://raw.githubusercontent.com/postcss/postcss/8.5.35/CHANGELOG.md",
+    "sourceExcerpt": "- Fixed `! important` parsing with spaces and comments (by @Asimmirzac).",
+    "kind": "default",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact how an important flag with inner spaces is parsed.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "postcss.org"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "rollup",
+    "package": "rollup",
+    "registry": "npm",
+    "version": "4.71.1",
+    "releasedOn": "2026-12-15T13:07:13.567Z",
+    "daysOld": 0,
+    "query": "rollup unary plus bigint side effect",
+    "follow": [
+      "rollup keep plus before a bigint",
+      "rollup bigint unary expression"
+    ],
+    "needle": "Retain unary plus on BigInt as side effect",
+    "sourceUrl": "https://raw.githubusercontent.com/rollup/rollup/v4.71.1/CHANGELOG.md",
+    "sourceExcerpt": "- Retain unary plus on BigInt as side effect (#6743)",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact whether a unary plus on a bigint is kept.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "rollupjs.org"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "highlightjs",
+    "package": "highlight.js",
+    "registry": "npm",
+    "version": "11.13.0",
+    "releasedOn": "2026-12-15T04:12:42.965Z",
+    "daysOld": 1,
+    "query": "highlight.js highlight all root scope",
+    "follow": [
+      "highlight.js optional root scoping",
+      "highlightjs highlightAll root option"
+    ],
+    "needle": "add optional root scoping to `highlightAll()`",
+    "sourceUrl": "https://raw.githubusercontent.com/highlightjs/highlight.js/11.13.0/CHANGES.md",
+    "sourceExcerpt": "- enh(api) add optional root scoping to `highlightAll()` [Dr. Shivakumara B. V.][]",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact the new optional root scope on highlight all.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "highlightjs.org"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "django",
+    "package": "django",
+    "registry": "pypi",
+    "version": "5.2.20",
+    "releasedOn": "2026-12-02T12:55:05.219Z",
+    "daysOld": 13,
+    "query": "django raster field file write",
+    "follow": [
+      "django gis raster assignment security",
+      "django raster field driver path"
+    ],
+    "needle": "Server-side file-write via ``RasterField`` assignment",
+    "sourceUrl": "https://raw.githubusercontent.com/django/django/5.2.20/docs/releases/5.2.20.txt",
+    "sourceExcerpt": "CVE-2026-124827: Server-side file-write via ``RasterField`` assignment",
+    "kind": "breaking",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact a GIS field file-write security fix.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.djangoproject.com"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "sqlalchemy",
+    "package": "sqlalchemy",
+    "registry": "pypi",
+    "version": "2.1.10",
+    "releasedOn": "2026-12-04T21:41:31.408Z",
+    "daysOld": 11,
+    "query": "sqlalchemy asyncio two phase commit",
+    "follow": [
+      "sqlalchemy async prepare transaction",
+      "sqlalchemy async twophase connection"
+    ],
+    "needle": "Added two-phase transaction support to the asyncio extension.",
+    "sourceUrl": "https://raw.githubusercontent.com/sqlalchemy/sqlalchemy/rel_2_1_10/doc/build/changelog/changelog_21.rst",
+    "sourceExcerpt": "Added two-phase transaction support to the asyncio extension.  The",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact asyncio two-phase commit support.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.sqlalchemy.org"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "pyyaml",
+    "package": "pyyaml",
+    "registry": "pypi",
+    "version": "6.0.5",
+    "releasedOn": "2026-12-15T00:31:17.357Z",
+    "daysOld": 1,
+    "query": "pyyaml base 60 integer limit",
+    "follow": [
+      "pyyaml sexagesimal int construction",
+      "yaml loader base60 places"
+    ],
+    "needle": "Limit base60 int construction places",
+    "sourceUrl": "https://raw.githubusercontent.com/yaml/pyyaml/6.0.5/CHANGES",
+    "sourceExcerpt": "* https://github.com/yaml/pyyaml/pull/1036 -- Limit base60 int construction places",
+    "kind": "default",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact how many places a base-60 integer may use.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "pyyaml.org"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "ruff",
+    "package": "ruff",
+    "registry": "pypi",
+    "version": "0.17.7",
+    "releasedOn": "2026-12-10T16:21:38.636Z",
+    "daysOld": 5,
+    "query": "ruff empty percent format cell",
+    "follow": [
+      "ruff pedantic percent format rule",
+      "ruff new check for percent placeholders"
+    ],
+    "needle": "Implement `empty-percent-format-cell`",
+    "sourceUrl": "https://raw.githubusercontent.com/astral-sh/ruff/0.17.7/CHANGELOG.md",
+    "sourceExcerpt": "- \\[`pedantic`\\] Implement `empty-percent-format-cell` ([#31156](https://github.com/astral-sh/ruff/pull/31156))",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact the new pedantic check for an empty percent format cell.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.astral.sh"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "cryptography",
+    "package": "cryptography",
+    "registry": "pypi",
+    "version": "51.0.1",
+    "releasedOn": "2026-12-04T04:08:48.094Z",
+    "daysOld": 12,
+    "query": "cryptography multifernet generator of keys",
+    "follow": [
+      "cryptography fernet key iterator",
+      "cryptography multifernet non sequence keys"
+    ],
+    "needle": "no longer accepted a generator",
+    "sourceUrl": "https://raw.githubusercontent.com/pyca/cryptography/51.0.1/CHANGELOG.rst",
+    "sourceExcerpt": "no longer accepted a generator (or any other iterable that is not a",
+    "kind": "default",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact whether MultiFernet accepts a generator.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "cryptography.io"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "anthropic",
+    "package": "anthropic",
+    "registry": "pypi",
+    "version": "2.21.0",
+    "releasedOn": "2026-12-14T20:12:56.180Z",
+    "daysOld": 1,
+    "query": "anthropic usage report product filter",
+    "follow": [
+      "anthropic cost report new product",
+      "anthropic sdk usage filter addition"
+    ],
+    "needle": "add Claude Meetings to the product filter of the usage and cost reports",
+    "sourceUrl": "https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/v2.21.0/CHANGELOG.md",
+    "sourceExcerpt": "* **api:** add Claude Meetings to the product filter of the usage and cost reports",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact a new product name in the usage and cost report filter.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.anthropic.com"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "urllib3",
+    "package": "urllib3",
+    "registry": "pypi",
+    "version": "2.8.1",
+    "releasedOn": "2026-12-15T06:58:41.065Z",
+    "daysOld": 1,
+    "query": "urllib3 proxy headers redirect tunnel",
+    "follow": [
+      "urllib3 sensitive headers on redirects",
+      "urllib3 tunnel redirect header disclosure"
+    ],
+    "needle": "Sensitive proxy headers disclosed through tunnels in low-level redirects.",
+    "sourceUrl": "https://raw.githubusercontent.com/urllib3/urllib3/2.8.1/CHANGES.rst",
+    "sourceExcerpt": "- Sensitive proxy headers disclosed through tunnels in low-level redirects.",
+    "kind": "breaking",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact a proxy header leak through redirect tunnels.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "urllib3.readthedocs.io"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "sklearn",
+    "package": "scikit-learn",
+    "registry": "pypi",
+    "version": "1.10.0",
+    "releasedOn": "2026-12-09T17:57:48.200Z",
+    "daysOld": 6,
+    "query": "scikit-learn quantile transformer sample cap",
+    "follow": [
+      "sklearn n quantiles versus samples",
+      "sklearn quantile transform subsample change"
+    ],
+    "needle": "no longer cap `n_quantiles` at `n_samples`",
+    "sourceUrl": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.10.0/doc/whats_new/v1.10.rst",
+    "sourceExcerpt": "`averaged_inverted_cdf` method and no longer cap `n_quantiles` at `n_samples`.",
+    "kind": "default",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact whether quantile count is capped at the sample count.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "scikit-learn.org"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "pip",
+    "package": "pip",
+    "registry": "pypi",
+    "version": "26.3.1",
+    "releasedOn": "2026-12-10T06:47:33.919Z",
+    "daysOld": 6,
+    "query": "pip wheel install distutils scheme",
+    "follow": [
+      "pip install wheel with legacy scheme",
+      "pip wheel installation scheme failure"
+    ],
+    "needle": "Fix wheel installation when Python uses the ``distutils`` install scheme.",
+    "sourceUrl": "https://raw.githubusercontent.com/pypa/pip/26.3.1/NEWS.rst",
+    "sourceExcerpt": "- Fix wheel installation when Python uses the ``distutils`` install scheme.",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact installing a wheel under an older install scheme.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "pip.pypa.io"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "idna",
+    "package": "idna",
+    "registry": "pypi",
+    "version": "3.22",
+    "releasedOn": "2026-12-10T23:00:31.536Z",
+    "daysOld": 5,
+    "query": "idna bidi rule domain labels",
+    "follow": [
+      "idna right to left label check",
+      "python idna bidirectional domain"
+    ],
+    "needle": "Apply the Bidi Rule to every label of a domain name with a",
+    "sourceUrl": "https://raw.githubusercontent.com/kjd/idna/v3.22/HISTORY.md",
+    "sourceExcerpt": "- Apply the Bidi Rule to every label of a domain name with a",
+    "kind": "default",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact which labels the bidi rule is applied to.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "env-logger",
+    "package": "env_logger",
+    "registry": "crates",
+    "version": "0.11.13",
+    "releasedOn": "2026-12-09T01:01:14.525883Z",
+    "daysOld": 7,
+    "query": "env_logger builder unused result",
+    "follow": [
+      "env_logger must use on build",
+      "env logger builder build attribute"
+    ],
+    "needle": "Add `must_use` to `Builder::build`",
+    "sourceUrl": "https://raw.githubusercontent.com/rust-cli/env_logger/v0.11.13/CHANGELOG.md",
+    "sourceExcerpt": "- Add `must_use` to `Builder::build`",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact a warning when the logger builder result is unused.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "tracing",
+    "package": "tracing",
+    "registry": "crates",
+    "version": "0.1.45",
+    "releasedOn": "2026-12-14T21:02:45.707107Z",
+    "daysOld": 1,
+    "query": "tracing crate minimum rust version",
+    "follow": [
+      "tracing msrv bump",
+      "tracing oldest supported compiler"
+    ],
+    "needle": "Bump MSRV to 1.71",
+    "sourceUrl": "https://raw.githubusercontent.com/tokio-rs/tracing/tracing-0.1.45/tracing/CHANGELOG.md",
+    "sourceExcerpt": "- Bump MSRV to 1.71 ([#3629])",
+    "kind": "breaking",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact the new minimum supported Rust version.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "indexmap",
+    "package": "indexmap",
+    "registry": "crates",
+    "version": "2.15.0",
+    "releasedOn": "2026-12-12T01:44:41.021751Z",
+    "daysOld": 4,
+    "query": "indexmap select nth unstable",
+    "follow": [
+      "indexmap nth element method",
+      "indexmap order statistic selection"
+    ],
+    "needle": "Added `IndexMap::select_nth_unstable{_by,_by_key,_keys}`.",
+    "sourceUrl": "https://raw.githubusercontent.com/indexmap-rs/indexmap/2.15.0/RELEASES.md",
+    "sourceExcerpt": "- Added `IndexMap::select_nth_unstable{_by,_by_key,_keys}`.",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact the new method that picks the nth entry.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "hyper",
+    "package": "hyper",
+    "registry": "crates",
+    "version": "1.13.1",
+    "releasedOn": "2026-12-07T15:45:20.565523Z",
+    "daysOld": 8,
+    "query": "hyper 100 continue write order",
+    "follow": [
+      "hyper preserve continue response order",
+      "hyper http1 buffered body continue"
+    ],
+    "needle": "preserve write order for 100 Continue when previous body buffered",
+    "sourceUrl": "https://raw.githubusercontent.com/hyperium/hyper/v1.13.1/CHANGELOG.md",
+    "sourceExcerpt": "* preserve write order for 100 Continue when previous body buffered (#4300) ([84e063d6](https://github.com/hyperium/hyper/commit/84e063d63ff9e5c3a3dcaf37dec9b2901a487416))",
+    "kind": "default",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact the write order of an interim continue response.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "rand",
+    "package": "rand",
+    "registry": "crates",
+    "version": "0.10.5",
+    "releasedOn": "2026-12-09T10:06:04.284641Z",
+    "daysOld": 6,
+    "query": "rand weighted index weight overflow",
+    "follow": [
+      "rand update weights overflow error",
+      "rand integer weight sum overflow"
+    ],
+    "needle": "Fix `WeightedIndex::update_weights` panic",
+    "sourceUrl": "https://raw.githubusercontent.com/rust-random/rand/0.10.5/CHANGELOG.md",
+    "sourceExcerpt": "- Fix `WeightedIndex::update_weights` panic (debug) or silent wrap (release) when the sum of integer weights overflows; return `Error::Overflow` instead ([#1846])",
+    "kind": "breaking",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact the error returned when integer weights overflow.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "diesel",
+    "package": "diesel",
+    "registry": "crates",
+    "version": "2.4.1",
+    "releasedOn": "2026-12-04T13:57:35.292167Z",
+    "daysOld": 11,
+    "query": "diesel print schema materialized views",
+    "follow": [
+      "diesel schema output for views",
+      "diesel include views print schema"
+    ],
+    "needle": "`diesel print-schema` now generates `diesel::view!` definitions for PostgreSQL materialized views when `include_views` is enabled",
+    "sourceUrl": "https://raw.githubusercontent.com/diesel-rs/diesel/v2.4.1/CHANGELOG.md",
+    "sourceExcerpt": "* `diesel print-schema` now generates `diesel::view!` definitions for PostgreSQL materialized views when `include_views` is enabled",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact how materialized views appear in generated schema code.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs",
+      "diesel.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "http-crate",
+    "package": "http",
+    "registry": "crates",
+    "version": "1.6.0",
+    "releasedOn": "2026-12-01T18:53:07.382889Z",
+    "daysOld": 14,
+    "query": "rust http header value non ascii",
+    "follow": [
+      "http crate header value ascii check",
+      "http crate reject unicode header values"
+    ],
+    "needle": "Fix `HeaderValue` string conversions to reject non-ASCII characters.",
+    "sourceUrl": "https://raw.githubusercontent.com/hyperium/http/v1.6.0/CHANGELOG.md",
+    "sourceExcerpt": "- Fix `HeaderValue` string conversions to reject non-ASCII characters.",
+    "kind": "breaking",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact whether a header value may contain non-ASCII characters.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "itertools",
+    "package": "itertools",
+    "registry": "crates",
+    "version": "0.16.0",
+    "releasedOn": "2026-12-13T20:26:53.073845Z",
+    "daysOld": 2,
+    "query": "itertools either or both copy",
+    "follow": [
+      "itertools pair enum copy trait",
+      "itertools eitherorbot both copy"
+    ],
+    "needle": "Derive `Copy` for `EitherOrBoth`",
+    "sourceUrl": "https://raw.githubusercontent.com/rust-itertools/itertools/master/CHANGELOG.md",
+    "sourceExcerpt": "- Derive `Copy` for `EitherOrBoth`",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact whether the pair enum is copyable.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "walkdir",
+    "package": "walkdir",
+    "registry": "crates",
+    "version": "3.1.1",
+    "releasedOn": "2026-12-12T11:27:29.083779Z",
+    "daysOld": 3,
+    "query": "walkdir windows sys dependency range",
+    "follow": [
+      "walkdir relax windows sys requirement",
+      "walkdir windows crate version bound"
+    ],
+    "needle": "Relax windows-sys dependency version constraints.",
+    "sourceUrl": "https://raw.githubusercontent.com/BurntSushi/walkdir/3.1.1/CHANGELOG.md",
+    "sourceExcerpt": "Relax windows-sys dependency version constraints.",
+    "kind": "default",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact the windows-sys dependency version range.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  },
+  {
+    "id": "socket2",
+    "package": "socket2",
+    "registry": "crates",
+    "version": "0.6.7",
+    "releasedOn": "2026-12-11T21:31:17.191231Z",
+    "daysOld": 4,
+    "query": "socket2 windows gnu build",
+    "follow": [
+      "socket2 gnu windows compile failure",
+      "socket2 mingw build fix"
+    ],
+    "needle": "Fixed an issue building Windows target using GNU",
+    "sourceUrl": "https://raw.githubusercontent.com/rust-lang/socket2/v0.6.7/CHANGELOG.md",
+    "sourceExcerpt": "* Fixed an issue building Windows target using GNU",
+    "kind": "feature",
+    "objective": "Prefer the project's official release notes, changelog or docs for its newest version, and pull the exact building the windows target with the gnu toolchain.",
+    "officialHosts": [
+      "raw.githubusercontent.com",
+      "github.com",
+      "docs.rs"
+    ],
+    "fetchedAt": "2026-12-16T10:05:38.009Z"
+  }
+]
