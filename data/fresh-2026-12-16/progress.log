@@ -1,0 +1,890 @@
+start 2026-12-16T10:15:08.168Z tz=Asia/Calcutta place={"city":"Hyderabad","region":"Telangana","country":"IN","timezone":"Asia/Kolkata","org":"AS24560 Bharti Airtel Ltd., Telemedia Services"} seed=20261216
+warmup status=200 clientMs=555.3 searchTime=144.5 err= spent=0
+main control github-actions lite_none r1 client=375.9 search=96.8 hit=true loose=true http=200 spent=0
+main control github-actions lite_objective r1 client=399.5 search=120.2 hit=true loose=true http=200 spent=0
+main fresh prettier deeplite_none r1 client=1917.2 search=1630.9 hit=true loose=true http=200 spent=0
+main fresh prettier deeplite_objective r1 client=1936.9 search=1655.9 hit=true loose=true http=200 spent=0
+main fresh prettier lite_objective r1 client=414 search=121.3 hit=true loose=true http=200 spent=0
+main fresh prettier lite_none r1 client=392.9 search=109.9 hit=true loose=true http=200 spent=0
+main fresh rand lite_none r1 client=384.7 search=106.3 hit=true loose=true http=200 spent=0
+main fresh rand deeplite_objective r1 client=1830.5 search=1539.7 hit=true loose=true http=200 spent=0.1
+main fresh rand deeplite_none r1 client=3772.2 search=2489.7 hit=true loose=true http=200 spent=0.1
+main fresh rand lite_objective r1 client=383.5 search=105.5 hit=true loose=true http=200 spent=0.1
+main fresh hyper deeplite_none r1 client=2332.2 search=2047.3 hit=true loose=true http=200 spent=0.1
+main fresh hyper deeplite_objective r1 client=1536.4 search=1260.2 hit=true loose=true http=200 spent=0.1
+main fresh hyper lite_objective r1 client=405.2 search=123.3 hit=true loose=true http=200 spent=0.1
+main fresh hyper lite_none r1 client=391.5 search=109.6 hit=true loose=true http=200 spent=0.1
+main control webpack lite_objective r1 client=387.5 search=114.6 hit=false loose=true http=200 spent=0.1
+follow control webpack lite_objective t2 hit=false http=200 spent=0.1
+follow control webpack lite_objective t3 hit=false http=200 spent=0.1
+main control webpack lite_none r1 client=367.4 search=87.2 hit=false loose=true http=200 spent=0.1
+follow control webpack lite_none t2 hit=false http=200 spent=0.1
+follow control webpack lite_none t3 hit=false http=200 spent=0.1
+main fresh diesel lite_none r1 client=403.7 search=126.5 hit=true loose=true http=200 spent=0.1
+main fresh diesel deeplite_none r1 client=3235.2 search=2954.6 hit=true loose=true http=200 spent=0.1
+main fresh diesel deeplite_objective r1 client=1423.8 search=1140.4 hit=true loose=true http=200 spent=0.2
+main fresh diesel lite_objective r1 client=390.6 search=112.3 hit=true loose=true http=200 spent=0.2
+main fresh env-logger lite_objective r1 client=384.8 search=110.8 hit=true loose=true http=200 spent=0.2
+main fresh env-logger deeplite_objective r1 client=1900.8 search=1621.4 hit=true loose=true http=200 spent=0.2
+main fresh env-logger deeplite_none r1 client=2820.2 search=2531.4 hit=false loose=false http=200 spent=0.2
+follow fresh env-logger deeplite_none t2 hit=false http=200 spent=0.2
+follow fresh env-logger deeplite_none t3 hit=false http=200 spent=0.2
+main fresh env-logger lite_none r1 client=374.8 search=99.5 hit=false loose=false http=200 spent=0.2
+follow fresh env-logger lite_none t2 hit=false http=200 spent=0.2
+follow fresh env-logger lite_none t3 hit=false http=200 spent=0.2
+main fresh ruff deeplite_objective r1 client=1778.5 search=1495.7 hit=true loose=true http=200 spent=0.2
+main fresh ruff lite_objective r1 client=402 search=129.4 hit=true loose=true http=200 spent=0.2
+main fresh ruff lite_none r1 client=410.7 search=132.3 hit=true loose=true http=200 spent=0.2
+main fresh ruff deeplite_none r1 client=2342 search=2068.9 hit=true loose=true http=200 spent=0.3
+main control sqlite lite_objective r1 client=404.1 search=131.6 hit=true loose=true http=200 spent=0.3
+main control sqlite lite_none r1 client=380.3 search=106.2 hit=true loose=true http=200 spent=0.3
+main fresh idna lite_none r1 client=393.3 search=116.9 hit=false loose=false http=200 spent=0.3
+follow fresh idna lite_none t2 hit=false http=200 spent=0.3
+follow fresh idna lite_none t3 hit=false http=200 spent=0.3
+main fresh idna lite_objective r1 client=390.1 search=117.6 hit=true loose=true http=200 spent=0.3
+main fresh idna deeplite_objective r1 client=1594.9 search=1301.6 hit=true loose=true http=200 spent=0.3
+main fresh idna deeplite_none r1 client=1798.7 search=1496.4 hit=false loose=false http=200 spent=0.3
+follow fresh idna deeplite_none t2 hit=false http=200 spent=0.3
+follow fresh idna deeplite_none t3 hit=false http=200 spent=0.3
+main fresh pip lite_objective r1 client=440.3 search=156.5 hit=true loose=true http=200 spent=0.3
+main fresh pip deeplite_objective r1 client=1731.4 search=1450.3 hit=true loose=true http=200 spent=0.3
+main fresh pip lite_none r1 client=384.7 search=102.5 hit=false loose=false http=200 spent=0.4
+follow fresh pip lite_none t2 hit=false http=200 spent=0.4
+follow fresh pip lite_none t3 hit=false http=200 spent=0.4
+main fresh pip deeplite_none r1 client=2106.5 search=1829.9 hit=false loose=true http=200 spent=0.4
+follow fresh pip deeplite_none t2 hit=false http=200 spent=0.4
+follow fresh pip deeplite_none t3 hit=false http=200 spent=0.4
+main control docker lite_objective r1 client=1004.7 search=109.5 hit=false loose=true http=200 spent=0.4
+follow control docker lite_objective t2 hit=false http=200 spent=0.4
+follow control docker lite_objective t3 hit=false http=200 spent=0.4
+main control docker lite_none r1 client=376.1 search=102.7 hit=false loose=true http=200 spent=0.4
+follow control docker lite_none t2 hit=true http=200 spent=0.4
+main fresh itertools lite_none r1 client=414.2 search=135.1 hit=true loose=true http=200 spent=0.4
+main fresh itertools deeplite_objective r1 client=1595.5 search=1323.2 hit=true loose=true http=200 spent=0.4
+main fresh itertools lite_objective r1 client=385.5 search=112.3 hit=true loose=true http=200 spent=0.4
+main fresh itertools deeplite_none r1 client=1546 search=1271.8 hit=true loose=true http=200 spent=0.4
+main fresh sqlalchemy lite_none r1 client=436.3 search=157.6 hit=true loose=true http=200 spent=0.5
+main fresh sqlalchemy deeplite_none r1 client=3273 search=2999.2 hit=true loose=true http=200 spent=0.5
+main fresh sqlalchemy lite_objective r1 client=390.3 search=116.6 hit=true loose=true http=200 spent=0.5
+main fresh sqlalchemy deeplite_objective r1 client=1816 search=1512.2 hit=true loose=true http=200 spent=0.5
+main control helm lite_objective r1 client=387.4 search=103.7 hit=true loose=true http=200 spent=0.5
+main control helm lite_none r1 client=385 search=97.4 hit=true loose=true http=200 spent=0.5
+main control ansible lite_none r1 client=385.3 search=105.5 hit=false loose=false http=200 spent=0.5
+follow control ansible lite_none t2 hit=false http=200 spent=0.5
+follow control ansible lite_none t3 hit=false http=200 spent=0.5
+main control ansible lite_objective r1 client=409.8 search=135.6 hit=false loose=true http=200 spent=0.5
+follow control ansible lite_objective t2 hit=false http=200 spent=0.5
+follow control ansible lite_objective t3 hit=false http=200 spent=0.5
+main fresh indexmap lite_none r1 client=390.9 search=116 hit=false loose=false http=200 spent=0.5
+follow fresh indexmap lite_none t2 hit=false http=200 spent=0.5
+follow fresh indexmap lite_none t3 hit=false http=200 spent=0.5
+main fresh indexmap deeplite_objective r1 client=2926.4 search=2643.2 hit=false loose=false http=200 spent=0.5
+follow fresh indexmap deeplite_objective t2 hit=false http=200 spent=0.5
+follow fresh indexmap deeplite_objective t3 hit=false http=200 spent=0.6
+main fresh indexmap deeplite_none r1 client=2907.5 search=2436.5 hit=false loose=false http=200 spent=0.6
+follow fresh indexmap deeplite_none t2 hit=false http=200 spent=0.6
+follow fresh indexmap deeplite_none t3 hit=false http=200 spent=0.6
+main fresh indexmap lite_objective r1 client=406.8 search=127.8 hit=false loose=false http=200 spent=0.6
+follow fresh indexmap lite_objective t2 hit=false http=200 spent=0.6
+follow fresh indexmap lite_objective t3 hit=false http=200 spent=0.6
+main control bun lite_objective r1 client=386.3 search=108.9 hit=true loose=true http=200 spent=0.6
+main control bun lite_none r1 client=412.9 search=129.6 hit=true loose=true http=200 spent=0.6
+main fresh pyyaml lite_objective r1 client=394 search=119.3 hit=true loose=true http=200 spent=0.6
+main fresh pyyaml deeplite_objective r1 client=2158.7 search=1884 hit=true loose=true http=200 spent=0.6
+main fresh pyyaml deeplite_none r1 client=1551.9 search=1153.1 hit=false loose=false http=200 spent=0.6
+follow fresh pyyaml deeplite_none t2 hit=false http=200 spent=0.7
+follow fresh pyyaml deeplite_none t3 hit=false http=200 spent=0.7
+main fresh pyyaml lite_none r1 client=397.1 search=110.5 hit=false loose=false http=200 spent=0.7
+follow fresh pyyaml lite_none t2 hit=false http=200 spent=0.7
+follow fresh pyyaml lite_none t3 hit=false http=200 spent=0.7
+main fresh http-crate lite_none r1 client=388 search=100.2 hit=false loose=false http=200 spent=0.7
+follow fresh http-crate lite_none t2 hit=false http=200 spent=0.7
+follow fresh http-crate lite_none t3 hit=false http=200 spent=0.7
+main fresh http-crate lite_objective r1 client=373.4 search=94.5 hit=true loose=true http=200 spent=0.7
+main fresh http-crate deeplite_none r1 client=1359.3 search=1055.6 hit=false loose=false http=200 spent=0.7
+follow fresh http-crate deeplite_none t2 hit=false http=200 spent=0.7
+follow fresh http-crate deeplite_none t3 hit=false http=200 spent=0.7
+main fresh http-crate deeplite_objective r1 client=2304.3 search=2020.5 hit=true loose=true http=200 spent=0.7
+main fresh rollup lite_objective r1 client=403.1 search=129.7 hit=true loose=true http=200 spent=0.7
+main fresh rollup lite_none r1 client=381.2 search=104.4 hit=true loose=true http=200 spent=0.8
+main fresh rollup deeplite_objective r1 client=1878.3 search=1543.5 hit=true loose=true http=200 spent=0.8
+main fresh rollup deeplite_none r1 client=1646 search=1367.5 hit=true loose=true http=200 spent=0.8
+main fresh walkdir lite_none r1 client=367.9 search=89.4 hit=false loose=true http=200 spent=0.8
+follow fresh walkdir lite_none t2 hit=true http=200 spent=0.8
+main fresh walkdir deeplite_objective r1 client=1818.2 search=1536.9 hit=true loose=true http=200 spent=0.8
+main fresh walkdir deeplite_none r1 client=2252.3 search=1978.5 hit=false loose=true http=200 spent=0.8
+follow fresh walkdir deeplite_none t2 hit=true http=200 spent=0.8
+main fresh walkdir lite_objective r1 client=372.8 search=92.5 hit=true loose=true http=200 spent=0.8
+main fresh socket2 lite_objective r1 client=379.1 search=97 hit=true loose=true http=200 spent=0.8
+main fresh socket2 deeplite_none r1 client=2097.3 search=1553.4 hit=true loose=true http=200 spent=0.8
+main fresh socket2 lite_none r1 client=884.6 search=90.5 hit=true loose=true http=200 spent=0.8
+main fresh socket2 deeplite_objective r1 client=1723.5 search=1441 hit=true loose=true http=200 spent=0.9
+main fresh yargs lite_none r1 client=406.2 search=118.2 hit=true loose=true http=200 spent=0.9
+main fresh yargs lite_objective r1 client=390.4 search=107 hit=true loose=true http=200 spent=0.9
+main fresh yargs deeplite_none r1 client=3953.1 search=3658.5 hit=true loose=true http=200 spent=0.9
+main fresh yargs deeplite_objective r1 client=1495.5 search=1214 hit=true loose=true http=200 spent=0.9
+main control nextjs lite_none r1 client=389.6 search=108.5 hit=false loose=true http=200 spent=0.9
+follow control nextjs lite_none t2 hit=false http=200 spent=0.9
+follow control nextjs lite_none t3 hit=false http=200 spent=0.9
+main control nextjs lite_objective r1 client=443.9 search=133.7 hit=false loose=true http=200 spent=0.9
+follow control nextjs lite_objective t2 hit=false http=200 spent=0.9
+follow control nextjs lite_objective t3 hit=false http=200 spent=0.9
+main fresh highlightjs lite_objective r1 client=417.1 search=136.2 hit=true loose=true http=200 spent=0.9
+main fresh highlightjs lite_none r1 client=378.3 search=103.2 hit=true loose=true http=200 spent=0.9
+main fresh highlightjs deeplite_objective r1 client=1613.2 search=1329.8 hit=true loose=true http=200 spent=0.9
+main fresh highlightjs deeplite_none r1 client=3134.4 search=2450.3 hit=true loose=true http=200 spent=0.9
+main control playwright lite_objective r1 client=404.2 search=124.2 hit=true loose=true http=200 spent=0.9
+main control playwright lite_none r1 client=363.3 search=89.2 hit=true loose=true http=200 spent=1
+main control stripe lite_objective r1 client=415.1 search=103.8 hit=true loose=true http=200 spent=1
+main control stripe lite_none r1 client=403.7 search=121.8 hit=true loose=true http=200 spent=1
+main control kubernetes lite_none r1 client=365.4 search=86.5 hit=false loose=false http=200 spent=1
+follow control kubernetes lite_none t2 hit=true http=200 spent=1
+main control kubernetes lite_objective r1 client=392.7 search=112.8 hit=false loose=false http=200 spent=1
+follow control kubernetes lite_objective t2 hit=true http=200 spent=1
+main fresh eslint lite_objective r1 client=413.2 search=133.8 hit=true loose=true http=200 spent=1
+main fresh eslint lite_none r1 client=387.7 search=112.2 hit=true loose=true http=200 spent=1
+main fresh eslint deeplite_objective r1 client=1851.3 search=1571.5 hit=true loose=true http=200 spent=1
+main fresh eslint deeplite_none r1 client=2199.2 search=1821.5 hit=true loose=true http=200 spent=1
+main fresh vite lite_objective r1 client=395.5 search=120.8 hit=true loose=true http=200 spent=1
+main fresh vite deeplite_objective r1 client=1936.7 search=1660.5 hit=true loose=true http=200 spent=1
+main fresh vite deeplite_none r1 client=1721.5 search=1440.3 hit=false loose=false http=200 spent=1
+follow fresh vite deeplite_none t2 hit=false http=200 spent=1
+follow fresh vite deeplite_none t3 hit=false http=200 spent=1.1
+main fresh vite lite_none r1 client=372 search=95.7 hit=false loose=false http=200 spent=1.1
+follow fresh vite lite_none t2 hit=true http=200 spent=1.1
+main control vite lite_none r1 client=398.3 search=121.4 hit=false loose=false http=200 spent=1.1
+follow control vite lite_none t2 hit=false http=200 spent=1.1
+follow control vite lite_none t3 hit=false http=200 spent=1.1
+main control vite lite_objective r1 client=409.4 search=102.1 hit=false loose=true http=200 spent=1.1
+follow control vite lite_objective t2 hit=false http=200 spent=1.1
+follow control vite lite_objective t3 hit=false http=200 spent=1.1
+main control postgres lite_objective r1 client=407.7 search=126.4 hit=true loose=true http=200 spent=1.1
+main control postgres lite_none r1 client=383.1 search=103.8 hit=true loose=true http=200 spent=1.1
+main control prometheus lite_none r1 client=394.6 search=113.8 hit=true loose=true http=200 spent=1.1
+main control prometheus lite_objective r1 client=447.1 search=168.8 hit=true loose=true http=200 spent=1.1
+main control jest lite_none r1 client=387.3 search=101.6 hit=false loose=false http=200 spent=1.1
+follow control jest lite_none t2 hit=true http=200 spent=1.1
+main control jest lite_objective r1 client=401.2 search=122.7 hit=false loose=true http=200 spent=1.1
+follow control jest lite_objective t2 hit=false http=200 spent=1.1
+follow control jest lite_objective t3 hit=false http=200 spent=1.1
+main fresh astro lite_objective r1 client=418.6 search=137.1 hit=true loose=true http=200 spent=1.1
+main fresh astro lite_none r1 client=439.6 search=113.9 hit=false loose=false http=200 spent=1.1
+follow fresh astro lite_none t2 hit=false http=200 spent=1.1
+follow fresh astro lite_none t3 hit=true http=200 spent=1.1
+main fresh astro deeplite_none r1 client=2061.1 search=1779.1 hit=false loose=false http=200 spent=1.2
+follow fresh astro deeplite_none t2 hit=true http=200 spent=1.2
+main fresh astro deeplite_objective r1 client=1983.4 search=1696.9 hit=true loose=true http=200 spent=1.2
+main fresh helmet lite_objective r1 client=377.7 search=97.7 hit=true loose=true http=200 spent=1.2
+main fresh helmet lite_none r1 client=373.5 search=97.3 hit=true loose=true http=200 spent=1.2
+main fresh helmet deeplite_none r1 client=1238.3 search=948.1 hit=true loose=true http=200 spent=1.2
+main fresh helmet deeplite_objective r1 client=1454.2 search=1173.3 hit=true loose=true http=200 spent=1.2
+main control nginx lite_objective r1 client=479.3 search=139.2 hit=true loose=true http=200 spent=1.2
+main control nginx lite_none r1 client=389.3 search=108.3 hit=true loose=true http=200 spent=1.2
+main fresh tracing lite_none r1 client=430.8 search=143.2 hit=false loose=false http=200 spent=1.2
+follow fresh tracing lite_none t2 hit=true http=200 spent=1.2
+main fresh tracing deeplite_objective r1 client=1441.3 search=1165.2 hit=true loose=true http=200 spent=1.2
+main fresh tracing deeplite_none r1 client=2851.8 search=1215.8 hit=true loose=true http=200 spent=1.3
+main fresh tracing lite_objective r1 client=371.8 search=94.9 hit=true loose=true http=200 spent=1.3
+main control rabbitmq lite_none r1 client=390.5 search=115.7 hit=true loose=true http=200 spent=1.3
+main control rabbitmq lite_objective r1 client=398.6 search=119.3 hit=true loose=true http=200 spent=1.3
+main fresh django lite_objective r1 client=413.4 search=137.1 hit=true loose=true http=200 spent=1.3
+main fresh django deeplite_objective r1 client=3424.2 search=3142.1 hit=false loose=true http=200 spent=1.3
+follow fresh django deeplite_objective t2 hit=false http=200 spent=1.3
+follow fresh django deeplite_objective t3 hit=false http=200 spent=1.3
+main fresh django deeplite_none r1 client=2906.5 search=2629.5 hit=false loose=false http=200 spent=1.3
+follow fresh django deeplite_none t2 hit=true http=200 spent=1.3
+main fresh django lite_none r1 client=371.9 search=94.6 hit=false loose=false http=200 spent=1.3
+follow fresh django lite_none t2 hit=false http=200 spent=1.3
+follow fresh django lite_none t3 hit=false http=200 spent=1.3
+main control terraform lite_none r1 client=364.8 search=93 hit=false loose=false http=200 spent=1.3
+follow control terraform lite_none t2 hit=false http=200 spent=1.3
+follow control terraform lite_none t3 hit=false http=200 spent=1.4
+main control terraform lite_objective r1 client=399.7 search=125 hit=false loose=true http=200 spent=1.4
+follow control terraform lite_objective t2 hit=false http=200 spent=1.4
+follow control terraform lite_objective t3 hit=false http=200 spent=1.4
+main fresh postcss deeplite_objective r1 client=1400.2 search=1125.4 hit=true loose=true http=200 spent=1.4
+main fresh postcss deeplite_none r1 client=1692.8 search=1363.7 hit=true loose=true http=200 spent=1.4
+main fresh postcss lite_none r1 client=404.6 search=113.8 hit=true loose=true http=200 spent=1.4
+main fresh postcss lite_objective r1 client=406.7 search=124.3 hit=true loose=true http=200 spent=1.4
+main control npm lite_none r1 client=368.8 search=94.1 hit=true loose=true http=200 spent=1.4
+main control npm lite_objective r1 client=397 search=117.4 hit=true loose=true http=200 spent=1.4
+main fresh sklearn lite_none r1 client=388.3 search=108.2 hit=false loose=false http=200 spent=1.4
+follow fresh sklearn lite_none t2 hit=false http=200 spent=1.4
+follow fresh sklearn lite_none t3 hit=false http=200 spent=1.4
+main fresh sklearn deeplite_objective r1 client=1214.1 search=938.3 hit=true loose=true http=200 spent=1.4
+main fresh sklearn deeplite_none r1 client=1905.3 search=1621.5 hit=false loose=false http=200 spent=1.4
+follow fresh sklearn deeplite_none t2 hit=true http=200 spent=1.5
+main fresh sklearn lite_objective r1 client=598.9 search=121.3 hit=true loose=true http=200 spent=1.5
+main fresh cryptography lite_none r1 client=374.8 search=98.4 hit=false loose=false http=200 spent=1.5
+follow fresh cryptography lite_none t2 hit=false http=200 spent=1.5
+follow fresh cryptography lite_none t3 hit=false http=200 spent=1.5
+main fresh cryptography deeplite_objective r1 client=1406.8 search=1082.3 hit=false loose=false http=200 spent=1.5
+follow fresh cryptography deeplite_objective t2 hit=true http=200 spent=1.5
+main fresh cryptography deeplite_none r1 client=2298.5 search=2023.5 hit=false loose=false http=200 spent=1.5
+follow fresh cryptography deeplite_none t2 hit=true http=200 spent=1.5
+main fresh cryptography lite_objective r1 client=423.4 search=146 hit=true loose=true http=200 spent=1.5
+main fresh anthropic lite_none r1 client=470.4 search=129.1 hit=false loose=false http=200 spent=1.5
+follow fresh anthropic lite_none t2 hit=false http=200 spent=1.5
+follow fresh anthropic lite_none t3 hit=false http=200 spent=1.5
+main fresh anthropic lite_objective r1 client=424.3 search=151.9 hit=true loose=true http=200 spent=1.5
+main fresh anthropic deeplite_none r1 client=1904.3 search=1629.4 hit=false loose=false http=200 spent=1.5
+follow fresh anthropic deeplite_none t2 hit=false http=200 spent=1.6
+follow fresh anthropic deeplite_none t3 hit=false http=200 spent=1.6
+main fresh anthropic deeplite_objective r1 client=1824.5 search=1543.8 hit=true loose=true http=200 spent=1.6
+main fresh svelte lite_objective r1 client=442.3 search=155.9 hit=false loose=false http=200 spent=1.6
+follow fresh svelte lite_objective t2 hit=true http=200 spent=1.6
+main fresh svelte deeplite_objective r1 client=1901.3 search=1627.3 hit=true loose=true http=200 spent=1.6
+main fresh svelte deeplite_none r1 client=1991.8 search=1715.2 hit=false loose=false http=200 spent=1.6
+follow fresh svelte deeplite_none t2 hit=true http=200 spent=1.6
+main fresh svelte lite_none r1 client=380 search=99.9 hit=false loose=false http=200 spent=1.6
+follow fresh svelte lite_none t2 hit=false http=200 spent=1.6
+follow fresh svelte lite_none t3 hit=false http=200 spent=1.6
+main control go lite_none r1 client=435.9 search=156.3 hit=true loose=true http=200 spent=1.6
+main control go lite_objective r1 client=408.6 search=129 hit=true loose=true http=200 spent=1.6
+main fresh urllib3 lite_objective r1 client=394.3 search=116.3 hit=true loose=true http=200 spent=1.7
+main fresh urllib3 deeplite_none r1 client=1491.8 search=1210.2 hit=true loose=true http=200 spent=1.7
+main fresh urllib3 lite_none r1 client=371.3 search=96.2 hit=false loose=true http=200 spent=1.7
+follow fresh urllib3 lite_none t2 hit=false http=200 spent=1.7
+follow fresh urllib3 lite_none t3 hit=false http=200 spent=1.7
+main fresh urllib3 deeplite_objective r1 client=1455.9 search=1164 hit=true loose=true http=200 spent=1.7
+main control postgres lite_objective r2 client=409.8 search=131.6 hit=true loose=true http=200 spent=1.7
+main control postgres lite_none r2 client=364.5 search=90.5 hit=true loose=true http=200 spent=1.7
+main control ansible lite_objective r2 client=409.8 search=125.2 hit=false loose=true http=200 spent=1.7
+main control ansible lite_none r2 client=625.8 search=93.9 hit=false loose=false http=200 spent=1.7
+main control npm lite_none r2 client=375.2 search=94.1 hit=true loose=true http=200 spent=1.7
+main control npm lite_objective r2 client=406.4 search=127.1 hit=true loose=true http=200 spent=1.7
+main control rabbitmq lite_objective r2 client=386.7 search=105.4 hit=true loose=true http=200 spent=1.7
+main control rabbitmq lite_none r2 client=371.4 search=91.4 hit=true loose=true http=200 spent=1.7
+main control webpack lite_none r2 client=374 search=88 hit=false loose=true http=200 spent=1.7
+main control webpack lite_objective r2 client=390 search=113.8 hit=false loose=true http=200 spent=1.7
+main fresh pip deeplite_objective r2 client=1171.4 search=893.8 hit=true loose=true http=200 spent=1.7
+main fresh pip lite_none r2 client=376.7 search=91.5 hit=false loose=false http=200 spent=1.7
+main fresh pip deeplite_none r2 client=1722 search=1436.3 hit=false loose=true http=200 spent=1.8
+main fresh pip lite_objective r2 client=416.2 search=139.8 hit=true loose=true http=200 spent=1.8
+main fresh http-crate deeplite_objective r2 client=2291.4 search=2006.4 hit=true loose=true http=200 spent=1.8
+main fresh http-crate lite_objective r2 client=389 search=97.5 hit=true loose=true http=200 spent=1.8
+main fresh http-crate deeplite_none r2 client=1574.6 search=1290.8 hit=false loose=false http=200 spent=1.8
+main fresh http-crate lite_none r2 client=359.9 search=83.5 hit=false loose=false http=200 spent=1.8
+main fresh eslint lite_none r2 client=751.1 search=91.6 hit=true loose=true http=200 spent=1.8
+main fresh eslint lite_objective r2 client=425.2 search=143.5 hit=true loose=true http=200 spent=1.8
+main fresh eslint deeplite_none r2 client=2709.9 search=2372.8 hit=true loose=true http=200 spent=1.8
+main fresh eslint deeplite_objective r2 client=1299.4 search=1022.3 hit=true loose=true http=200 spent=1.8
+main fresh tracing deeplite_none r2 client=892.9 search=610.9 hit=true loose=true http=200 spent=1.8
+main fresh tracing lite_objective r2 client=573.5 search=102.8 hit=true loose=true http=200 spent=1.8
+main fresh tracing deeplite_objective r2 client=1430.3 search=1123 hit=true loose=true http=200 spent=1.9
+main fresh tracing lite_none r2 client=402.6 search=92.1 hit=false loose=false http=200 spent=1.9
+main control bun lite_none r2 client=464.9 search=174.6 hit=true loose=true http=200 spent=1.9
+main control bun lite_objective r2 client=402.6 search=113.5 hit=true loose=true http=200 spent=1.9
+main fresh hyper deeplite_none r2 client=3123.6 search=2847.1 hit=true loose=true http=200 spent=1.9
+main fresh hyper lite_objective r2 client=431.6 search=156.3 hit=true loose=true http=200 spent=1.9
+main fresh hyper deeplite_objective r2 client=2241.8 search=1962.2 hit=true loose=true http=200 spent=1.9
+main fresh hyper lite_none r2 client=390.7 search=114.5 hit=true loose=true http=200 spent=1.9
+main control helm lite_objective r2 client=372.9 search=95.5 hit=true loose=true http=200 spent=1.9
+main control helm lite_none r2 client=376 search=92.3 hit=true loose=true http=200 spent=1.9
+main fresh sqlalchemy deeplite_objective r2 client=1460 search=1166 hit=true loose=true http=200 spent=1.9
+main fresh sqlalchemy lite_none r2 client=572.6 search=94.3 hit=true loose=true http=200 spent=1.9
+main fresh sqlalchemy deeplite_none r2 client=1647.3 search=1371.7 hit=true loose=true http=200 spent=1.9
+main fresh sqlalchemy lite_objective r2 client=396.2 search=120.3 hit=true loose=true http=200 spent=1.9
+main fresh django deeplite_none r2 client=1811.8 search=1527 hit=true loose=true http=200 spent=1.9
+main fresh django lite_objective r2 client=384.8 search=110.8 hit=true loose=true http=200 spent=2
+main fresh django deeplite_objective r2 client=2224.1 search=1946.4 hit=false loose=true http=200 spent=2
+main fresh django lite_none r2 client=372 search=90 hit=false loose=false http=200 spent=2
+main control go lite_objective r2 client=395.3 search=122.3 hit=true loose=true http=200 spent=2
+main control go lite_none r2 client=373.6 search=100.4 hit=true loose=true http=200 spent=2
+main fresh itertools deeplite_objective r2 client=1941.6 search=1650.9 hit=true loose=true http=200 spent=2
+main fresh itertools lite_objective r2 client=398.7 search=117.6 hit=true loose=true http=200 spent=2
+main fresh itertools lite_none r2 client=415.1 search=135 hit=true loose=true http=200 spent=2
+main fresh itertools deeplite_none r2 client=1124.8 search=844.1 hit=true loose=true http=200 spent=2
+main fresh cryptography lite_objective r2 client=442.5 search=158.6 hit=true loose=true http=200 spent=2
+main fresh cryptography lite_none r2 client=372.2 search=87.8 hit=false loose=false http=200 spent=2
+main fresh cryptography deeplite_objective r2 client=2740.7 search=2256.9 hit=true loose=true http=200 spent=2
+main fresh cryptography deeplite_none r2 client=2350 search=2071.6 hit=false loose=false http=200 spent=2
+main control playwright lite_objective r2 client=386.4 search=111.1 hit=true loose=true http=200 spent=2
+main control playwright lite_none r2 client=366.2 search=91.8 hit=true loose=true http=200 spent=2
+main fresh indexmap lite_none r2 client=400 search=122.7 hit=false loose=false http=200 spent=2.1
+main fresh indexmap deeplite_objective r2 client=1534.6 search=1258 hit=true loose=true http=200 spent=2.1
+main fresh indexmap lite_objective r2 client=402.2 search=122.3 hit=false loose=false http=200 spent=2.1
+main fresh indexmap deeplite_none r2 client=1916.8 search=1636.6 hit=false loose=false http=200 spent=2.1
+main control jest lite_objective r2 client=398.9 search=123.5 hit=false loose=true http=200 spent=2.1
+main control jest lite_none r2 client=382 search=98.7 hit=false loose=false http=200 spent=2.1
+main fresh rand lite_none r2 client=357.4 search=82.9 hit=true loose=true http=200 spent=2.1
+main fresh rand deeplite_objective r2 client=1141.9 search=862.1 hit=true loose=true http=200 spent=2.1
+main fresh rand deeplite_none r2 client=2241.5 search=1964.2 hit=true loose=true http=200 spent=2.1
+main fresh rand lite_objective r2 client=415.1 search=135.7 hit=true loose=true http=200 spent=2.1
+main fresh rollup lite_none r2 client=385.5 search=109.4 hit=true loose=true http=200 spent=2.1
+main fresh rollup deeplite_objective r2 client=1186.6 search=901.1 hit=true loose=true http=200 spent=2.1
+main fresh rollup lite_objective r2 client=466.7 search=132.6 hit=true loose=true http=200 spent=2.1
+main fresh rollup deeplite_none r2 client=1388.9 search=1103.9 hit=true loose=true http=200 spent=2.2
+main fresh env-logger deeplite_none r2 client=1900.9 search=1609 hit=false loose=false http=200 spent=2.2
+main fresh env-logger lite_none r2 client=377.3 search=99.4 hit=false loose=false http=200 spent=2.2
+main fresh env-logger deeplite_objective r2 client=1644.7 search=1365.6 hit=true loose=true http=200 spent=2.2
+main fresh env-logger lite_objective r2 client=472.5 search=108.2 hit=true loose=true http=200 spent=2.2
+main fresh socket2 deeplite_objective r2 client=2399.6 search=2124.6 hit=true loose=true http=200 spent=2.2
+main fresh socket2 deeplite_none r2 client=1753.1 search=1476.2 hit=true loose=true http=200 spent=2.2
+main fresh socket2 lite_objective r2 client=395.4 search=95.2 hit=true loose=true http=200 spent=2.2
+main fresh socket2 lite_none r2 client=361 search=86.9 hit=true loose=true http=200 spent=2.2
+main fresh highlightjs lite_objective r2 client=467.9 search=148.2 hit=true loose=true http=200 spent=2.2
+main fresh highlightjs deeplite_none r2 client=2047.2 search=1713.2 hit=true loose=true http=200 spent=2.2
+main fresh highlightjs deeplite_objective r2 client=1903.2 search=1376 hit=true loose=true http=200 spent=2.2
+main fresh highlightjs lite_none r2 client=403.5 search=104.1 hit=true loose=true http=200 spent=2.2
+main control github-actions lite_objective r2 client=389.6 search=99.3 hit=true loose=true http=200 spent=2.3
+main control github-actions lite_none r2 client=386.4 search=93.4 hit=true loose=true http=200 spent=2.3
+main fresh svelte deeplite_objective r2 client=1852.7 search=1549.8 hit=true loose=true http=200 spent=2.3
+main fresh svelte lite_none r2 client=384.2 search=92.4 hit=false loose=false http=200 spent=2.3
+main fresh svelte lite_objective r2 client=807.9 search=125.3 hit=false loose=false http=200 spent=2.3
+main fresh svelte deeplite_none r2 client=2263.8 search=1732.8 hit=false loose=false http=200 spent=2.3
+main fresh prettier deeplite_objective r2 client=3668.8 search=3299 hit=true loose=true http=200 spent=2.3
+main fresh prettier lite_none r2 client=433 search=90.4 hit=true loose=true http=200 spent=2.3
+main fresh prettier deeplite_none r2 client=3181.3 search=2843 hit=true loose=true http=200 spent=2.3
+main fresh prettier lite_objective r2 client=433.9 search=111.2 hit=true loose=true http=200 spent=2.3
+main control terraform lite_objective r2 client=414.1 search=109.1 hit=false loose=true http=200 spent=2.3
+main control terraform lite_none r2 client=428.7 search=91.8 hit=false loose=false http=200 spent=2.3
+main control nextjs lite_none r2 client=443.5 search=115 hit=false loose=true http=200 spent=2.3
+main control nextjs lite_objective r2 client=455.3 search=128 hit=false loose=true http=200 spent=2.3
+main control prometheus lite_none r2 client=452.3 search=118.7 hit=true loose=true http=200 spent=2.3
+main control prometheus lite_objective r2 client=590.3 search=171.3 hit=true loose=true http=200 spent=2.3
+main fresh helmet lite_objective r2 client=409.3 search=103.9 hit=true loose=true http=200 spent=2.3
+main fresh helmet deeplite_none r2 client=1764.8 search=1464.5 hit=true loose=true http=200 spent=2.4
+main fresh helmet lite_none r2 client=391.4 search=90 hit=true loose=true http=200 spent=2.4
+main fresh helmet deeplite_objective r2 client=1392.1 search=1072.3 hit=true loose=true http=200 spent=2.4
+main fresh idna lite_objective r2 client=721.1 search=98.7 hit=true loose=true http=200 spent=2.4
+main fresh idna lite_none r2 client=457.6 search=134.4 hit=false loose=false http=200 spent=2.4
+main fresh idna deeplite_none r2 client=2249.3 search=1913.5 hit=false loose=false http=200 spent=2.4
+main fresh idna deeplite_objective r2 client=2065.7 search=1759.1 hit=true loose=true http=200 spent=2.4
+main fresh diesel deeplite_none r2 client=1525.3 search=1188.6 hit=true loose=true http=200 spent=2.4
+main fresh diesel lite_none r2 client=432.1 search=105.5 hit=true loose=true http=200 spent=2.4
+main fresh diesel lite_objective r2 client=441.3 search=117.5 hit=true loose=true http=200 spent=2.4
+main fresh diesel deeplite_objective r2 client=4987.4 search=4654 hit=true loose=true http=200 spent=2.4
+main control nginx lite_objective r2 client=438.5 search=132.5 hit=true loose=true http=200 spent=2.4
+main control nginx lite_none r2 client=410 search=87.4 hit=true loose=true http=200 spent=2.4
+main fresh yargs lite_none r2 client=434.8 search=104.3 hit=true loose=true http=200 spent=2.5
+main fresh yargs deeplite_objective r2 client=3114.3 search=2779.8 hit=true loose=true http=200 spent=2.5
+main fresh yargs deeplite_none r2 client=4783.7 search=4453 hit=true loose=true http=200 spent=2.5
+main fresh yargs lite_objective r2 client=436.6 search=104.2 hit=true loose=true http=200 spent=2.5
+main fresh astro lite_none r2 client=445.4 search=119.5 hit=false loose=false http=200 spent=2.5
+main fresh astro deeplite_objective r2 client=1880 search=1569.6 hit=true loose=true http=200 spent=2.5
+main fresh astro lite_objective r2 client=452.3 search=120.3 hit=true loose=true http=200 spent=2.5
+main fresh astro deeplite_none r2 client=4461.7 search=3892.1 hit=false loose=false http=200 spent=2.5
+main fresh pyyaml deeplite_objective r2 client=2153.4 search=1826.9 hit=true loose=true http=200 spent=2.5
+main fresh pyyaml deeplite_none r2 client=2778.7 search=2427.8 hit=false loose=false http=200 spent=2.5
+main fresh pyyaml lite_objective r2 client=408.4 search=103.4 hit=true loose=true http=200 spent=2.5
+main fresh pyyaml lite_none r2 client=436.7 search=88.1 hit=false loose=false http=200 spent=2.5
+main control docker lite_none r2 client=429.9 search=101.1 hit=false loose=true http=200 spent=2.5
+main control docker lite_objective r2 client=445.6 search=122.8 hit=false loose=true http=200 spent=2.6
+main fresh sklearn lite_objective r2 client=401.4 search=96.2 hit=true loose=true http=200 spent=2.6
+main fresh sklearn deeplite_none r2 client=1954 search=1612 hit=false loose=false http=200 spent=2.6
+main fresh sklearn lite_none r2 client=419.7 search=96.1 hit=false loose=false http=200 spent=2.6
+main fresh sklearn deeplite_objective r2 client=1474.2 search=1158.5 hit=true loose=true http=200 spent=2.6
+main control sqlite lite_none r2 client=425.2 search=95.3 hit=true loose=true http=200 spent=2.6
+main control sqlite lite_objective r2 client=432.4 search=125.2 hit=true loose=true http=200 spent=2.6
+main control vite lite_none r2 client=442.8 search=108 hit=false loose=false http=200 spent=2.6
+main control vite lite_objective r2 client=410 search=105.5 hit=false loose=true http=200 spent=2.6
+main fresh urllib3 lite_none r2 client=423.1 search=93.6 hit=false loose=true http=200 spent=2.6
+main fresh urllib3 deeplite_objective r2 client=2131.8 search=1802.4 hit=true loose=true http=200 spent=2.6
+main fresh urllib3 lite_objective r2 client=454.5 search=125.7 hit=true loose=true http=200 spent=2.6
+main fresh urllib3 deeplite_none r2 client=1441.1 search=1116.4 hit=true loose=true http=200 spent=2.6
+main control stripe lite_objective r2 client=401 search=92.8 hit=true loose=true http=200 spent=2.6
+main control stripe lite_none r2 client=443.7 search=103.1 hit=true loose=true http=200 spent=2.6
+main fresh anthropic deeplite_none r2 client=2057.7 search=1690.9 hit=false loose=false http=200 spent=2.7
+main fresh anthropic lite_none r2 client=408.4 search=94.1 hit=false loose=false http=200 spent=2.7
+main fresh anthropic deeplite_objective r2 client=2498.8 search=2175.2 hit=true loose=true http=200 spent=2.7
+main fresh anthropic lite_objective r2 client=441 search=138.2 hit=true loose=true http=200 spent=2.7
+main fresh walkdir deeplite_none r2 client=1813.6 search=1491.9 hit=false loose=true http=200 spent=2.7
+main fresh walkdir deeplite_objective r2 client=1419.3 search=1099.8 hit=true loose=true http=200 spent=2.7
+main fresh walkdir lite_objective r2 client=408.4 search=92 hit=true loose=true http=200 spent=2.7
+main fresh walkdir lite_none r2 client=410.4 search=100.2 hit=false loose=true http=200 spent=2.7
+main fresh ruff lite_none r2 client=437.2 search=105.5 hit=true loose=true http=200 spent=2.7
+main fresh ruff deeplite_none r2 client=3691 search=3376.6 hit=true loose=true http=200 spent=2.7
+main fresh ruff lite_objective r2 client=445.2 search=102.5 hit=true loose=true http=200 spent=2.7
+main fresh ruff deeplite_objective r2 client=1925.4 search=1495.7 hit=true loose=true http=200 spent=2.7
+main fresh postcss lite_objective r2 client=464.5 search=139.2 hit=true loose=true http=200 spent=2.7
+main fresh postcss deeplite_objective r2 client=1883.2 search=1514.6 hit=true loose=true http=200 spent=2.8
+main fresh postcss lite_none r2 client=479.7 search=112.1 hit=true loose=true http=200 spent=2.8
+main fresh postcss deeplite_none r2 client=1580.1 search=1186.8 hit=true loose=true http=200 spent=2.8
+main fresh vite deeplite_objective r2 client=1667.6 search=1345.6 hit=true loose=true http=200 spent=2.8
+main fresh vite deeplite_none r2 client=1803.4 search=1472 hit=false loose=false http=200 spent=2.8
+main fresh vite lite_none r2 client=435.5 search=92.7 hit=false loose=false http=200 spent=2.8
+main fresh vite lite_objective r2 client=442 search=123.8 hit=true loose=true http=200 spent=2.8
+main control kubernetes lite_none r2 client=496 search=85.1 hit=false loose=false http=200 spent=2.8
+main control kubernetes lite_objective r2 client=434.5 search=107.9 hit=false loose=false http=200 spent=2.8
+main control nginx lite_objective r3 client=445.9 search=129.9 hit=true loose=true http=200 spent=2.8
+main control nginx lite_none r3 client=454.1 search=115.4 hit=true loose=true http=200 spent=2.8
+main fresh pip deeplite_objective r3 client=1843.5 search=1518.5 hit=true loose=true http=200 spent=2.8
+main fresh pip lite_none r3 client=458.5 search=107.1 hit=false loose=false http=200 spent=2.8
+main fresh pip lite_objective r3 client=477 search=140.6 hit=true loose=true http=200 spent=2.8
+main fresh pip deeplite_none r3 client=2131.1 search=1794.3 hit=false loose=true http=200 spent=2.8
+main control rabbitmq lite_none r3 client=420.6 search=96.4 hit=true loose=true http=200 spent=2.9
+main control rabbitmq lite_objective r3 client=460.4 search=122.2 hit=true loose=true http=200 spent=2.9
+main fresh yargs deeplite_none r3 client=2012 search=1678.9 hit=true loose=true http=200 spent=2.9
+main fresh yargs lite_none r3 client=436.7 search=104.5 hit=true loose=true http=200 spent=2.9
+main fresh yargs lite_objective r3 client=434.4 search=100.8 hit=true loose=true http=200 spent=2.9
+main fresh yargs deeplite_objective r3 client=2054.3 search=1717.1 hit=true loose=true http=200 spent=2.9
+main fresh indexmap lite_none r3 client=436.1 search=106.6 hit=false loose=false http=200 spent=2.9
+main fresh indexmap deeplite_none r3 client=1687.2 search=1360.5 hit=false loose=false http=200 spent=2.9
+main fresh indexmap lite_objective r3 client=428.5 search=113 hit=false loose=false http=200 spent=2.9
+main fresh indexmap deeplite_objective r3 client=1534.2 search=1209 hit=true loose=true http=200 spent=2.9
+main control postgres lite_none r3 client=430.9 search=89.8 hit=true loose=true http=200 spent=2.9
+main control postgres lite_objective r3 client=438.6 search=117.6 hit=true loose=true http=200 spent=2.9
+main control stripe lite_none r3 client=416.3 search=87.1 hit=true loose=true http=200 spent=2.9
+main control stripe lite_objective r3 client=438.6 search=92.2 hit=true loose=true http=200 spent=2.9
+main fresh socket2 deeplite_objective r3 client=1712.2 search=1380.8 hit=true loose=true http=200 spent=2.9
+main fresh socket2 lite_objective r3 client=403.6 search=93.1 hit=true loose=true http=200 spent=3
+main fresh socket2 lite_none r3 client=434.5 search=100 hit=true loose=true http=200 spent=3
+main fresh socket2 deeplite_none r3 client=2705 search=2369.6 hit=true loose=true http=200 spent=3
+main fresh anthropic deeplite_none r3 client=2652.2 search=2340.6 hit=false loose=false http=200 spent=3
+main fresh anthropic lite_objective r3 client=501.2 search=174 hit=true loose=true http=200 spent=3
+main fresh anthropic lite_none r3 client=418 search=102.6 hit=false loose=false http=200 spent=3
+main fresh anthropic deeplite_objective r3 client=1942.4 search=1627.6 hit=true loose=true http=200 spent=3
+main control bun lite_objective r3 client=431.1 search=102 hit=true loose=true http=200 spent=3
+main control bun lite_none r3 client=443.2 search=120 hit=true loose=true http=200 spent=3
+main control vite lite_none r3 client=423.7 search=98.6 hit=false loose=false http=200 spent=3
+main control vite lite_objective r3 client=399.1 search=93.9 hit=false loose=true http=200 spent=3
+main fresh tracing deeplite_objective r3 client=1170.7 search=865 hit=true loose=true http=200 spent=3
+main fresh tracing lite_objective r3 client=404.5 search=100.2 hit=true loose=true http=200 spent=3
+main fresh tracing lite_none r3 client=400.5 search=88.7 hit=false loose=false http=200 spent=3
+main fresh tracing deeplite_none r3 client=1083.2 search=773.7 hit=true loose=true http=200 spent=3
+main control npm lite_objective r3 client=430.3 search=122.7 hit=true loose=true http=200 spent=3.1
+main control npm lite_none r3 client=433.1 search=94.9 hit=true loose=true http=200 spent=3.1
+main fresh prettier lite_objective r3 client=467.6 search=152.4 hit=true loose=true http=200 spent=3.1
+main fresh prettier deeplite_objective r3 client=3111.3 search=2799.9 hit=true loose=true http=200 spent=3.1
+main fresh prettier lite_none r3 client=420.9 search=89.1 hit=true loose=true http=200 spent=3.1
+main fresh prettier deeplite_none r3 client=2015.3 search=1692.7 hit=true loose=true http=200 spent=3.1
+main fresh urllib3 lite_none r3 client=419.3 search=96.3 hit=false loose=true http=200 spent=3.1
+main fresh urllib3 deeplite_none r3 client=2060.2 search=1726.7 hit=true loose=true http=200 spent=3.1
+main fresh urllib3 lite_objective r3 client=428.7 search=107.8 hit=true loose=true http=200 spent=3.1
+main fresh urllib3 deeplite_objective r3 client=1547.2 search=1223.6 hit=true loose=true http=200 spent=3.1
+main fresh ruff deeplite_objective r3 client=1515.7 search=1196.6 hit=true loose=true http=200 spent=3.1
+main fresh ruff deeplite_none r3 client=3759.9 search=3446.9 hit=true loose=true http=200 spent=3.1
+main fresh ruff lite_objective r3 client=411.9 search=100.8 hit=true loose=true http=200 spent=3.1
+main fresh ruff lite_none r3 client=416.9 search=112.2 hit=true loose=true http=200 spent=3.2
+main control playwright lite_objective r3 client=439.2 search=111.7 hit=true loose=true http=200 spent=3.2
+main control playwright lite_none r3 client=438.3 search=116 hit=true loose=true http=200 spent=3.2
+main fresh svelte lite_objective r3 client=439.5 search=111.9 hit=false loose=false http=200 spent=3.2
+main fresh svelte deeplite_none r3 client=3324.2 search=2986.1 hit=false loose=false http=200 spent=3.2
+main fresh svelte lite_none r3 client=447.2 search=120.1 hit=false loose=false http=200 spent=3.2
+main fresh svelte deeplite_objective r3 client=1794.1 search=1461.8 hit=true loose=true http=200 spent=3.2
+main fresh pyyaml deeplite_none r3 client=1666.1 search=1309 hit=false loose=false http=200 spent=3.2
+main fresh pyyaml lite_none r3 client=446.7 search=94.6 hit=false loose=false http=200 spent=3.2
+main fresh pyyaml lite_objective r3 client=400.2 search=100.3 hit=true loose=true http=200 spent=3.2
+main fresh pyyaml deeplite_objective r3 client=1557.2 search=1248.8 hit=false loose=false http=200 spent=3.2
+main fresh astro lite_objective r3 client=439.4 search=117.7 hit=true loose=true http=200 spent=3.2
+main fresh astro lite_none r3 client=433.8 search=106.6 hit=false loose=false http=200 spent=3.2
+main fresh astro deeplite_objective r3 client=1463.4 search=1136.9 hit=true loose=true http=200 spent=3.2
+main fresh astro deeplite_none r3 client=2040.1 search=1711.4 hit=false loose=false http=200 spent=3.3
+main control kubernetes lite_none r3 client=417.4 search=83.9 hit=false loose=false http=200 spent=3.3
+main control kubernetes lite_objective r3 client=488.4 search=118.8 hit=false loose=false http=200 spent=3.3
+main fresh walkdir lite_objective r3 client=420 search=102.3 hit=true loose=true http=200 spent=3.3
+main fresh walkdir deeplite_none r3 client=2221.2 search=1913.4 hit=false loose=true http=200 spent=3.3
+main fresh walkdir lite_none r3 client=400 search=87.2 hit=false loose=true http=200 spent=3.3
+main fresh walkdir deeplite_objective r3 client=1089.3 search=779.7 hit=true loose=true http=200 spent=3.3
+main fresh cryptography deeplite_objective r3 client=2195.1 search=1871.3 hit=false loose=false http=200 spent=3.3
+main fresh cryptography lite_objective r3 client=458.2 search=145.9 hit=true loose=true http=200 spent=3.3
+main fresh cryptography lite_none r3 client=407.9 search=81.4 hit=false loose=false http=200 spent=3.3
+main fresh cryptography deeplite_none r3 client=2786.9 search=2447.5 hit=false loose=false http=200 spent=3.3
+main fresh http-crate deeplite_none r3 client=1394.6 search=1051.8 hit=false loose=false http=200 spent=3.3
+main fresh http-crate lite_objective r3 client=427.9 search=113.6 hit=true loose=true http=200 spent=3.3
+main fresh http-crate lite_none r3 client=406.4 search=78.9 hit=false loose=false http=200 spent=3.3
+main fresh http-crate deeplite_objective r3 client=2298 search=1915 hit=true loose=true http=200 spent=3.4
+main fresh vite lite_objective r3 client=442.7 search=137.5 hit=true loose=true http=200 spent=3.4
+main fresh vite deeplite_none r3 client=2286.1 search=1957.9 hit=false loose=false http=200 spent=3.4
+main fresh vite lite_none r3 client=439.1 search=93.8 hit=false loose=false http=200 spent=3.4
+main fresh vite deeplite_objective r3 client=1969 search=1659 hit=true loose=true http=200 spent=3.4
+main control github-actions lite_objective r3 client=434.1 search=106.1 hit=true loose=true http=200 spent=3.4
+main control github-actions lite_none r3 client=416.2 search=86.1 hit=true loose=true http=200 spent=3.4
+main fresh diesel deeplite_none r3 client=1366.9 search=1040.3 hit=true loose=true http=200 spent=3.4
+main fresh diesel deeplite_objective r3 client=2596.9 search=2270.2 hit=true loose=true http=200 spent=3.4
+main fresh diesel lite_none r3 client=439.7 search=109.9 hit=true loose=true http=200 spent=3.4
+main fresh diesel lite_objective r3 client=450.7 search=123.3 hit=true loose=true http=200 spent=3.4
+main control nextjs lite_objective r3 client=434.3 search=99 hit=false loose=true http=200 spent=3.4
+main control nextjs lite_none r3 client=452.6 search=109.7 hit=false loose=true http=200 spent=3.4
+main control go lite_none r3 client=433.8 search=103.6 hit=true loose=true http=200 spent=3.4
+main control go lite_objective r3 client=457.7 search=135.7 hit=true loose=true http=200 spent=3.4
+main fresh django lite_objective r3 client=419.8 search=95.3 hit=true loose=true http=200 spent=3.5
+main fresh django deeplite_objective r3 client=2337.1 search=1998.4 hit=false loose=true http=200 spent=3.5
+main fresh django lite_none r3 client=707.2 search=94.1 hit=false loose=false http=200 spent=3.5
+main fresh django deeplite_none r3 client=2965.7 search=2632.3 hit=true loose=true http=200 spent=3.5
+main fresh idna lite_none r3 client=432.2 search=106.4 hit=false loose=false http=200 spent=3.5
+main fresh idna lite_objective r3 client=463 search=140.1 hit=true loose=true http=200 spent=3.5
+main fresh idna deeplite_objective r3 client=1742.2 search=1413.1 hit=true loose=true http=200 spent=3.5
+main fresh idna deeplite_none r3 client=2004.1 search=1674.2 hit=false loose=false http=200 spent=3.5
+main fresh rollup lite_none r3 client=446.6 search=127.7 hit=true loose=true http=200 spent=3.5
+main fresh rollup lite_objective r3 client=451.5 search=139.6 hit=true loose=true http=200 spent=3.5
+main fresh rollup deeplite_objective r3 client=1397 search=1084.8 hit=true loose=true http=200 spent=3.5
+main fresh rollup deeplite_none r3 client=1778.5 search=1459.3 hit=true loose=true http=200 spent=3.5
+main fresh sqlalchemy deeplite_none r3 client=2757.7 search=2425.1 hit=true loose=true http=200 spent=3.6
+main fresh sqlalchemy deeplite_objective r3 client=1920.8 search=1585.9 hit=true loose=true http=200 spent=3.6
+main fresh sqlalchemy lite_none r3 client=441 search=98 hit=true loose=true http=200 spent=3.6
+main fresh sqlalchemy lite_objective r3 client=738.8 search=115.8 hit=true loose=true http=200 spent=3.6
+main fresh postcss lite_none r3 client=458.9 search=123.5 hit=true loose=true http=200 spent=3.6
+main fresh postcss deeplite_objective r3 client=2087.2 search=1758.8 hit=true loose=true http=200 spent=3.6
+main fresh postcss deeplite_none r3 client=2268.3 search=1594.1 hit=true loose=true http=200 spent=3.6
+main fresh postcss lite_objective r3 client=447.6 search=113.2 hit=true loose=true http=200 spent=3.6
+main control ansible lite_none r3 client=570.4 search=96.5 hit=false loose=false http=200 spent=3.6
+main control ansible lite_objective r3 client=811.8 search=121.9 hit=false loose=true http=200 spent=3.6
+main fresh eslint deeplite_objective r3 client=2299.6 search=1870.7 hit=true loose=true http=200 spent=3.6
+main fresh eslint lite_objective r3 client=465 search=133 hit=true loose=true http=200 spent=3.6
+main fresh eslint lite_none r3 client=451.2 search=94.4 hit=true loose=true http=200 spent=3.6
+main fresh eslint deeplite_none r3 client=2260.8 search=1908 hit=true loose=true http=200 spent=3.6
+main fresh itertools lite_objective r3 client=484.8 search=148.6 hit=true loose=true http=200 spent=3.7
+main fresh itertools lite_none r3 client=421.4 search=93.8 hit=true loose=true http=200 spent=3.7
+main fresh itertools deeplite_none r3 client=2523.7 search=2189.3 hit=true loose=true http=200 spent=3.7
+main fresh itertools deeplite_objective r3 client=1592.7 search=1256.6 hit=true loose=true http=200 spent=3.7
+main fresh hyper lite_objective r3 client=537.4 search=121.7 hit=true loose=true http=200 spent=3.7
+main fresh hyper deeplite_objective r3 client=1623.1 search=1287.7 hit=true loose=true http=200 spent=3.7
+main fresh hyper lite_none r3 client=450.4 search=112.6 hit=true loose=true http=200 spent=3.7
+main fresh hyper deeplite_none r3 client=2526.7 search=2189.8 hit=true loose=true http=200 spent=3.7
+main fresh env-logger deeplite_objective r3 client=2166.3 search=1792.1 hit=true loose=true http=200 spent=3.7
+main fresh env-logger lite_none r3 client=427.1 search=97.2 hit=false loose=false http=200 spent=3.7
+main fresh env-logger lite_objective r3 client=418.2 search=100.7 hit=true loose=true http=200 spent=3.7
+main fresh env-logger deeplite_none r3 client=1653.6 search=1325.3 hit=false loose=false http=200 spent=3.7
+main control prometheus lite_none r3 client=624.3 search=135.3 hit=true loose=true http=200 spent=3.7
+main control prometheus lite_objective r3 client=482.5 search=168.6 hit=true loose=true http=200 spent=3.8
+main control helm lite_none r3 client=407.7 search=78.4 hit=true loose=true http=200 spent=3.8
+main control helm lite_objective r3 client=415.1 search=99.7 hit=true loose=true http=200 spent=3.8
+main control docker lite_objective r3 client=433.8 search=118 hit=false loose=true http=200 spent=3.8
+main control docker lite_none r3 client=426.2 search=94.8 hit=false loose=true http=200 spent=3.8
+main fresh helmet lite_objective r3 client=411.6 search=104.8 hit=true loose=true http=200 spent=3.8
+main fresh helmet deeplite_none r3 client=1229.9 search=914.3 hit=true loose=true http=200 spent=3.8
+main fresh helmet deeplite_objective r3 client=2018.6 search=1708.4 hit=true loose=true http=200 spent=3.8
+main fresh helmet lite_none r3 client=591.3 search=108.7 hit=true loose=true http=200 spent=3.8
+main control webpack lite_objective r3 client=438.5 search=122.7 hit=false loose=true http=200 spent=3.8
+main control webpack lite_none r3 client=524.8 search=82.9 hit=false loose=true http=200 spent=3.8
+main fresh sklearn deeplite_objective r3 client=1305.4 search=984 hit=true loose=true http=200 spent=3.8
+main fresh sklearn lite_none r3 client=466.9 search=120 hit=false loose=false http=200 spent=3.8
+main fresh sklearn deeplite_none r3 client=2168.7 search=1834.9 hit=false loose=false http=200 spent=3.8
+main fresh sklearn lite_objective r3 client=414 search=98.5 hit=true loose=true http=200 spent=3.8
+main fresh rand lite_objective r3 client=460.6 search=117.6 hit=true loose=true http=200 spent=3.8
+main fresh rand lite_none r3 client=430.9 search=102.8 hit=true loose=true http=200 spent=3.8
+main fresh rand deeplite_objective r3 client=1808.8 search=1476.8 hit=true loose=true http=200 spent=3.9
+main fresh rand deeplite_none r3 client=1748.9 search=1410 hit=true loose=true http=200 spent=3.9
+main control jest lite_none r3 client=435.5 search=103.6 hit=false loose=false http=200 spent=3.9
+main control jest lite_objective r3 client=639 search=126.1 hit=false loose=true http=200 spent=3.9
+main control terraform lite_objective r3 client=419.5 search=101.1 hit=false loose=true http=200 spent=3.9
+main control terraform lite_none r3 client=432.6 search=90.3 hit=false loose=false http=200 spent=3.9
+main control sqlite lite_none r3 client=460.4 search=127.5 hit=true loose=true http=200 spent=3.9
+main control sqlite lite_objective r3 client=446.6 search=134.2 hit=true loose=true http=200 spent=3.9
+main fresh highlightjs lite_objective r3 client=474 search=139.8 hit=true loose=true http=200 spent=3.9
+main fresh highlightjs lite_none r3 client=446.7 search=116.9 hit=true loose=true http=200 spent=3.9
+main fresh highlightjs deeplite_none r3 client=1369.3 search=1037 hit=true loose=true http=200 spent=3.9
+main fresh highlightjs deeplite_objective r3 client=2403.6 search=2084.8 hit=true loose=true http=200 spent=3.9
+main fresh yargs deeplite_objective r4 client=2829.6 search=2491.1 hit=true loose=true http=200 spent=3.9
+main fresh yargs lite_none r4 client=436.1 search=97.6 hit=true loose=true http=200 spent=3.9
+main fresh yargs lite_objective r4 client=448.3 search=110.8 hit=true loose=true http=200 spent=3.9
+main fresh yargs deeplite_none r4 client=1587.9 search=1251.4 hit=true loose=true http=200 spent=4
+main fresh tracing lite_objective r4 client=418.6 search=106.5 hit=true loose=true http=200 spent=4
+main fresh tracing deeplite_objective r4 client=1313.2 search=998.3 hit=true loose=true http=200 spent=4
+main fresh tracing deeplite_none r4 client=1694.2 search=1373 hit=false loose=false http=200 spent=4
+main fresh tracing lite_none r4 client=419.4 search=109.1 hit=false loose=false http=200 spent=4
+main control rabbitmq lite_none r4 client=432.5 search=94.7 hit=true loose=true http=200 spent=4
+main control rabbitmq lite_objective r4 client=412.8 search=101.2 hit=true loose=true http=200 spent=4
+main fresh urllib3 deeplite_none r4 client=1451.1 search=1118 hit=true loose=true http=200 spent=4
+main fresh urllib3 lite_objective r4 client=451.5 search=123.3 hit=true loose=true http=200 spent=4
+main fresh urllib3 lite_none r4 client=417.4 search=87.8 hit=false loose=true http=200 spent=4
+main fresh urllib3 deeplite_objective r4 client=1380.3 search=1028.5 hit=true loose=true http=200 spent=4
+main fresh socket2 deeplite_none r4 client=2013.9 search=1661.7 hit=true loose=true http=200 spent=4
+main fresh socket2 deeplite_objective r4 client=5001 search=4664.3 hit=true loose=true http=200 spent=4.1
+main fresh socket2 lite_objective r4 client=441.5 search=96.7 hit=true loose=true http=200 spent=4.1
+main fresh socket2 lite_none r4 client=413.2 search=86 hit=true loose=true http=200 spent=4.1
+main control nginx lite_objective r4 client=458.4 search=125.3 hit=true loose=true http=200 spent=4.1
+main control nginx lite_none r4 client=430.5 search=99.6 hit=true loose=true http=200 spent=4.1
+main fresh cryptography lite_none r4 client=425.9 search=83.3 hit=false loose=false http=200 spent=4.1
+main fresh cryptography lite_objective r4 client=459.4 search=140.9 hit=true loose=true http=200 spent=4.1
+main fresh cryptography deeplite_none r4 client=2007.9 search=1669.7 hit=false loose=false http=200 spent=4.1
+main fresh cryptography deeplite_objective r4 client=3261.6 search=2952.2 hit=false loose=false http=200 spent=4.1
+main control jest lite_none r4 client=433.1 search=104 hit=false loose=false http=200 spent=4.1
+main control jest lite_objective r4 client=422.1 search=111.7 hit=false loose=true http=200 spent=4.1
+main control go lite_objective r4 client=431.3 search=124.3 hit=true loose=true http=200 spent=4.1
+main control go lite_none r4 client=432.4 search=103.3 hit=true loose=true http=200 spent=4.1
+main fresh walkdir lite_objective r4 client=411.3 search=98.3 hit=true loose=true http=200 spent=4.1
+main fresh walkdir deeplite_none r4 client=1259.2 search=949.4 hit=false loose=true http=200 spent=4.1
+main fresh walkdir deeplite_objective r4 client=1227.9 search=904.4 hit=true loose=true http=200 spent=4.1
+main fresh walkdir lite_none r4 client=396 search=79.5 hit=false loose=true http=200 spent=4.2
+main fresh idna lite_objective r4 client=440.7 search=107.3 hit=true loose=true http=200 spent=4.2
+main fresh idna lite_none r4 client=442.7 search=114.2 hit=false loose=false http=200 spent=4.2
+main fresh idna deeplite_none r4 client=2728.2 search=2398.5 hit=false loose=false http=200 spent=4.2
+main fresh idna deeplite_objective r4 client=1338.5 search=1012.9 hit=true loose=true http=200 spent=4.2
+main fresh pip deeplite_none r4 client=2143.7 search=1808.1 hit=false loose=true http=200 spent=4.2
+main fresh pip deeplite_objective r4 client=1604.4 search=1270.9 hit=true loose=true http=200 spent=4.2
+main fresh pip lite_objective r4 client=469.4 search=128.5 hit=true loose=true http=200 spent=4.2
+main fresh pip lite_none r4 client=455.3 search=91.8 hit=false loose=false http=200 spent=4.2
+main fresh itertools deeplite_none r4 client=1692.5 search=1359.8 hit=true loose=true http=200 spent=4.2
+main fresh itertools lite_none r4 client=447 search=118 hit=true loose=true http=200 spent=4.2
+main fresh itertools lite_objective r4 client=441.2 search=116.9 hit=true loose=true http=200 spent=4.2
+main fresh itertools deeplite_objective r4 client=2821.9 search=2483.3 hit=true loose=true http=200 spent=4.2
+main fresh django lite_none r4 client=420.4 search=92.1 hit=false loose=false http=200 spent=4.3
+main fresh django deeplite_none r4 client=1672.2 search=1331.1 hit=false loose=false http=200 spent=4.3
+main fresh django lite_objective r4 client=427.4 search=120 hit=true loose=true http=200 spent=4.3
+main fresh django deeplite_objective r4 client=2444.9 search=2115.7 hit=false loose=true http=200 spent=4.3
+main fresh highlightjs deeplite_none r4 client=1651 search=1310.8 hit=true loose=true http=200 spent=4.3
+main fresh highlightjs lite_none r4 client=448.9 search=112.6 hit=true loose=true http=200 spent=4.3
+main fresh highlightjs lite_objective r4 client=499.4 search=166.9 hit=true loose=true http=200 spent=4.3
+main fresh highlightjs deeplite_objective r4 client=1835.6 search=1497.3 hit=true loose=true http=200 spent=4.3
+main fresh env-logger lite_none r4 client=441.8 search=99.6 hit=false loose=false http=200 spent=4.3
+main fresh env-logger deeplite_objective r4 client=1790.3 search=1461.7 hit=true loose=true http=200 spent=4.3
+main fresh env-logger deeplite_none r4 client=2048.7 search=1533.9 hit=false loose=false http=200 spent=4.3
+main fresh env-logger lite_objective r4 client=437.5 search=114.3 hit=true loose=true http=200 spent=4.3
+main fresh http-crate lite_objective r4 client=402.8 search=93.2 hit=true loose=true http=200 spent=4.3
+main fresh http-crate deeplite_objective r4 client=2027.1 search=1702.2 hit=true loose=true http=200 spent=4.4
+main fresh http-crate deeplite_none r4 client=1703.7 search=1367.1 hit=false loose=false http=200 spent=4.4
+main fresh http-crate lite_none r4 client=416.7 search=89.1 hit=false loose=false http=200 spent=4.4
+main control docker lite_none r4 client=442.4 search=106.6 hit=false loose=true http=200 spent=4.4
+main control docker lite_objective r4 client=450.5 search=119.5 hit=false loose=true http=200 spent=4.4
+main control ansible lite_none r4 client=426 search=99.5 hit=false loose=false http=200 spent=4.4
+main control ansible lite_objective r4 client=459.9 search=150.9 hit=false loose=true http=200 spent=4.4
+main control github-actions lite_none r4 client=406.9 search=94.2 hit=true loose=true http=200 spent=4.4
+main control github-actions lite_objective r4 client=419.1 search=98.8 hit=true loose=true http=200 spent=4.4
+main fresh sqlalchemy lite_objective r4 client=448 search=140.3 hit=true loose=true http=200 spent=4.4
+main fresh sqlalchemy deeplite_objective r4 client=2230.3 search=1901.6 hit=true loose=true http=200 spent=4.4
+main fresh sqlalchemy lite_none r4 client=422.8 search=91.9 hit=true loose=true http=200 spent=4.4
+main fresh sqlalchemy deeplite_none r4 client=2508.7 search=2180.2 hit=true loose=true http=200 spent=4.4
+main fresh rand lite_objective r4 client=454.7 search=115.8 hit=true loose=true http=200 spent=4.4
+main fresh rand lite_none r4 client=426.2 search=97 hit=true loose=true http=200 spent=4.4
+main fresh rand deeplite_objective r4 client=1542.4 search=1206.3 hit=true loose=true http=200 spent=4.5
+main fresh rand deeplite_none r4 client=2658 search=2279.6 hit=true loose=true http=200 spent=4.5
+main fresh diesel deeplite_none r4 client=4309 search=3892.2 hit=true loose=true http=200 spent=4.5
+main fresh diesel deeplite_objective r4 client=1695 search=1363.6 hit=true loose=true http=200 spent=4.5
+main fresh diesel lite_objective r4 client=500.7 search=141 hit=true loose=true http=200 spent=4.5
+main fresh diesel lite_none r4 client=470 search=110.5 hit=true loose=true http=200 spent=4.5
+main control postgres lite_none r4 client=456.5 search=95.8 hit=true loose=true http=200 spent=4.5
+main control postgres lite_objective r4 client=437.3 search=106.8 hit=true loose=true http=200 spent=4.5
+main fresh hyper lite_objective r4 client=472.6 search=135.7 hit=true loose=true http=200 spent=4.5
+main fresh hyper lite_none r4 client=429.5 search=91.2 hit=true loose=true http=200 spent=4.5
+main fresh hyper deeplite_objective r4 client=2157.3 search=1808.7 hit=true loose=true http=200 spent=4.5
+main fresh hyper deeplite_none r4 client=1912.3 search=1597.3 hit=true loose=true http=200 spent=4.5
+main control nextjs lite_none r4 client=448.2 search=109.4 hit=false loose=true http=200 spent=4.5
+main control nextjs lite_objective r4 client=461.7 search=119.8 hit=false loose=true http=200 spent=4.5
+main control npm lite_objective r4 client=424.5 search=106.8 hit=true loose=true http=200 spent=4.5
+main control npm lite_none r4 client=443.7 search=101.8 hit=true loose=true http=200 spent=4.6
+main control kubernetes lite_none r4 client=422 search=78.6 hit=false loose=false http=200 spent=4.6
+main control kubernetes lite_objective r4 client=470.3 search=130.6 hit=false loose=false http=200 spent=4.6
+main fresh astro lite_none r4 client=437.1 search=94.5 hit=false loose=false http=200 spent=4.6
+main fresh astro deeplite_none r4 client=2743.3 search=2391 hit=false loose=false http=200 spent=4.6
+main fresh astro lite_objective r4 client=448.2 search=117.6 hit=true loose=true http=200 spent=4.6
+main fresh astro deeplite_objective r4 client=2504.6 search=2157.3 hit=true loose=true http=200 spent=4.6
+main fresh vite deeplite_objective r4 client=1506.7 search=1169.1 hit=true loose=true http=200 spent=4.6
+main fresh vite deeplite_none r4 client=1940.5 search=1604.6 hit=false loose=false http=200 spent=4.6
+main fresh vite lite_objective r4 client=437.5 search=116.1 hit=true loose=true http=200 spent=4.6
+main fresh vite lite_none r4 client=439.9 search=98.9 hit=false loose=false http=200 spent=4.6
+main fresh prettier lite_objective r4 client=444.9 search=131.1 hit=true loose=true http=200 spent=4.6
+main fresh prettier deeplite_objective r4 client=1580.1 search=1237 hit=true loose=true http=200 spent=4.6
+main fresh prettier lite_none r4 client=286.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh prettier deeplite_none r4 client=873.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh svelte deeplite_none r4 client=276.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh svelte lite_objective r4 client=271.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh svelte deeplite_objective r4 client=279.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh svelte lite_none r4 client=268.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh helmet lite_objective r4 client=281 search=null hit=false loose=false http=402 spent=4.6
+main fresh helmet deeplite_none r4 client=269.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh helmet lite_none r4 client=277.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh helmet deeplite_objective r4 client=279.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh eslint lite_objective r4 client=302.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh eslint deeplite_none r4 client=276 search=null hit=false loose=false http=402 spent=4.6
+main fresh eslint lite_none r4 client=293 search=null hit=false loose=false http=402 spent=4.6
+main fresh eslint deeplite_objective r4 client=274.1 search=null hit=false loose=false http=402 spent=4.6
+main control terraform lite_objective r4 client=274.8 search=null hit=false loose=false http=402 spent=4.6
+main control terraform lite_none r4 client=285.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh indexmap lite_objective r4 client=276 search=null hit=false loose=false http=402 spent=4.6
+main fresh indexmap deeplite_objective r4 client=269.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh indexmap lite_none r4 client=278.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh indexmap deeplite_none r4 client=269.6 search=null hit=false loose=false http=402 spent=4.6
+main control prometheus lite_objective r4 client=273.6 search=null hit=false loose=false http=402 spent=4.6
+main control prometheus lite_none r4 client=276.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh rollup lite_objective r4 client=277.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh rollup deeplite_none r4 client=266.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh rollup lite_none r4 client=281.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh rollup deeplite_objective r4 client=273.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh postcss deeplite_none r4 client=273.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh postcss lite_none r4 client=272.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh postcss deeplite_objective r4 client=276.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh postcss lite_objective r4 client=272.1 search=null hit=false loose=false http=402 spent=4.6
+main control playwright lite_none r4 client=278.6 search=null hit=false loose=false http=402 spent=4.6
+main control playwright lite_objective r4 client=265.4 search=null hit=false loose=false http=402 spent=4.6
+main control helm lite_none r4 client=273.3 search=null hit=false loose=false http=402 spent=4.6
+main control helm lite_objective r4 client=273.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh pyyaml lite_none r4 client=274.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh pyyaml deeplite_none r4 client=553.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh pyyaml lite_objective r4 client=279.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh pyyaml deeplite_objective r4 client=269.4 search=null hit=false loose=false http=402 spent=4.6
+main control vite lite_objective r4 client=274.1 search=null hit=false loose=false http=402 spent=4.6
+main control vite lite_none r4 client=290.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh ruff lite_objective r4 client=282.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh ruff deeplite_none r4 client=269.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh ruff deeplite_objective r4 client=281 search=null hit=false loose=false http=402 spent=4.6
+main fresh ruff lite_none r4 client=267.9 search=null hit=false loose=false http=402 spent=4.6
+main control bun lite_none r4 client=274.6 search=null hit=false loose=false http=402 spent=4.6
+main control bun lite_objective r4 client=284.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh sklearn deeplite_none r4 client=298.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh sklearn lite_none r4 client=311.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh sklearn deeplite_objective r4 client=281.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh sklearn lite_objective r4 client=268.1 search=null hit=false loose=false http=402 spent=4.6
+main control stripe lite_none r4 client=273.7 search=null hit=false loose=false http=402 spent=4.6
+main control stripe lite_objective r4 client=270.8 search=null hit=false loose=false http=402 spent=4.6
+main control sqlite lite_none r4 client=273.6 search=null hit=false loose=false http=402 spent=4.6
+main control sqlite lite_objective r4 client=271 search=null hit=false loose=false http=402 spent=4.6
+main fresh anthropic deeplite_objective r4 client=279.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh anthropic lite_objective r4 client=266.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh anthropic deeplite_none r4 client=273.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh anthropic lite_none r4 client=276.2 search=null hit=false loose=false http=402 spent=4.6
+main control webpack lite_none r4 client=275.6 search=null hit=false loose=false http=402 spent=4.6
+main control webpack lite_objective r4 client=303.6 search=null hit=false loose=false http=402 spent=4.6
+main control bun lite_none r5 client=281 search=null hit=false loose=false http=402 spent=4.6
+main control bun lite_objective r5 client=272 search=null hit=false loose=false http=402 spent=4.6
+main fresh pip lite_objective r5 client=276 search=null hit=false loose=false http=402 spent=4.6
+main fresh pip deeplite_none r5 client=277.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh pip lite_none r5 client=278.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh pip deeplite_objective r5 client=276.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh vite deeplite_none r5 client=282.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh vite lite_objective r5 client=308.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh vite deeplite_objective r5 client=614.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh vite lite_none r5 client=278.8 search=null hit=false loose=false http=402 spent=4.6
+main control nginx lite_objective r5 client=282.1 search=null hit=false loose=false http=402 spent=4.6
+main control nginx lite_none r5 client=267.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh itertools deeplite_objective r5 client=281 search=null hit=false loose=false http=402 spent=4.6
+main fresh itertools lite_none r5 client=272.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh itertools deeplite_none r5 client=277.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh itertools lite_objective r5 client=300.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh tracing deeplite_none r5 client=278.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh tracing lite_objective r5 client=267.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh tracing lite_none r5 client=289.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh tracing deeplite_objective r5 client=273.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh idna lite_none r5 client=272.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh idna deeplite_none r5 client=280 search=null hit=false loose=false http=402 spent=4.6
+main fresh idna lite_objective r5 client=272.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh idna deeplite_objective r5 client=267.2 search=null hit=false loose=false http=402 spent=4.6
+main control postgres lite_objective r5 client=287.5 search=null hit=false loose=false http=402 spent=4.6
+main control postgres lite_none r5 client=279 search=null hit=false loose=false http=402 spent=4.6
+main fresh sklearn lite_objective r5 client=302.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh sklearn deeplite_objective r5 client=265.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh sklearn lite_none r5 client=280.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh sklearn deeplite_none r5 client=292.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh urllib3 deeplite_none r5 client=274.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh urllib3 deeplite_objective r5 client=277.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh urllib3 lite_none r5 client=277.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh urllib3 lite_objective r5 client=272.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh pyyaml deeplite_none r5 client=289.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh pyyaml deeplite_objective r5 client=266.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh pyyaml lite_none r5 client=279.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh pyyaml lite_objective r5 client=267.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh rand lite_objective r5 client=272.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh rand lite_none r5 client=273.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh rand deeplite_none r5 client=272.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh rand deeplite_objective r5 client=271 search=null hit=false loose=false http=402 spent=4.6
+main control terraform lite_none r5 client=299.7 search=null hit=false loose=false http=402 spent=4.6
+main control terraform lite_objective r5 client=268 search=null hit=false loose=false http=402 spent=4.6
+main control npm lite_none r5 client=274 search=null hit=false loose=false http=402 spent=4.6
+main control npm lite_objective r5 client=275.4 search=null hit=false loose=false http=402 spent=4.6
+main control kubernetes lite_none r5 client=282.2 search=null hit=false loose=false http=402 spent=4.6
+main control kubernetes lite_objective r5 client=268.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh ruff deeplite_objective r5 client=282 search=null hit=false loose=false http=402 spent=4.6
+main fresh ruff lite_none r5 client=267.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh ruff deeplite_none r5 client=272.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh ruff lite_objective r5 client=276 search=null hit=false loose=false http=402 spent=4.6
+main fresh walkdir lite_none r5 client=274.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh walkdir deeplite_none r5 client=282.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh walkdir lite_objective r5 client=305 search=null hit=false loose=false http=402 spent=4.6
+main fresh walkdir deeplite_objective r5 client=270.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh socket2 lite_objective r5 client=272.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh socket2 lite_none r5 client=272 search=null hit=false loose=false http=402 spent=4.6
+main fresh socket2 deeplite_none r5 client=276.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh socket2 deeplite_objective r5 client=273.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh cryptography lite_objective r5 client=290.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh cryptography deeplite_none r5 client=273 search=null hit=false loose=false http=402 spent=4.6
+main fresh cryptography lite_none r5 client=330.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh cryptography deeplite_objective r5 client=277 search=null hit=false loose=false http=402 spent=4.6
+main fresh rollup deeplite_none r5 client=277.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh rollup lite_none r5 client=269.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh rollup lite_objective r5 client=286.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh rollup deeplite_objective r5 client=270.7 search=null hit=false loose=false http=402 spent=4.6
+main control docker lite_none r5 client=273.2 search=null hit=false loose=false http=402 spent=4.6
+main control docker lite_objective r5 client=275.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh astro lite_none r5 client=284.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh astro deeplite_none r5 client=270.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh astro deeplite_objective r5 client=281.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh astro lite_objective r5 client=270.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh diesel lite_none r5 client=277.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh diesel deeplite_objective r5 client=285.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh diesel lite_objective r5 client=283 search=null hit=false loose=false http=402 spent=4.6
+main fresh diesel deeplite_none r5 client=271.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh env-logger deeplite_objective r5 client=280.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh env-logger deeplite_none r5 client=266.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh env-logger lite_objective r5 client=272.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh env-logger lite_none r5 client=272.8 search=null hit=false loose=false http=402 spent=4.6
+main control webpack lite_none r5 client=275.7 search=null hit=false loose=false http=402 spent=4.6
+main control webpack lite_objective r5 client=269.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh hyper deeplite_objective r5 client=284.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh hyper deeplite_none r5 client=267.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh hyper lite_objective r5 client=275.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh hyper lite_none r5 client=272.9 search=null hit=false loose=false http=402 spent=4.6
+main control stripe lite_objective r5 client=271.7 search=null hit=false loose=false http=402 spent=4.6
+main control stripe lite_none r5 client=269.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh highlightjs deeplite_none r5 client=281.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh highlightjs lite_none r5 client=266.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh highlightjs lite_objective r5 client=275.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh highlightjs deeplite_objective r5 client=273.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh anthropic lite_none r5 client=273.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh anthropic lite_objective r5 client=271 search=null hit=false loose=false http=402 spent=4.6
+main fresh anthropic deeplite_objective r5 client=587.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh anthropic deeplite_none r5 client=267.1 search=null hit=false loose=false http=402 spent=4.6
+main control vite lite_objective r5 client=274.4 search=null hit=false loose=false http=402 spent=4.6
+main control vite lite_none r5 client=272.2 search=null hit=false loose=false http=402 spent=4.6
+main control go lite_none r5 client=423.3 search=null hit=false loose=false http=402 spent=4.6
+main control go lite_objective r5 client=271.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh indexmap lite_none r5 client=276.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh indexmap deeplite_none r5 client=267.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh indexmap lite_objective r5 client=273.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh indexmap deeplite_objective r5 client=274.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh yargs deeplite_objective r5 client=271.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh yargs lite_none r5 client=266.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh yargs deeplite_none r5 client=279 search=null hit=false loose=false http=402 spent=4.6
+main fresh yargs lite_objective r5 client=266.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh sqlalchemy lite_none r5 client=276.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh sqlalchemy lite_objective r5 client=289.7 search=null hit=false loose=false http=402 spent=4.6
+main fresh sqlalchemy deeplite_none r5 client=273.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh sqlalchemy deeplite_objective r5 client=269.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh svelte lite_none r5 client=287.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh svelte deeplite_objective r5 client=281.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh svelte lite_objective r5 client=562.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh svelte deeplite_none r5 client=286.6 search=null hit=false loose=false http=402 spent=4.6
+main control nextjs lite_none r5 client=275.4 search=null hit=false loose=false http=402 spent=4.6
+main control nextjs lite_objective r5 client=269 search=null hit=false loose=false http=402 spent=4.6
+main control jest lite_objective r5 client=277.3 search=null hit=false loose=false http=402 spent=4.6
+main control jest lite_none r5 client=267 search=null hit=false loose=false http=402 spent=4.6
+main control github-actions lite_none r5 client=277 search=null hit=false loose=false http=402 spent=4.6
+main control github-actions lite_objective r5 client=273.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh helmet deeplite_none r5 client=274.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh helmet deeplite_objective r5 client=269.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh helmet lite_objective r5 client=289.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh helmet lite_none r5 client=273.1 search=null hit=false loose=false http=402 spent=4.6
+main control playwright lite_objective r5 client=272.2 search=null hit=false loose=false http=402 spent=4.6
+main control playwright lite_none r5 client=275.4 search=null hit=false loose=false http=402 spent=4.6
+main control sqlite lite_objective r5 client=272.9 search=null hit=false loose=false http=402 spent=4.6
+main control sqlite lite_none r5 client=265.9 search=null hit=false loose=false http=402 spent=4.6
+main control ansible lite_none r5 client=278.3 search=null hit=false loose=false http=402 spent=4.6
+main control ansible lite_objective r5 client=265.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh eslint lite_objective r5 client=275.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh eslint lite_none r5 client=278.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh eslint deeplite_objective r5 client=278.5 search=null hit=false loose=false http=402 spent=4.6
+main fresh eslint deeplite_none r5 client=267.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh django deeplite_objective r5 client=279.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh django lite_none r5 client=268.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh django lite_objective r5 client=272.8 search=null hit=false loose=false http=402 spent=4.6
+main fresh django deeplite_none r5 client=274.9 search=null hit=false loose=false http=402 spent=4.6
+main fresh prettier deeplite_none r5 client=272.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh prettier lite_objective r5 client=266.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh prettier lite_none r5 client=277.6 search=null hit=false loose=false http=402 spent=4.6
+main fresh prettier deeplite_objective r5 client=266.6 search=null hit=false loose=false http=402 spent=4.6
+main control helm lite_none r5 client=278.1 search=null hit=false loose=false http=402 spent=4.6
+main control helm lite_objective r5 client=273.4 search=null hit=false loose=false http=402 spent=4.6
+main control rabbitmq lite_none r5 client=272 search=null hit=false loose=false http=402 spent=4.6
+main control rabbitmq lite_objective r5 client=274 search=null hit=false loose=false http=402 spent=4.6
+main fresh http-crate deeplite_objective r5 client=296.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh http-crate lite_objective r5 client=269.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh http-crate deeplite_none r5 client=274.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh http-crate lite_none r5 client=274.2 search=null hit=false loose=false http=402 spent=4.6
+main fresh postcss deeplite_objective r5 client=273.4 search=null hit=false loose=false http=402 spent=4.6
+main fresh postcss lite_none r5 client=278.3 search=null hit=false loose=false http=402 spent=4.6
+main fresh postcss deeplite_none r5 client=278.1 search=null hit=false loose=false http=402 spent=4.6
+main fresh postcss lite_objective r5 client=266.8 search=null hit=false loose=false http=402 spent=4.6
+main control prometheus lite_none r5 client=272.9 search=null hit=false loose=false http=402 spent=4.6
+main control prometheus lite_objective r5 client=273.2 search=null hit=false loose=false http=402 spent=4.6
+done spent=$4.64 errors=220 stopped=false

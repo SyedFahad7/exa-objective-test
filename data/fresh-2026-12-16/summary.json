@@ -1,0 +1,3764 @@
+{
+  "startedAt": "2026-12-16T10:15:08.168Z",
+  "endedAt": "2026-12-16T10:28:30.532Z",
+  "timezone": "Asia/Kolkata",
+  "place": {
+    "city": "Hyderabad",
+    "region": "Telangana",
+    "country": "IN",
+    "timezone": "Asia/Kolkata",
+    "org": "AS24560 Bharti Airtel Ltd., Telemedia Services"
+  },
+  "seed": 20261216,
+  "numResults": 5,
+  "stoppedForSpend": false,
+  "spendCap": 15,
+  "spentDollars": 4.64,
+  "httpErrors": 220,
+  "fresh": {
+    "lite_none": {
+      "firstN": 109,
+      "strictHits": 50,
+      "strictWilson": {
+        "low": 0.3681716204188823,
+        "high": 0.5520704599826033
+      },
+      "looseHits": 58,
+      "looseWilson": {
+        "low": 0.4389472230200744,
+        "high": 0.6230867144454368
+      },
+      "officialHits": 93,
+      "searches": 59,
+      "unresolved": 12,
+      "searchTime": {
+        "n": 109,
+        "p50": 100,
+        "p95": 131
+      },
+      "clientMs": {
+        "n": 109,
+        "p50": 419.7,
+        "p95": 476
+      },
+      "costPerSearch": 0.004,
+      "locations": {
+        "summary": 0,
+        "highlight": 50,
+        "title": 10,
+        "url": 0,
+        "text": 0
+      },
+      "resolvedSearchType": {
+        "(empty)": 109
+      }
+    },
+    "lite_objective": {
+      "firstN": 110,
+      "strictHits": 104,
+      "strictWilson": {
+        "low": 0.8860821392400117,
+        "high": 0.9747641729488964
+      },
+      "looseHits": 104,
+      "looseWilson": {
+        "low": 0.8860821392400117,
+        "high": 0.9747641729488964
+      },
+      "officialHits": 103,
+      "searches": 33,
+      "unresolved": 1,
+      "searchTime": {
+        "n": 110,
+        "p50": 117.6,
+        "p95": 154.3
+      },
+      "clientMs": {
+        "n": 110,
+        "p50": 428.6,
+        "p95": 521.1
+      },
+      "costPerSearch": 0.004,
+      "locations": {
+        "summary": 0,
+        "highlight": 104,
+        "title": 18,
+        "url": 0,
+        "text": 0
+      },
+      "resolvedSearchType": {
+        "(empty)": 110
+      }
+    },
+    "deeplite_none": {
+      "firstN": 109,
+      "strictHits": 59,
+      "strictWilson": {
+        "low": 0.4479295400173967,
+        "high": 0.6318283795811176
+      },
+      "looseHits": 67,
+      "looseWilson": {
+        "low": 0.5208956522263049,
+        "high": 0.7006541244362352
+      },
+      "officialHits": 91,
+      "searches": 52,
+      "unresolved": 8,
+      "searchTime": {
+        "n": 109,
+        "p50": 1669.7,
+        "p95": 3225.6
+      },
+      "clientMs": {
+        "n": 109,
+        "p50": 2015.3,
+        "p95": 3732.3
+      },
+      "costPerSearch": 0.012,
+      "locations": {
+        "summary": 0,
+        "highlight": 59,
+        "title": 14,
+        "url": 0,
+        "text": 0
+      },
+      "resolvedSearchType": {
+        "(empty)": 109
+      }
+    },
+    "deeplite_objective": {
+      "firstN": 110,
+      "strictHits": 101,
+      "strictWilson": {
+        "low": 0.8517820822110996,
+        "high": 0.9563593537213447
+      },
+      "looseHits": 105,
+      "looseWilson": {
+        "low": 0.8979840649336309,
+        "high": 0.9804305393407652
+      },
+      "officialHits": 102,
+      "searches": 35,
+      "unresolved": 2,
+      "searchTime": {
+        "n": 110,
+        "p50": 1504.8,
+        "p95": 2790.9
+      },
+      "clientMs": {
+        "n": 110,
+        "p50": 1827.5,
+        "p95": 3113
+      },
+      "costPerSearch": 0.012,
+      "locations": {
+        "summary": 0,
+        "highlight": 101,
+        "title": 20,
+        "url": 0,
+        "text": 0
+      },
+      "resolvedSearchType": {
+        "(empty)": 110
+      }
+    }
+  },
+  "control": {
+    "lite_none": {
+      "firstN": 71,
+      "strictHits": 42,
+      "strictWilson": {
+        "low": 0.47538781849423417,
+        "high": 0.6983126973007014
+      },
+      "looseHits": 53,
+      "looseWilson": {
+        "low": 0.63446074646439,
+        "high": 0.8331944883681289
+      },
+      "officialHits": 54,
+      "searches": 33,
+      "unresolved": 5,
+      "searchTime": {
+        "n": 71,
+        "p50": 98.7,
+        "p95": 128.6
+      },
+      "clientMs": {
+        "n": 71,
+        "p50": 422,
+        "p95": 510.4
+      },
+      "costPerSearch": 0.004,
+      "locations": {
+        "summary": 0,
+        "highlight": 42,
+        "title": 0,
+        "url": 0,
+        "text": 0
+      },
+      "resolvedSearchType": {
+        "(empty)": 71
+      }
+    },
+    "lite_objective": {
+      "firstN": 71,
+      "strictHits": 42,
+      "strictWilson": {
+        "low": 0.47538781849423417,
+        "high": 0.6983126973007014
+      },
+      "looseHits": 67,
+      "looseWilson": {
+        "low": 0.8639039420002305,
+        "high": 0.9778754806983033
+      },
+      "officialHits": 56,
+      "searches": 35,
+      "unresolved": 7,
+      "searchTime": {
+        "n": 71,
+        "p50": 119.5,
+        "p95": 145.1
+      },
+      "clientMs": {
+        "n": 71,
+        "p50": 422.1,
+        "p95": 539.3
+      },
+      "costPerSearch": 0.004,
+      "locations": {
+        "summary": 0,
+        "highlight": 42,
+        "title": 0,
+        "url": 0,
+        "text": 0
+      },
+      "resolvedSearchType": {
+        "(empty)": 71
+      }
+    }
+  },
+  "versus": {
+    "fresh_lite_objective_vs_lite_none": {
+      "better": 14,
+      "worse": 0,
+      "tied": 15,
+      "skipped": 1,
+      "sign": {
+        "n": 14,
+        "better": 14,
+        "worse": 0,
+        "p": 0.0001220703125
+      },
+      "tasks": [
+        {
+          "id": "vite",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "prettier",
+          "armHits": 4,
+          "baselineHits": 3,
+          "relation": "skipped"
+        },
+        {
+          "id": "eslint",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "astro",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "svelte",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helmet",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "yargs",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "postcss",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "rollup",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "highlightjs",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "django",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "sqlalchemy",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "pyyaml",
+          "armHits": 3,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "ruff",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "cryptography",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "anthropic",
+          "armHits": 3,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "urllib3",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "sklearn",
+          "armHits": 3,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "pip",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "idna",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "env-logger",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "tracing",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "indexmap",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "hyper",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "rand",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "diesel",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "http-crate",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "itertools",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "walkdir",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "socket2",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        }
+      ]
+    },
+    "fresh_deeplite_objective_vs_deeplite_none": {
+      "better": 14,
+      "worse": 1,
+      "tied": 14,
+      "skipped": 1,
+      "sign": {
+        "n": 15,
+        "better": 14,
+        "worse": 1,
+        "p": 0.0009765625
+      },
+      "tasks": [
+        {
+          "id": "vite",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "prettier",
+          "armHits": 4,
+          "baselineHits": 3,
+          "relation": "skipped"
+        },
+        {
+          "id": "eslint",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "astro",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "svelte",
+          "armHits": 3,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "helmet",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "yargs",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "postcss",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "rollup",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "highlightjs",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "django",
+          "armHits": 0,
+          "baselineHits": 2,
+          "relation": "worse"
+        },
+        {
+          "id": "sqlalchemy",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "pyyaml",
+          "armHits": 2,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "ruff",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "cryptography",
+          "armHits": 1,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "anthropic",
+          "armHits": 3,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "urllib3",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "sklearn",
+          "armHits": 3,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "pip",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "idna",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "env-logger",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "tracing",
+          "armHits": 4,
+          "baselineHits": 3,
+          "relation": "better"
+        },
+        {
+          "id": "indexmap",
+          "armHits": 2,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "hyper",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "rand",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "diesel",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "http-crate",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "itertools",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "walkdir",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "socket2",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        }
+      ]
+    },
+    "fresh_deeplite_none_vs_lite_none": {
+      "better": 3,
+      "worse": 0,
+      "tied": 27,
+      "skipped": 0,
+      "sign": {
+        "n": 3,
+        "better": 3,
+        "worse": 0,
+        "p": 0.25
+      },
+      "tasks": [
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "prettier",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "eslint",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "astro",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "svelte",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helmet",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "yargs",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "postcss",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "rollup",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "highlightjs",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "django",
+          "armHits": 2,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "sqlalchemy",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "pyyaml",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "ruff",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "cryptography",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "anthropic",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "urllib3",
+          "armHits": 4,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "sklearn",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "pip",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "idna",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "env-logger",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "tracing",
+          "armHits": 3,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "indexmap",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "hyper",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "rand",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "diesel",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "http-crate",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "itertools",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "walkdir",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "socket2",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        }
+      ]
+    },
+    "fresh_deeplite_objective_vs_lite_objective": {
+      "better": 2,
+      "worse": 3,
+      "tied": 25,
+      "skipped": 0,
+      "sign": {
+        "n": 5,
+        "better": 2,
+        "worse": 3,
+        "p": 1
+      },
+      "tasks": [
+        {
+          "id": "vite",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "prettier",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "eslint",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "astro",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "svelte",
+          "armHits": 3,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "helmet",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "yargs",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "postcss",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "rollup",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "highlightjs",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "django",
+          "armHits": 0,
+          "baselineHits": 4,
+          "relation": "worse"
+        },
+        {
+          "id": "sqlalchemy",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "pyyaml",
+          "armHits": 2,
+          "baselineHits": 3,
+          "relation": "worse"
+        },
+        {
+          "id": "ruff",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "cryptography",
+          "armHits": 1,
+          "baselineHits": 4,
+          "relation": "worse"
+        },
+        {
+          "id": "anthropic",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "urllib3",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "sklearn",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "pip",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "idna",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "env-logger",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "tracing",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "indexmap",
+          "armHits": 2,
+          "baselineHits": 0,
+          "relation": "better"
+        },
+        {
+          "id": "hyper",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "rand",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "diesel",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "http-crate",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "itertools",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "walkdir",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "socket2",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        }
+      ]
+    },
+    "control_lite_objective_vs_lite_none": {
+      "better": 0,
+      "worse": 0,
+      "tied": 20,
+      "skipped": 0,
+      "sign": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "p": 1
+      },
+      "tasks": [
+        {
+          "id": "postgres",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "github-actions",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "kubernetes",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "terraform",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "go",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "nextjs",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "docker",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "vite",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "bun",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "stripe",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "nginx",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "rabbitmq",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        },
+        {
+          "id": "prometheus",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "ansible",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "helm",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "playwright",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "jest",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "webpack",
+          "armHits": 0,
+          "baselineHits": 0,
+          "relation": "tied"
+        },
+        {
+          "id": "sqlite",
+          "armHits": 3,
+          "baselineHits": 3,
+          "relation": "tied"
+        },
+        {
+          "id": "npm",
+          "armHits": 4,
+          "baselineHits": 4,
+          "relation": "tied"
+        }
+      ]
+    }
+  },
+  "h2": {
+    "freshGain": 0.4666666666666667,
+    "controlGain": 0,
+    "difference": 0.4666666666666667,
+    "low": 0.3,
+    "high": 0.6333333333333333,
+    "resamples": 10000,
+    "seed": 20261216
+  },
+  "cache": {
+    "fresh_lite": {
+      "identical": 0,
+      "pairs": 109
+    },
+    "fresh_deeplite": {
+      "identical": 0,
+      "pairs": 109
+    },
+    "control_lite": {
+      "identical": 0,
+      "pairs": 71
+    }
+  },
+  "byAge": {
+    "lite_none": {
+      "0-7": {
+        "strict": 34,
+        "n": 81
+      },
+      "8-14": {
+        "strict": 16,
+        "n": 28
+      }
+    },
+    "lite_objective": {
+      "0-7": {
+        "strict": 76,
+        "n": 82
+      },
+      "8-14": {
+        "strict": 28,
+        "n": 28
+      }
+    },
+    "deeplite_none": {
+      "0-7": {
+        "strict": 41,
+        "n": 81
+      },
+      "8-14": {
+        "strict": 18,
+        "n": 28
+      }
+    },
+    "deeplite_objective": {
+      "0-7": {
+        "strict": 80,
+        "n": 82
+      },
+      "8-14": {
+        "strict": 21,
+        "n": 28
+      }
+    }
+  },
+  "byKind": {
+    "lite_none": {
+      "feature": {
+        "strict": 36,
+        "n": 57
+      },
+      "default": {
+        "strict": 7,
+        "n": 29
+      },
+      "breaking": {
+        "strict": 7,
+        "n": 23
+      }
+    },
+    "lite_objective": {
+      "feature": {
+        "strict": 52,
+        "n": 58
+      },
+      "default": {
+        "strict": 29,
+        "n": 29
+      },
+      "breaking": {
+        "strict": 23,
+        "n": 23
+      }
+    },
+    "deeplite_none": {
+      "feature": {
+        "strict": 36,
+        "n": 57
+      },
+      "default": {
+        "strict": 7,
+        "n": 29
+      },
+      "breaking": {
+        "strict": 16,
+        "n": 23
+      }
+    },
+    "deeplite_objective": {
+      "feature": {
+        "strict": 57,
+        "n": 58
+      },
+      "default": {
+        "strict": 25,
+        "n": 29
+      },
+      "breaking": {
+        "strict": 19,
+        "n": 23
+      }
+    }
+  },
+  "notices": [],
+  "chains": [
+    {
+      "set": "control",
+      "id": "github-actions",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "github-actions",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "prettier",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "prettier",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "prettier",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "prettier",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "rand",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "rand",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "rand",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "rand",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "hyper",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "hyper",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "hyper",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "hyper",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "webpack",
+      "arm": "lite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "webpack",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "diesel",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "diesel",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "diesel",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "diesel",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "env-logger",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "env-logger",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "env-logger",
+      "arm": "deeplite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "env-logger",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "ruff",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "ruff",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "ruff",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "ruff",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "sqlite",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "sqlite",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "idna",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "idna",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "idna",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "idna",
+      "arm": "deeplite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "pip",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "pip",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "pip",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "pip",
+      "arm": "deeplite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "docker",
+      "arm": "lite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "docker",
+      "arm": "lite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "itertools",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "itertools",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "itertools",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "itertools",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "sqlalchemy",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "sqlalchemy",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "sqlalchemy",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "sqlalchemy",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "helm",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "helm",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "ansible",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "ansible",
+      "arm": "lite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "indexmap",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "indexmap",
+      "arm": "deeplite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "indexmap",
+      "arm": "deeplite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "indexmap",
+      "arm": "lite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "bun",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "bun",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "pyyaml",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "pyyaml",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "pyyaml",
+      "arm": "deeplite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "pyyaml",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "http-crate",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "http-crate",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "http-crate",
+      "arm": "deeplite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "http-crate",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "rollup",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "rollup",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "rollup",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "rollup",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "walkdir",
+      "arm": "lite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "walkdir",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "walkdir",
+      "arm": "deeplite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "walkdir",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "socket2",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "socket2",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "socket2",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "socket2",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "yargs",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "yargs",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "yargs",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "yargs",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "nextjs",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "nextjs",
+      "arm": "lite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "highlightjs",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "highlightjs",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "highlightjs",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "highlightjs",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "playwright",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "playwright",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "stripe",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "stripe",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "kubernetes",
+      "arm": "lite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "kubernetes",
+      "arm": "lite_objective",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "eslint",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "eslint",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "eslint",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "eslint",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "vite",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "vite",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "vite",
+      "arm": "deeplite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "vite",
+      "arm": "lite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "vite",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "vite",
+      "arm": "lite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "postgres",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "postgres",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "prometheus",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "prometheus",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "jest",
+      "arm": "lite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "jest",
+      "arm": "lite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "astro",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "astro",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "astro",
+      "arm": "deeplite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "astro",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "helmet",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "helmet",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "helmet",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "helmet",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "nginx",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "nginx",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "tracing",
+      "arm": "lite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "tracing",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "tracing",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "tracing",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "rabbitmq",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "rabbitmq",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "django",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "django",
+      "arm": "deeplite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "django",
+      "arm": "deeplite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "django",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "terraform",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "terraform",
+      "arm": "lite_objective",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "postcss",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "postcss",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "postcss",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "postcss",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "npm",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "npm",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "sklearn",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "sklearn",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "sklearn",
+      "arm": "deeplite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "sklearn",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "cryptography",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "cryptography",
+      "arm": "deeplite_objective",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "cryptography",
+      "arm": "deeplite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "cryptography",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "anthropic",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "anthropic",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "anthropic",
+      "arm": "deeplite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "anthropic",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "svelte",
+      "arm": "lite_objective",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "svelte",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "svelte",
+      "arm": "deeplite_none",
+      "searches": 2,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "svelte",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "control",
+      "id": "go",
+      "arm": "lite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "control",
+      "id": "go",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "urllib3",
+      "arm": "lite_objective",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "urllib3",
+      "arm": "deeplite_none",
+      "searches": 1,
+      "resolved": true
+    },
+    {
+      "set": "fresh",
+      "id": "urllib3",
+      "arm": "lite_none",
+      "searches": 3,
+      "resolved": false
+    },
+    {
+      "set": "fresh",
+      "id": "urllib3",
+      "arm": "deeplite_objective",
+      "searches": 1,
+      "resolved": true
+    }
+  ],
+  "perTask": [
+    {
+      "set": "fresh",
+      "id": "vite",
+      "kind": "feature",
+      "daysOld": 0,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "prettier",
+      "kind": "feature",
+      "daysOld": 2,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "eslint",
+      "kind": "feature",
+      "daysOld": 4,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "astro",
+      "kind": "default",
+      "daysOld": 0,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "svelte",
+      "kind": "feature",
+      "daysOld": 1,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 2,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "helmet",
+      "kind": "breaking",
+      "daysOld": 7,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "yargs",
+      "kind": "feature",
+      "daysOld": 8,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "postcss",
+      "kind": "default",
+      "daysOld": 4,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 0,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "rollup",
+      "kind": "feature",
+      "daysOld": 0,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "highlightjs",
+      "kind": "feature",
+      "daysOld": 1,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "django",
+      "kind": "breaking",
+      "daysOld": 13,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 2,
+          "loose": 2,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 0,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "sqlalchemy",
+      "kind": "feature",
+      "daysOld": 11,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "pyyaml",
+      "kind": "default",
+      "daysOld": 1,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 2,
+          "loose": 2,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "ruff",
+      "kind": "feature",
+      "daysOld": 5,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "cryptography",
+      "kind": "default",
+      "daysOld": 12,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 1,
+          "loose": 1,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "anthropic",
+      "kind": "feature",
+      "daysOld": 1,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 0,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 0,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "urllib3",
+      "kind": "breaking",
+      "daysOld": 1,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "sklearn",
+      "kind": "default",
+      "daysOld": 6,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "pip",
+      "kind": "feature",
+      "daysOld": 6,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "idna",
+      "kind": "default",
+      "daysOld": 5,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "env-logger",
+      "kind": "feature",
+      "daysOld": 7,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "tracing",
+      "kind": "breaking",
+      "daysOld": 1,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 0,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "indexmap",
+      "kind": "feature",
+      "daysOld": 4,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "deeplite_objective": {
+          "strict": 2,
+          "loose": 2,
+          "official": 2,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "hyper",
+      "kind": "default",
+      "daysOld": 8,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "rand",
+      "kind": "breaking",
+      "daysOld": 6,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "diesel",
+      "kind": "feature",
+      "daysOld": 11,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "http-crate",
+      "kind": "breaking",
+      "daysOld": 14,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "itertools",
+      "kind": "feature",
+      "daysOld": 2,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "walkdir",
+      "kind": "default",
+      "daysOld": 3,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 4,
+          "official": 0,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 0,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 0,
+          "loose": 4,
+          "official": 0,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 0,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "fresh",
+      "id": "socket2",
+      "kind": "feature",
+      "daysOld": 4,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "deeplite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "postgres",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "github-actions",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "kubernetes",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "terraform",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "go",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 0,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "nextjs",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 4,
+          "official": 0,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 4,
+          "official": 0,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "docker",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 4,
+          "official": 0,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "vite",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "bun",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 0,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 0,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "stripe",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "nginx",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "rabbitmq",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "prometheus",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "ansible",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "helm",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "playwright",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "jest",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 0,
+          "official": 0,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "webpack",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 0,
+          "loose": 3,
+          "official": 0,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 0,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "sqlite",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        },
+        "lite_objective": {
+          "strict": 3,
+          "loose": 3,
+          "official": 3,
+          "n": 3
+        }
+      }
+    },
+    {
+      "set": "control",
+      "id": "npm",
+      "kind": null,
+      "daysOld": null,
+      "arms": {
+        "lite_none": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        },
+        "lite_objective": {
+          "strict": 4,
+          "loose": 4,
+          "official": 4,
+          "n": 4
+        }
+      }
+    }
+  ]
+}
